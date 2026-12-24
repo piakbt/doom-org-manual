@@ -19578,7 +19578,7 @@ control output, see [[*Translator functions]]:
 
 - =:splice BOOLEAN= ::
 
-  When {{{var(BOOLEAN)}}} is non-~nil~, return only table body lines;
+  When =BOOLEAN= is non-~nil~, return only table body lines;
   i.e., not wrapped in =tabular= environment.  Default is ~nil~.
 
 - =:fmt FMT= ::

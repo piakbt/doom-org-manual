@@ -1382,7 +1382,7 @@ the table, for example typing <kbd>SPC u SPC m b r</kbd>.
 
 The formula is an Elisp call.
 
-<div class="defun" id="org7e81248">
+<div class="defun" id="org5e3f86e">
 <p>
 Draw an ASCII bar in a table.
 </p>

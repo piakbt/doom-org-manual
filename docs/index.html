@@ -658,7 +658,7 @@ start on the left margin<sup><a id="fnr.1" class="footref" href="#fn.1" role="do
 a space.  For example:
 </p>
 
-<pre class="example" id="orgcf093af">
+<pre class="example" id="org0655fe3">
 * First (top) level headline
 ** Second level
 *** Third level
@@ -731,7 +731,7 @@ Org uses just two commands, bound to <kbd>TAB</kbd> and
 <i>Subtree cycling</i>: Rotate current subtree among the states
 </p>
 
-<pre class="example" id="orge60d3a9">
+<pre class="example" id="org6257151">
 ,-&gt; FOLDED -&gt; CHILDREN -&gt; SUBTREE --.
 '-----------------------------------'
 </pre>
@@ -744,7 +744,7 @@ Point must be on a headline for this to work<sup><a id="fnr.2" class="footref" h
 <i>Global cycling</i>: Rotate the entire buffer among the states
 </p>
 
-<pre class="example" id="org5e883c4">
+<pre class="example" id="org8e6a7f8">
 ,-&gt; OVERVIEW -&gt; CONTENTS -&gt; SHOW ALL --.
 '--------------------------------------'
 </pre>
@@ -803,7 +803,7 @@ variable <code>org-startup-folded</code>, or on a per-file basis by adding one o
 the following lines anywhere in the buffer:
 </p>
 
-<pre class="example" id="org7cb0181">
+<pre class="example" id="org6d25a70">
 #+STARTUP: overview
 #+STARTUP: content
 #+STARTUP: showall
@@ -1140,7 +1140,7 @@ It also ends before two blank lines.  In that case, all items are
 closed.  Here is an example:
 </p>
 
-<pre class="example" id="orgf13afab">
+<pre class="example" id="orga780519">
 * Lord of the Rings
 My favorite scenes are (in this order)
 1. The attack of the Rohirrim
@@ -1267,7 +1267,7 @@ They can contain anything but a headline and another drawer.  Drawers
 look like this:
 </p>
 
-<pre class="example" id="orgc3e3a99">
+<pre class="example" id="orgf02ef6e">
 ** This is a headline
 Still outside the drawer
 :DRAWERNAME:
@@ -1322,7 +1322,7 @@ line.  You can also get all blocks folded at startup by configuring
 the variable <code>org-hide-block-startup</code> or on a per-file basis by using
 </p>
 
-<pre class="example" id="org4d63868">
+<pre class="example" id="orge0bc5e5">
 #+STARTUP: hideblocks
 #+STARTUP: nohideblocks
 </pre>
@@ -1361,7 +1361,7 @@ separates rows explicitly.  Rows before the first horizontal rule are
 header lines.  A table might look like this:
 </p>
 
-<pre class="example" id="orgaa87791">
+<pre class="example" id="org698ebf5">
 | Name  | Phone | Age |
 |-------+-------+-----|
 | Peter |  1234 |  17 |
@@ -1379,7 +1379,7 @@ re-align to span the whole table width.  So, to create the above
 table, you would only type
 </p>
 
-<pre class="example" id="orgd9b64cd">
+<pre class="example" id="orgb861652">
 |Name|Phone|Age|
 |-
 </pre>
@@ -1624,7 +1624,7 @@ in a file upon visiting it.  You can also set this option on
 a per-file basis with:
 </p>
 
-<pre class="example" id="org20a5e6c">
+<pre class="example" id="org61662b3">
 #+STARTUP: align
 #+STARTUP: noalign
 </pre>
@@ -1636,7 +1636,7 @@ several columns or display them with a fixed width, regardless of
 content, as shown in the following example.
 </p>
 
-<pre class="example" id="org9e39e43">
+<pre class="example" id="org955cbc2">
 |---+---------------------+--------|           |---+-------…+…|
 |   | &lt;6&gt;                 |        |           |   | &lt;6&gt;   …|…|
 | 1 | one                 | some   |   ----\   | 1 | one   …|…|
@@ -1719,7 +1719,7 @@ a column a group of its own.  Upon export, boundaries between column
 groups are marked with vertical lines.  Here is an example:
 </p>
 
-<pre class="example" id="orgb2e4526">
+<pre class="example" id="org019d2ca">
 | N | N^2 | N^3 | N^4 | sqrt(n) | sqrt[4](N) |
 |---+-----+-----+-----+---------+------------|
 | / |  &lt;  |     |  &gt;  |       &lt; |          &gt; |
@@ -1735,7 +1735,7 @@ It is also sufficient to just insert the column group starters after
 every vertical line you would like to have:
 </p>
 
-<pre class="example" id="org9ee3259">
+<pre class="example" id="org8372057">
 | N | N^2 | N^3 | N^4 | sqrt(n) | sqrt[4](N) |
 |---+-----+-----+-----+---------+------------|
 | / | &lt;   |     |     | &lt;       |            |
@@ -2321,7 +2321,7 @@ If you want to compute time values use the <code>T</code>, <code>t</code>, or <c
 either in Calc formulas or Elisp formulas:
 </p>
 
-<pre class="example" id="org467c17b">
+<pre class="example" id="org835ec65">
 |  Task 1 |   Task 2 |    Total |
 |---------+----------+----------|
 |    2:12 |     1:47 | 03:59:00 |
@@ -2605,7 +2605,7 @@ keywords right after the table, and then press <kbd>C-c C-c</kbd> on
 the formula to apply.  Here is an example:
 </p>
 
-<pre class="example" id="org08fceb3">
+<pre class="example" id="orgaa06eee">
 | x | y |
 |---+---|
 | 1 |   |
@@ -2618,7 +2618,7 @@ the formula to apply.  Here is an example:
 Pressing <kbd>C-c C-c</kbd> in the line of <code>#+TBLFM: $2=$1*2</code> yields:
 </p>
 
-<pre class="example" id="org7927189">
+<pre class="example" id="org453c9ba">
 | x | y |
 |---+---|
 | 1 | 2 |
@@ -2633,7 +2633,7 @@ you get the following result from applying only the first <code>TBLFM</code>
 keyword.
 </p>
 
-<pre class="example" id="org34c0da5">
+<pre class="example" id="org980e385">
 | x | y |
 |---+---|
 | 1 | 1 |
@@ -2711,7 +2711,7 @@ Here is an example of a table that collects exam results of students
 and makes use of these features:
 </p>
 
-<pre class="example" id="orgf131c35">
+<pre class="example" id="org742d1e3">
 |---+---------+--------+--------+--------+-------+------|
 |   | Student | Prob 1 | Prob 2 | Prob 3 | Total | Note |
 |---+---------+--------+--------+--------+-------+------|
@@ -2778,7 +2778,7 @@ fantastic Calc package, here is a table that computes the Taylor
 series of degree n at location x for a couple of functions.
 </p>
 
-<pre class="example" id="orgde10957">
+<pre class="example" id="org252f5a6">
 |---+-------------+---+-----+--------------------------------------|
 |   | Func        | n | x   | Result                               |
 |---+-------------+---+-----+--------------------------------------|
@@ -2813,7 +2813,7 @@ then call <kbd>C-c \quot g</kbd> or <kbd>M-x org-plot/gnuplot</kbd> on the
 following table.
 </p>
 
-<pre class="example" id="org4227a0b">
+<pre class="example" id="orgd4c873c">
 #+PLOT: title:"Citas" ind:1 deps:(3) type:2d with:histograms set:"yrange [0:]"
 | Sede      | Max cites | H-index |
 |-----------+-----------+---------|
@@ -2828,7 +2828,7 @@ following table.
 Org Plot supports a range of plot types, and provides the ability to add more.
 For example, a radar plot can be generated like so:
 </p>
-<pre class="example" id="orgde3e001">
+<pre class="example" id="orgbd2e098">
 #+PLOT: title:"An evaluation of plaintext document formats" transpose:yes type:radar min:0 max:4
 | Format            | Fine-grained-control | Initial Effort | Syntax simplicity | Editor Support | Integrations | Ease-of-referencing | Versatility |
 |-------------------+----------------------+----------------+-------------------+----------------+--------------+---------------------+-------------|
@@ -2924,7 +2924,7 @@ the source column changes, the bar plot may be updated by refreshing
 the table, for example typing <kbd>SPC u SPC m b r</kbd>.
 </p>
 
-<pre class="example" id="orgd1d7358">
+<pre class="example" id="org79e5864">
 | Sede          | Max cites |              |
 |---------------+-----------+--------------|
 | Chile         |    257.72 | WWWWWWWWWWWW |
@@ -2940,7 +2940,7 @@ the table, for example typing <kbd>SPC u SPC m b r</kbd>.
 The formula is an Elisp call.
 </p>
 
-<div class="defun" id="org9ccac83">
+<div class="defun" id="orgfce6549">
 <p>
 Draw an ASCII bar in a table.
 </p>
@@ -3076,7 +3076,7 @@ the <code>NAME</code> keyword, which has to be put in the line before the elemen
 it refers to, as in the following example
 </p>
 
-<pre class="example" id="org0c1807f">
+<pre class="example" id="orgd66ea50">
 #+NAME: My Target
 | a  | table      |
 |----+------------|
@@ -3103,7 +3103,7 @@ them.  In particular, links without a description appear as the number
 assigned to the marked object<sup><a id="fnr.23" class="footref" href="#fn.23" role="doc-backlink">23</a></sup>.  In the following excerpt from an Org buffer
 </p>
 
-<pre class="example" id="orgf3092be">
+<pre class="example" id="org634ac81">
 1. one item
 2. &lt;&lt;target&gt;&gt;another item
 Here we refer to item [[target]].
@@ -3770,7 +3770,7 @@ If you need special abbreviations just for a single Org buffer, you
 can define them in the file with
 </p>
 
-<pre class="example" id="orge419afd">
+<pre class="example" id="org98ca7a4">
 #+LINK: bugzilla  https://10.1.2.9/bugzilla/show_bug.cgi?id=
 #+LINK: duckduckgo https://duckduckgo.com/?q=%s
 #+LINK: "Nu Html Checker" https://validator.w3.org/nu/?doc=%h
@@ -3818,7 +3818,7 @@ Here is the syntax of the different ways to attach a search to a file
 link, together with explanations for each:
 </p>
 
-<pre class="example" id="org153cb44">
+<pre class="example" id="org1723631">
 [[file:~/code/main.c::255]]
 [[file:~/xx.org::My Target]]
 [[file:~/xx.org::*My Target]]
@@ -3924,7 +3924,7 @@ The most important commands to work with TODO entries are:
 Rotate the TODO state of the current item among
 </p>
 
-<pre class="example" id="org0940f23">
+<pre class="example" id="org316a24b">
 ,-&gt; (unmarked) -&gt; TODO -&gt; DONE --.
 '--------------------------------'
 </pre>
@@ -4178,7 +4178,7 @@ interpretation, but it means the same as <code>#+TODO</code>, or
 A setup for using several sets in parallel would be:
 </p>
 
-<pre class="example" id="orgc0577c9">
+<pre class="example" id="org1714295">
 #+TODO: TODO(t) | DONE(d)
 #+TODO: REPORT(r) BUG(b) KNOWNCAUSE(k) | FIXED(f)
 #+TODO: | CANCELED(c)
@@ -4252,7 +4252,7 @@ children is blocked until all earlier siblings are marked as done.
 Here is an example:
 </p>
 
-<pre class="example" id="org100bfe8">
+<pre class="example" id="org4b97f4a">
 * TODO Blocked until (two) is done
 ** DONE one
 ** TODO two
@@ -4271,7 +4271,7 @@ You can ensure an entry is never blocked by using the <code>NOBLOCKING</code>
 property (see <a href="#properties-and-columns">Properties and Columns</a>):
 </p>
 
-<pre class="example" id="org9a0a0b2">
+<pre class="example" id="org4ebde9f">
 * This entry is never blocked
 :PROPERTIES:
 :NOBLOCKING: t
@@ -4435,7 +4435,7 @@ keywords like <code>lognotedone</code> or <code>logrepeat</code>, as well as add
 specific settings like <code>TODO(!)</code>.  For example:
 </p>
 
-<pre class="example" id="org591f53f">
+<pre class="example" id="orgf878645">
 * TODO Log each state with only a time
   :PROPERTIES:
   :LOGGING: TODO(!) WAIT(!) DONE(!) CANCELED(!)
@@ -4500,7 +4500,7 @@ To give you an idea of what the above rules look like in action, here&rsquo;s an
 actual habit with some history:
 </p>
 
-<pre class="example" id="orgcec1f22">
+<pre class="example" id="org06dffb2">
 ** TODO Shave
    SCHEDULED: &lt;2009-10-17 Sat .+2d/4d&gt;
    :PROPERTIES:
@@ -4678,7 +4678,7 @@ updated each time the TODO status of a child changes, or when pressing
 <kbd>C-c C-c</kbd> on the cookie.  For example:
 </p>
 
-<pre class="example" id="org3a2b055">
+<pre class="example" id="org22a0b8d">
 * Organize Party [33%]
 ** TODO Call people [1/2]
 *** TODO Peter
@@ -4701,7 +4701,7 @@ include the word <code>recursive</code> into the value of the <code>COOKIE_DATA<
 property.
 </p>
 
-<pre class="example" id="org8194477">
+<pre class="example" id="org95dcfbd">
 * Parent capturing statistics [2/20]
   :PROPERTIES:
   :COOKIE_DATA: todo recursive
@@ -4751,7 +4751,7 @@ use them in a shopping list.
 Here is an example of a checkbox list.
 </p>
 
-<pre class="example" id="org04025ab">
+<pre class="example" id="org5d13f58">
 * TODO Organize party [2/4]
   - [-] call people [1/3]
     - [ ] Peter
@@ -4806,7 +4806,7 @@ checked.
 <p>
 If all child checkboxes are not checked, the parent checkbox is also not checked.
 </p>
-<pre class="example" id="org8892df0">
+<pre class="example" id="org67342f1">
 - [ ] call people
   - [ ] Peter
   - [ ] Sarah
@@ -4815,7 +4815,7 @@ If all child checkboxes are not checked, the parent checkbox is also not checked
 <p>
 If some but not all child checkboxes are checked, the parent checkbox is partially checked.
 </p>
-<pre class="example" id="org6baa9ca">
+<pre class="example" id="org6da6686">
 - [-] call people
   - [X] Peter
   - [ ] Sarah
@@ -4824,7 +4824,7 @@ If some but not all child checkboxes are checked, the parent checkbox is partial
 <p>
 If all child checkboxes are checked, the parent checkbox is also checked.
 </p>
-<pre class="example" id="orge6cde18">
+<pre class="example" id="org46de514">
 - [X] call people
   - [X] Peter
   - [X] Sarah
@@ -4920,7 +4920,7 @@ a heading has a certain tag, all subheadings inherit the tag as well.
 For example, in the list
 </p>
 
-<pre class="example" id="org91684d4">
+<pre class="example" id="org977484b">
 * Meeting with the French group      :work:
 ** Summary by Frank                  :boss:notes:
 *** TODO Prepare slides for him      :action:
@@ -4986,7 +4986,7 @@ globally specify a hard list of tags with the variable
 file using the <code>TAGS</code> keyword, like
 </p>
 
-<pre class="example" id="orgf5ab66d">
+<pre class="example" id="org3166241">
 #+TAGS: @work @home @tennisclub
 #+TAGS: laptop car pc sailboat
 </pre>
@@ -5053,7 +5053,7 @@ the tag list
 or write them in two lines:
 </p>
 
-<pre class="example" id="org37007fd">
+<pre class="example" id="org6928694">
 #+TAGS: @work(w)  @home(h)  @tennisclub(t)
 #+TAGS: laptop(l)  pc(p)
 </pre>
@@ -5203,7 +5203,7 @@ tags: <code>Control</code>, <code>Persp</code>.  Defining <code>Control</code> a
 tags creates a hierarchy of tags:
 </p>
 
-<pre class="example" id="org8dd7fe5">
+<pre class="example" id="orgdd85627">
 #+TAGS: [ Control : Context Task ]
 #+TAGS: [ Persp : Vision Goal AOF Project ]
 </pre>
@@ -5275,7 +5275,7 @@ the group must be specified within curly brackets.  Here is an
 expanded example:
 </p>
 
-<pre class="example" id="org6e43aac">
+<pre class="example" id="org2ce1fce">
 #+TAGS: [ Vision : {V@.+} ]
 #+TAGS: [ Goal : {G@.+} ]
 #+TAGS: [ AOF : {AOF@.+} ]
@@ -5369,7 +5369,7 @@ a single line, with the key&mdash;surrounded by colons&mdash;first, and the
 value after it.  Keys are case-insensitive.  Here is an example:
 </p>
 
-<pre class="example" id="orgaf3c892">
+<pre class="example" id="org015b90a">
 * CD collection
 ** Classic
 *** Goldberg Variations
@@ -5398,7 +5398,7 @@ with the CD collection, we can pre-define publishers and the number of
 disks in a box like this:
 </p>
 
-<pre class="example" id="org6a7f4f5">
+<pre class="example" id="org5f80964">
 * CD collection
   :PROPERTIES:
   :NDisks_ALL:  1 2 3 4
@@ -5427,7 +5427,7 @@ to the property name.  The following results in the property <code>var</code>
 having the values <code>foo</code> and <code>bar</code>.
 </p>
 
-<pre class="example" id="orge09852d">
+<pre class="example" id="org366a9fb">
 #+PROPERTY: var  foo
 #+PROPERTY: var+ bar
 </pre>
@@ -5439,7 +5439,7 @@ having the values <code>Classic</code>, <code>Baroque</code>, and <code>Keyboard
 <code>Goldberg Variations</code> subtree.
 </p>
 
-<pre class="example" id="orgabcb504">
+<pre class="example" id="org49066ca">
 * CD collection
 ** Classic
     :PROPERTIES:
@@ -5729,7 +5729,7 @@ To specify a format that only applies to a specific tree, add
 a <code>COLUMNS</code> property to the top node of that tree, for example:
 </p>
 
-<pre class="example" id="org311fd49">
+<pre class="example" id="org4229286">
 ** Top node for columns view
    :PROPERTIES:
    :COLUMNS: %25ITEM %TAGS %PRIORITY %TODO
@@ -5934,7 +5934,7 @@ Here is an example for a complete columns definition, along with
 allowed values<sup><a id="fnr.54" class="footref" href="#fn.54" role="doc-backlink">54</a></sup>.
 </p>
 
-<pre class="example" id="org1118222">
+<pre class="example" id="orgad6733f">
 :COLUMNS:  %25ITEM %9Approved(Approved?){X} %Owner %11Status \
                    %10Time_Estimate{:}
 :Owner_ALL:    Tammy Mark Karl Lisa Don
@@ -5975,7 +5975,7 @@ computed recursively, from the deepest level to the shallowest.  Here
 is an example:
 </p>
 
-<pre class="example" id="org9bb2dfc">
+<pre class="example" id="orgcf5593f">
 #+BEGIN: columnview :indent t :format "%ITEM %EFFORT{:mean}" :id global
 | ITEM               | EFFORT  |
 |--------------------+---------|
@@ -6108,7 +6108,7 @@ use a <code>columnview</code> dynamic block (see <a href="#dynamic-blocks">Dynam
 this block looks like this:
 </p>
 
-<pre class="example" id="org734c8d4">
+<pre class="example" id="org86ace90">
 * The column view
 #+BEGIN: columnview :hlines 1 :id "label"
 
@@ -6253,7 +6253,7 @@ a plain timestamp is shown exactly on that date.  There can be
 multiple timestamps in an item.
 </p>
 
-<pre class="example" id="org258492d">
+<pre class="example" id="org7aca74f">
 * Meet Peter at the movies
   &lt;2006-11-01 Wed 19:15&gt;
 * Discussion on climate change
@@ -6270,7 +6270,7 @@ a certain interval of N hours (h), days (d), weeks (w), months (m),
 or years (y).  The following shows up in the agenda every Wednesday:
 </p>
 
-<pre class="example" id="org3b9614c">
+<pre class="example" id="orgd38a8dc">
 * Pick up Sam at school
   &lt;2007-05-16 Wed 12:30 +1w&gt;
 </pre></dd>
@@ -6282,7 +6282,7 @@ special expression diary entries implemented in the
 For example, with optional time:
 </p>
 
-<pre class="example" id="org47916ec">
+<pre class="example" id="orge97f54c">
 * 22:00-23:00 The nerd meeting on every 2nd Thursday of the month
   &lt;%%(diary-float t 4 2) 22:00-23:00&gt;
 </pre></dd>
@@ -6291,7 +6291,7 @@ For example, with optional time:
 Time range is a timestamp having two time units connected by <code>-</code>
 </p>
 
-<pre class="example" id="org93b2b43">
+<pre class="example" id="orgbda9898">
 * Discussion on climate change
    &lt;2006-11-02 Thu 10:00-12:00&gt;
 </pre></dd>
@@ -6304,7 +6304,7 @@ specifies just the dates of the range while the second example
 specifies a time range for each date.
 </p>
 
-<pre class="example" id="org90f3c3e">
+<pre class="example" id="orgd868b44">
 ** Meeting in Amsterdam
    &lt;2004-08-23 Mon&gt;--&lt;2004-08-26 Thu&gt;
 ** This weeks committee meetings
@@ -6317,7 +6317,7 @@ angular ones.  These timestamps are inactive in the sense that they
 do <i>not</i> trigger an entry to show up in the agenda.
 </p>
 
-<pre class="example" id="orgfa94d98">
+<pre class="example" id="orgfbf53e5">
 * Gillian comes late for the fifth time
   [2006-11-01 Wed]
 </pre></dd>
@@ -6769,7 +6769,7 @@ before the due date, and continuing until the entry is marked as
 done.  An example:
 </p>
 
-<pre class="example" id="orgf2f9cf0">
+<pre class="example" id="org515a9b1">
 *** TODO write article about the Earth for the Guide
     DEADLINE: &lt;2004-02-29 Sun&gt;
     The editor in charge is [[bbdb:Ford Prefect]]
@@ -6795,7 +6795,7 @@ compilation for <i>today</i>, until the entry is marked as done, i.e.,
 the task is automatically forwarded until completed.
 </p>
 
-<pre class="example" id="org6912bea">
+<pre class="example" id="org3d528bf">
 *** TODO Call Trillian for a date on New Years Eve.
     SCHEDULED: &lt;2004-12-25 Sat&gt;
 </pre>
@@ -6892,7 +6892,7 @@ organize such tasks using a so-called repeater in a <code>DEADLINE</code>,
 <code>SCHEDULED</code>, or plain timestamps<sup><a id="fnr.66" class="footref" href="#fn.66" role="doc-backlink">66</a></sup>.  In the following example:
 </p>
 
-<pre class="example" id="org8fce4a8">
+<pre class="example" id="org6355463">
 ** TODO Pay the rent
    DEADLINE: &lt;2005-10-01 Sat +1m&gt;
 </pre>
@@ -6925,7 +6925,7 @@ immediately sets the entry state back to TODO<sup><a id="fnr.67" class="footref"
 state to <code>DONE</code> would actually switch the date like this:
 </p>
 
-<pre class="example" id="org1df3ade">
+<pre class="example" id="orgd0ff0f2">
 ** TODO Pay the rent
    DEADLINE: &lt;2005-11-01 Tue +1m&gt;
 </pre>
@@ -6963,7 +6963,7 @@ like changing batteries, which should always repeat a certain time
 special repeaters <code>++</code> and <code>.+</code>.  For example:
 </p>
 
-<pre class="example" id="org7a9a61a">
+<pre class="example" id="orgd19d57b">
 ** TODO Call Father
    DEADLINE: &lt;2008-02-10 Sun ++1w&gt;
    Marking this as DONE shifts the date by at least one week, but also
@@ -7184,7 +7184,7 @@ Here is an example of the frame for a clock table as it is inserted
 into the buffer by <code>org-clock-report</code>:
 </p>
 
-<pre class="example" id="org7e8cfea">
+<pre class="example" id="org2068f1d">
 #+BEGIN: clocktable :maxlevel 2 :emphasize nil :scope file
 #+END:
 </pre>
@@ -7432,7 +7432,7 @@ To get a clock summary of the current level 1 tree, for the current
 day, you could write:
 </p>
 
-<pre class="example" id="org2a54ef7">
+<pre class="example" id="org5b8807a">
 #+BEGIN: clocktable :maxlevel 2 :block today :scope tree1 :link t
 #+END:
 </pre>
@@ -7441,7 +7441,7 @@ day, you could write:
 To use a specific time range you could write<sup><a id="fnr.77" class="footref" href="#fn.77" role="doc-backlink">77</a></sup>
 </p>
 
-<pre class="example" id="orgc656f75">
+<pre class="example" id="orgf7c03ef">
 #+BEGIN: clocktable :tstart "&lt;2006-08-10 Thu 10:00&gt;"
                     :tend "&lt;2006-08-10 Thu 12:00&gt;"
 #+END:
@@ -7451,7 +7451,7 @@ To use a specific time range you could write<sup><a id="fnr.77" class="footref" 
 A range starting a week ago and ending right now could be written as
 </p>
 
-<pre class="example" id="org07996d0">
+<pre class="example" id="org22c7e9b">
 #+BEGIN: clocktable :tstart "&lt;-1w&gt;" :tend "&lt;now&gt;"
 #+END:
 </pre>
@@ -7460,7 +7460,7 @@ A range starting a week ago and ending right now could be written as
 A summary of the current subtree with % times would be
 </p>
 
-<pre class="example" id="org2ea34f4">
+<pre class="example" id="org1fc2be3">
 #+BEGIN: clocktable :scope subtree :link t :formula %
 #+END:
 </pre>
@@ -7470,7 +7470,7 @@ A horizontally compact representation of everything clocked during
 last week would be
 </p>
 
-<pre class="example" id="orgc35b6c2">
+<pre class="example" id="org10a424c">
 #+BEGIN: clocktable :scope agenda :block lastweek :compact t
 #+END:
 </pre>
@@ -7640,7 +7640,7 @@ these values together with clock sums&mdash;if you want to clock your
 time.  For a specific buffer you can use:
 </p>
 
-<pre class="example" id="org03b836c">
+<pre class="example" id="orgc704574">
 #+PROPERTY: Effort_ALL 0 0:10 0:30 1:00 2:00 3:00 4:00 5:00 6:00 7:00
 #+COLUMNS: %40ITEM(Task) %17Effort(Estimated Effort){:} %CLOCKSUM
 </pre>
@@ -8109,7 +8109,7 @@ If you then press <kbd>t</kbd> from the capture menu, Org will prepare
 the template for you like this:
 </p>
 
-<pre class="example" id="org81d3039">
+<pre class="example" id="orgc3d1626">
 * TODO
   [[file:LINK TO WHERE YOU INITIATED CAPTURE]]
 </pre>
@@ -8696,7 +8696,7 @@ attachment links (see <a href="#attachment-links">Attachment links</a>).  The fo
 shows one use case for attachment inheritance:
 </p>
 
-<pre class="example" id="orgbde6286">
+<pre class="example" id="orgff1d41f">
 * Chapter A ...
   :PROPERTIES:
   :DIR: Chapter A/
@@ -8772,7 +8772,7 @@ This makes it easy to refer to the material added to heading/subtree.
 Especially if it was attached using the unique <code>ID</code> of the heading!
 </p>
 
-<pre class="example" id="org1727709">
+<pre class="example" id="org9f9ddf3">
 * TODO Some task
   :PROPERTIES:
   :ID:       95d50008-c12e-479f-a4f2-cc0238205319
@@ -9204,7 +9204,7 @@ entries must start at the left margin, no whitespace is allowed before
 them, as seen in the following segment of an Org file:<sup><a id="fnr.92" class="footref" href="#fn.92" role="doc-backlink">92</a></sup>
 </p>
 
-<pre class="example" id="orgfed1934">
+<pre class="example" id="org701c52a">
 * Holidays
   :PROPERTIES:
   :CATEGORY: Holiday
@@ -9231,7 +9231,7 @@ BBDB anniversaries as part of the agenda.  All you need to do is to
 add the following to one of your agenda files:
 </p>
 
-<pre class="example" id="orgf0d4df3">
+<pre class="example" id="org2760bb1">
 * Anniversaries
   :PROPERTIES:
   :CATEGORY: Anniv
@@ -9249,7 +9249,7 @@ followed by a space and the class of the anniversary (<code>birthday</code>,
 <code>ol-bbdb.el</code> contains more detailed information.
 </p>
 
-<pre class="example" id="orgf6b2427">
+<pre class="example" id="org5b18861">
 1973-06-22
 06-22
 1955-08-02 wedding
@@ -9269,7 +9269,7 @@ If you would like to see upcoming anniversaries with a bit of
 forewarning, you can use the following instead:
 </p>
 
-<pre class="example" id="org9e6a47a">
+<pre class="example" id="orgd1f7515">
 * Anniversaries
   :PROPERTIES:
   :CATEGORY: Anniv
@@ -9461,7 +9461,7 @@ When matching properties, a number of different operators can be used
 to test the value of a property.  Here is a complex example:
 </p>
 
-<pre class="example" id="orge1257f3">
+<pre class="example" id="org8ec14b0">
 +work-boss+PRIORITY="A"+Coffee="unlimited"+Effort&lt;*2
          +With={Sarah\|Denny}+SCHEDULED&gt;="&lt;2008-10-11&gt;"
 </pre>
@@ -9527,7 +9527,7 @@ a property <code>boss-prio</code>, <code>boss:prio</code>, or <code>boss\prio</c
 with value <code>C</code>, use search strings
 </p>
 
-<pre class="example" id="org5059a20">
+<pre class="example" id="org634ee4d">
 boss\-prio="C"
 boss\:prio="C"
 boss\\prio="C"
@@ -9766,7 +9766,7 @@ a standard 24-hour format as part of the prefix.  The example times in
 the previous paragraphs would end up in the agenda like this:
 </p>
 
-<pre class="example" id="org2592e42">
+<pre class="example" id="orgbf5b2b4">
  8:30-13:00 Arthur Dent lies in front of the bulldozer
 12:45...... Ford Prefect arrives and takes Arthur to the pub
 19:00...... The Vogon reads his poem
@@ -9778,7 +9778,7 @@ If the agenda is in single-day mode, or for the display of today, the
 timed entries are embedded in a time grid, like
 </p>
 
-<pre class="example" id="org43520d6">
+<pre class="example" id="orgeb2971d">
  8:00...... ------------------
  8:30-13:00 Arthur Dent lies in front of the bulldozer
 10:00...... ------------------
@@ -10967,7 +10967,7 @@ but otherwise use normal formatting, you can use this construct, which
 can also be used to format poetry.
 </p>
 
-<pre class="example" id="orge11b223">
+<pre class="example" id="orgf0fe215">
 #+BEGIN_VERSE
  Great clouds overhead
  Tiny black birds rise and fall
@@ -10983,7 +10983,7 @@ format this as a paragraph that is indented on both the left and the
 right margin.  You can include quotations in Org documents like this:
 </p>
 
-<pre class="example" id="orgf369740">
+<pre class="example" id="orgc5fa294">
 #+BEGIN_QUOTE
 Everything should be made as simple as possible,
 but not any simpler ---Albert Einstein
@@ -10994,7 +10994,7 @@ but not any simpler ---Albert Einstein
 If you would like to center some text, do it like this:
 </p>
 
-<pre class="example" id="org35a40a2">
+<pre class="example" id="org289ce97">
 #+BEGIN_CENTER
 Everything should be made as simple as possible, \\
 but not any simpler
@@ -11037,7 +11037,7 @@ Sometimes, when marked text also contains the marker character itself,
 the result may be unsettling.  For example,
 </p>
 
-<pre class="example" id="org4045467">
+<pre class="example" id="org8c4502d">
 /One may expect this whole sentence to be italicized, but the
 following ~user/?variable~ contains =/= character, which effectively
 stops emphasis there./
@@ -11059,7 +11059,7 @@ surround multi-character sub- and superscripts with curly braces.  For
 example
 </p>
 
-<pre class="example" id="org7bdd489">
+<pre class="example" id="org267bd1d">
 The radius of the sun is R_sun = 6.96 x 10^8 m.  On the other hand,
 the radius of Alpha Centauri is R_{Alpha Centauri} = 1.28 x R_{sun}.
 </pre>
@@ -11109,7 +11109,7 @@ completions.  If you need such a symbol inside a word, terminate it
 with a pair of curly brackets.  For example
 </p>
 
-<pre class="example" id="org96707dc">
+<pre class="example" id="orgd65b5de">
 Pro tip: Given a circle \Gamma of diameter d, the length of its
 circumference is \pi{}d.
 </pre>
@@ -11205,7 +11205,7 @@ such scenarios.  Also, see <a href="#escape-character">Escape Character</a>.
 For example:
 </p>
 
-<pre class="example" id="orgd133a80">
+<pre class="example" id="org45f4cc6">
 \begin{equation}                        % arbitrary environments,
 x=\sqrt{b}                              % even tables, figures, etc
 \end{equation}
@@ -11380,7 +11380,7 @@ markup.  Such examples are typeset in monospace, so this is well
 suited for source code and similar examples.
 </p>
 
-<pre class="example" id="org1f9c820">
+<pre class="example" id="org48b0be8">
 #+BEGIN_EXAMPLE
   Some example from a text file.
 #+END_EXAMPLE
@@ -11394,7 +11394,7 @@ Org transparently strips these additional commas whenever it accesses
 the contents of the block.
 </p>
 
-<pre class="example" id="org01c022d">
+<pre class="example" id="org08603f6">
 #+BEGIN_EXAMPLE
 ,* I am no real headline
 #+END_EXAMPLE
@@ -11406,7 +11406,7 @@ example lines with a colon followed by a space.  There may also be
 additional whitespace before the colon:
 </p>
 
-<pre class="example" id="orgae20512">
+<pre class="example" id="orgb58e40e">
 Here is an example
    : Some example from a text file.
 </pre>
@@ -11420,7 +11420,7 @@ of the major mode that should be used to fontify the example<sup><a id="fnr.115"
 see <a href="#structure-templates">Structure Templates</a> for shortcuts to easily insert code blocks.
 </p>
 
-<pre class="example" id="org9eebdd1">
+<pre class="example" id="org6a7e99c">
 #+BEGIN_SRC emacs-lisp
   (defun org-xor (a b)
     "Exclusive or."
@@ -11439,7 +11439,7 @@ of the argument to the last line of the previous block to determine
 the starting line number.
 </p>
 
-<pre class="example" id="orgbcc29ae">
+<pre class="example" id="org4b42c3b">
 #+BEGIN_SRC emacs-lisp -n 20
   ;; This exports with line number 20.
   (message "This is line 21")
@@ -11467,7 +11467,7 @@ the code listing.  Otherwise, links use the labels with no parentheses.
 Here is an example:
 </p>
 
-<pre class="example" id="orgb11ad8e">
+<pre class="example" id="orge71df90">
 #+BEGIN_SRC emacs-lisp -n -r
   (save-excursion                 (ref:sc)
      (goto-char (point-min))      (ref:jump)
@@ -11622,7 +11622,7 @@ make sure that the link is on a line by itself and precede it with
 <code>CAPTION</code> and <code>NAME</code> keywords as follows:
 </p>
 
-<pre class="example" id="org6e0e63b">
+<pre class="example" id="orgca89281">
 #+CAPTION: This is the caption for the next figure link (or table)
 #+NAME:   fig:SED-HR4049
 [[./img/a.jpg]]
@@ -11654,7 +11654,7 @@ image&rsquo;s width to this value.</li>
 When set to a number in a list, try to get the width from any
 <code>#+ATTR.*</code> keyword if it matches a width specification like:
 </p>
-<pre class="example" id="orgcb55315">
+<pre class="example" id="orgdf8a0f0">
 #+ATTR_HTML: :width 300px
 </pre>
 <p>
@@ -11698,7 +11698,7 @@ Emacs window.</li>
 Inline image alignment can be specified for each link using the
 <code>#+ATTR.*</code> keyword if it matches an alignment specification like:
 </p>
-<pre class="example" id="orgd811041">
+<pre class="example" id="org255db5b">
 #+ATTR_HTML: :align center
 </pre>
 <p>
@@ -11706,7 +11706,7 @@ Org will use the alignment specification from any <code>#+ATTR.*</code>
 keyword, such as <code>#+ATTR_HTML</code> or <code>#+ATTR_LATEX</code>, but <code>#+ATTR_ORG</code>
 (if present) will override the others.  For instance, this link
 </p>
-<pre class="example" id="orge4abfca">
+<pre class="example" id="orgd657992">
 #+ATTR_HTML: :align right
 #+ATTR_ORG: :align center
 [[/path/to/image/file.png]]
@@ -11732,7 +11732,7 @@ You can assign a caption to a specific part of a document by inserting
 a <code>CAPTION</code> keyword immediately before it:
 </p>
 
-<pre class="example" id="orge204b46">
+<pre class="example" id="org6eb4705">
 #+CAPTION: This is the caption for the next table (or link)
 | ... | ... |
 |-----+-----|
@@ -11780,7 +11780,7 @@ footnote reference is simply the marker in square brackets, inside
 text.  Markers always start with <code>fn:</code>.  For example:
 </p>
 
-<pre class="example" id="org0c29434">
+<pre class="example" id="org7ba3b76">
 The Org website[fn:1] now looks a lot better than it used to.
 ...
 [fn:50] The link is: https://orgmode.org
@@ -12291,7 +12291,7 @@ on a per-file basis, using the following <code>toc</code> item in <code>OPTIONS<
 keyword:
 </p>
 
-<pre class="example" id="orge8853a7">
+<pre class="example" id="orga9c0412">
 #+OPTIONS: toc:2          (only include two levels in TOC)
 #+OPTIONS: toc:nil        (no default TOC at all)
 </pre>
@@ -12303,7 +12303,7 @@ along with all its children, set the <code>UNNUMBERED</code> property to <code>n
 value.
 </p>
 
-<pre class="example" id="org253c96d">
+<pre class="example" id="orgfc04fac">
 * Subtree not numbered, not in table of contents either
   :PROPERTIES:
   :UNNUMBERED: notoc
@@ -12318,7 +12318,7 @@ first turn off the default with <code>org-export-with-toc</code> variable or wit
 location(s).
 </p>
 
-<pre class="example" id="orgf1f204d">
+<pre class="example" id="org370395f">
 #+OPTIONS: toc:nil
 ...
 #+TOC: headlines 2
@@ -12331,7 +12331,7 @@ becomes a relative depth for the current level.  The following example
 inserts a local table of contents, with direct children only.
 </p>
 
-<pre class="example" id="org4fb2d17">
+<pre class="example" id="org19279ad">
 * Section
 #+TOC: headlines 1 local
 </pre>
@@ -12348,7 +12348,7 @@ The following example inserts a table of contents that links to the
 children of the specified target.
 </p>
 
-<pre class="example" id="org1e0d984">
+<pre class="example" id="org291f59c">
 * Target
   :PROPERTIES:
   :CUSTOM_ID: TargetSection
@@ -12368,7 +12368,7 @@ Use the <code>TOC</code> keyword to generate list of tables&mdash;respectively, 
 listings&mdash;with captions.
 </p>
 
-<pre class="example" id="orgacdcf15">
+<pre class="example" id="org0329859">
 #+TOC: listings
 #+TOC: tables
 </pre>
@@ -12509,7 +12509,7 @@ which can be referenced using <code>{{{name(arg1, arg2)}}}</code><sup><a id="fnr
 example
 </p>
 
-<pre class="example" id="org507db5f">
+<pre class="example" id="orgf0ad9eb">
 #+MACRO: poem Rose is $1, violet's $2. Life's ordered: Org assists you.
 {{{poem(red,blue)}}}
 </pre>
@@ -12696,7 +12696,7 @@ To insert text within the Org file by the ASCII backend, use one the
 following constructs, inline, keyword, or export block:
 </p>
 
-<pre class="example" id="org0910d97">
+<pre class="example" id="org2ebbad7">
 Inline text @@ascii:and additional text@@ within a paragraph.
 
 #+ASCII: Some text
@@ -12716,7 +12716,7 @@ specifies the width of a horizontal rule in number of characters.  The
 keyword and syntax for specifying widths is:
 </p>
 
-<pre class="example" id="org5b763ec">
+<pre class="example" id="org80b38cf">
 #+ATTR_ASCII: :width 10
 -----
 </pre>
@@ -12730,7 +12730,7 @@ Besides <code>#+BEGIN_CENTER</code> blocks (see <a href="#paragraphs">Paragraphs
 these two left and right justification blocks:
 </p>
 
-<pre class="example" id="orge31565a">
+<pre class="example" id="org6bb1cc1">
 #+BEGIN_JUSTIFYLEFT
 It's just a jump to the left...
 #+END_JUSTIFYLEFT
@@ -12925,7 +12925,7 @@ wrap the table of contents generated with <code>TOC</code> keyword (see <a href=
 Insert Beamer-specific code using the following constructs:
 </p>
 
-<pre class="example" id="org857db11">
+<pre class="example" id="orgbf865de">
 #+BEAMER: \pause
 
 #+BEGIN_EXPORT beamer
@@ -12955,20 +12955,20 @@ angular or square brackets, and <code>:options</code> for inserting optional
 arguments.
 </p>
 
-<pre class="example" id="orgdfae1d9">
+<pre class="example" id="orgb9441e6">
 #+ATTR_BEAMER: :environment nonindentlist
 - item 1, not indented
 - item 2, not indented
 - item 3, not indented
 </pre>
 
-<pre class="example" id="org8b06535">
+<pre class="example" id="org2e4f875">
 #+ATTR_BEAMER: :overlay &lt;+-&gt;
 - item 1
 - item 2
 </pre>
 
-<pre class="example" id="org5a103b0">
+<pre class="example" id="org315b32a">
 #+ATTR_BEAMER: :options [Lagrange]
 Let $G$ be a finite group, and let $H$ be
 a subgroup of $G$.  Then the order of $H$ divides the order of $G$.
@@ -13000,7 +13000,7 @@ normal environments, and for selecting the <code>BEAMER_COL</code> property.</dd
 Here is an example of an Org document ready for Beamer export.
 </p>
 
-<pre class="example" id="org70ec541">
+<pre class="example" id="org78fdfba">
 #+TITLE: Example Presentation
 #+AUTHOR: Carsten Dominik
 #+OPTIONS: H:2 toc:t num:t
@@ -13155,7 +13155,7 @@ HTML5 documents can have arbitrary <code>#+BEGIN</code> &hellip; <code>#+END</co
 For example:
 </p>
 
-<pre class="example" id="org5e614c2">
+<pre class="example" id="org188cef8">
 #+BEGIN_aside
   Lorem ipsum
 #+END_aside
@@ -13176,7 +13176,7 @@ exports to:
 while this:
 </p>
 
-<pre class="example" id="org1e6f8b7">
+<pre class="example" id="org47c3446">
 #+ATTR_HTML: :controls controls :width 350
 #+BEGIN_video
 #+HTML: &lt;source src="movie.mp4" type="video/mp4"&gt;
@@ -13277,7 +13277,7 @@ can insert that HTML code in the output, use this inline syntax:
 For larger raw HTML code blocks, use these HTML export code blocks:
 </p>
 
-<pre class="example" id="org5b2fca1">
+<pre class="example" id="org2bbec53">
 #+HTML: Literal HTML code for export
 
 #+BEGIN_EXPORT html
@@ -13347,7 +13347,7 @@ format attributes to <code>&lt;a&gt;</code> or <code>&lt;img&gt;</code> tags.  T
 changing the link&rsquo;s title and style:
 </p>
 
-<pre class="example" id="org1d76b18">
+<pre class="example" id="org3ef3634">
 #+ATTR_HTML: :title The Org mode website :style color:red;
 [[https://orgmode.org]]
 </pre>
@@ -13363,7 +13363,7 @@ frames and cell borders.  To change for this for a table, use the
 following lines before the table in the Org file:
 </p>
 
-<pre class="example" id="orgc821300">
+<pre class="example" id="org15e0a9d">
 #+CAPTION: This is a table with lines around and between cells
 #+ATTR_HTML: :border 2 :rules all :frame border
 </pre>
@@ -13438,7 +13438,7 @@ and <code>title</code> attributes in support of text viewers and modern web
 accessibility standards.
 </p>
 
-<pre class="example" id="org00dc81e">
+<pre class="example" id="org0c52076">
 #+CAPTION: A black cat stalking a spider
 #+ATTR_HTML: :alt cat/spider image :title Action! :align right
 [[./img/a.jpg]]
@@ -13462,7 +13462,7 @@ configured via <code>org-html-mathjax-options</code>, or in the buffer.  For
 example, with the following settings,
 </p>
 
-<pre class="example" id="orgd2ff177">
+<pre class="example" id="org2a68ed7">
 #+HTML_MATHJAX: align: left indent: 5em tagside: left
 </pre>
 
@@ -13475,7 +13475,7 @@ five ems from the left margin.
 To use a local copy of MathJax, use <code>path</code> option:
 </p>
 
-<pre class="example" id="org0651442">
+<pre class="example" id="orga9dcac9">
 #+HTML_MATHJAX: path:the/path/to/mathjax.js
 </pre>
 
@@ -13535,7 +13535,7 @@ defaults with <code>:width</code> and <code>:height</code> options on the <code>
 line.
 </p>
 
-<pre class="example" id="orgcd25ae1">
+<pre class="example" id="orgf238e38">
 #+ATTR_HTML: :textarea t :width 40
 #+BEGIN_EXAMPLE
   (defun org-xor (a b)
@@ -13728,7 +13728,7 @@ use these keywords in the Org file.  They will replace the global
 defaults the HTML exporter uses.
 </p>
 
-<pre class="example" id="org41cdd27">
+<pre class="example" id="org944deae">
 #+HTML_HEAD: &lt;link rel="stylesheet" type="text/css" href="style1.css" /&gt;
 #+HTML_HEAD_EXTRA: &lt;link rel="alternate stylesheet" type="text/css" href="style2.css" /&gt;
 </pre>
@@ -14065,7 +14065,7 @@ when previewing LaTeX snippets (see <a href="#previewing-latex-fragments">Previe
 A sample Org file with the above headers:
 </p>
 
-<pre class="example" id="org7b587d8">
+<pre class="example" id="org01781bb">
 #+LATEX_CLASS: article
 #+LATEX_CLASS_OPTIONS: [a4paper]
 #+LATEX_HEADER: \usepackage{xyz}
@@ -14083,7 +14083,7 @@ set the values passed to packages included in the document class. For
 example, to use extended names for the <code>xcolor</code> package, use
 </p>
 
-<pre class="example" id="orgddc7eb8">
+<pre class="example" id="org073f081">
 #+LATEX_CLASS_PRE: \PassOptionsToPackage{dvipsnames}{xcolor}
 </pre>
 
@@ -14106,7 +14106,7 @@ cannot be declared using the classic syntax, but only using the
 Valid usage examples could be:
 </p>
 
-<pre class="example" id="orgfb726d5">
+<pre class="example" id="orgcd4e210">
 #+LATEX_HEADER: \usepackage[french,italian,AUTO]{babel}
 </pre>
 
@@ -14115,7 +14115,7 @@ where &ldquo;AUTO&rdquo; is the main language.  But it can also be loaded using
 the <code>\babelprovide</code> command:
 </p>
 
-<pre class="example" id="orgb24f972">
+<pre class="example" id="org90a23e5">
 #+LATEX_HEADER: \usepackage[french,italian]{babel}
 #+LATEX_HEADER: \babelprovide[import, main]{AUTO}
 </pre>
@@ -14128,7 +14128,7 @@ declares Polytonic Greek as the primary language, and French as the
 secondary language.  In this case, it would be expressed as:
 </p>
 
-<pre class="example" id="org93150c8">
+<pre class="example" id="org2711177">
 #+LANGUAGE: el-polyton
 #+LATEX_HEADER: \usepackage[french,AUTO]{polyglossia}
 </pre>
@@ -14137,7 +14137,7 @@ secondary language.  In this case, it would be expressed as:
 This would produce in LaTeX (with the actual <code>polyglossia</code> syntax):
 </p>
 
-<pre class="example" id="org2ba821d">
+<pre class="example" id="orgcbb2079">
 \usepackage{polyglossia}
 \setmainlanguage[variant=polytonic]{greek}
 \setotherlanguage{french}
@@ -14151,7 +14151,7 @@ force the LaTeX compiler to use the Sans font as default. You can also
 include it in the document options with:
 </p>
 
-<pre class="example" id="org867f6b8">
+<pre class="example" id="org5d8b35c">
 #+OPTIONS: latex-use-sans:t
 </pre>
 </div>
@@ -14187,7 +14187,7 @@ Inserting as an export block in the Org file, where the backend
 exports any code between begin and end markers:
 </p>
 
-<pre class="example" id="org752cba6">
+<pre class="example" id="org94c7b6e">
 #+BEGIN_EXPORT latex
   any arbitrary LaTeX code
 #+END_EXPORT
@@ -14288,7 +14288,7 @@ LaTeX table attributes help to format tables for a wide range of
 situations, such as matrix product or spanning multiple pages:
 </p>
 
-<pre class="example" id="org3f7aae9">
+<pre class="example" id="orgeb877c9">
 #+ATTR_LATEX: :environment longtable :align l|lp{3cm}r|l
 | ... | ... |
 | ... | ... |
@@ -14306,7 +14306,7 @@ Set the caption with the LaTeX command
 <code>\bicaption{HeadingA}{HeadingB}</code>:
 </p>
 
-<pre class="example" id="orgaf0b6e2">
+<pre class="example" id="orgf49bc6f">
 #+ATTR_LATEX: :caption \bicaption{HeadingA}{HeadingB}
 | ... | ... |
 | ... | ... |
@@ -14352,7 +14352,7 @@ For specifying image <code>:width</code>, <code>:height</code>, <code>:scale</co
 use this syntax:
 </p>
 
-<pre class="example" id="org4741ef8">
+<pre class="example" id="org0a0d295">
 #+ATTR_LATEX: :width 5cm :options angle=90
 [[./img/sed-hr4049.pdf]]
 </pre>
@@ -14366,7 +14366,7 @@ For custom commands for captions, use the <code>:caption</code> attribute.  It
 overrides the default <code>#+CAPTION</code> value:
 </p>
 
-<pre class="example" id="orge3b3067">
+<pre class="example" id="orgb4e1a9d">
 #+ATTR_LATEX: :caption \bicaption{HeadingA}{HeadingB}
 [[./img/sed-hr4049.pdf]]
 </pre>
@@ -14402,7 +14402,7 @@ Use the <code>placement</code> attribute to modify a floating environment&rsquo;
 placement.
 </p>
 
-<pre class="example" id="orgcd65876">
+<pre class="example" id="orgd0d7b5c">
 #+ATTR_LATEX: :float wrap :width 0.38\textwidth :placement {r}{0.4\textwidth}
 [[./img/hst.png]]
 </pre>
@@ -14428,7 +14428,7 @@ attributes for plain lists.  Both attributes work together for
 customizing lists, as shown in the examples:
 </p>
 
-<pre class="example" id="orgc24d493">
+<pre class="example" id="orgd26e3d4">
 #+LATEX_HEADER: \usepackage[inline]{enumitem}
 Some ways to say "Hello":
 #+ATTR_LATEX: :environment itemize*
@@ -14444,7 +14444,7 @@ external package, such as <code>enumitem</code> in LaTeX, for levels deeper than
 four:
 </p>
 
-<pre class="example" id="orgd235a48">
+<pre class="example" id="org702c050">
 #+LATEX_HEADER: \usepackage{enumitem}
 #+LATEX_HEADER: \renewlist{itemize}{itemize}{9}
 #+LATEX_HEADER: \setlist[itemize]{label=$\circ$}
@@ -14484,7 +14484,7 @@ a caption.</dd>
 blocks that may not fit on a page.</dd>
 </dl>
 
-<pre class="example" id="org62c98da">
+<pre class="example" id="org1cc353e">
 #+ATTR_LATEX: :float nil
 #+BEGIN_SRC emacs-lisp
   Lisp code that may not fit in a single page.
@@ -14501,7 +14501,7 @@ options<sup><a id="fnr.140" class="footref" href="#fn.140" role="doc-backlink">1
 the same options.
 </p>
 
-<pre class="example" id="orge045dab">
+<pre class="example" id="org2a3f7e0">
 #+ATTR_LATEX: :options mathescape
 #+BEGIN_SRC emacs-lisp
   (defun Fib (n) ; $n_i = n_{i-2} + n_{i-1}$
@@ -14529,7 +14529,7 @@ another environment for each block, use the <code>:environment</code> parameter
 to specify a custom environment.
 </p>
 
-<pre class="example" id="org5e628fa">
+<pre class="example" id="org6bc6da0">
 #+ATTR_LATEX: :environment myverbatim
 #+BEGIN_EXAMPLE
   This sentence is false.
@@ -14547,7 +14547,7 @@ makes a special environment of the same name.  The backend also takes
 string.  For example:
 </p>
 
-<pre class="example" id="org6a2605d">
+<pre class="example" id="orgb8d1ebd">
 #+BEGIN_abstract
   We demonstrate how to solve the Syracuse problem.
 #+END_abstract
@@ -14563,7 +14563,7 @@ string.  For example:
 exports to
 </p>
 
-<pre class="example" id="org96cf3cf">
+<pre class="example" id="orgecc360d">
 \begin{abstract}
   We demonstrate how to solve the Syracuse problem.
 \end{abstract}
@@ -14580,7 +14580,7 @@ attribute.  It overrides standard <code>CAPTION</code> value, if any.  For
 example:
 </p>
 
-<pre class="example" id="orgf71aa8e">
+<pre class="example" id="org691b3bb">
 #+ATTR_LATEX: :caption \MyCaption{HeadingA}
 #+BEGIN_proof
   ...
@@ -14596,7 +14596,7 @@ The LaTeX export backend converts horizontal rules by the specified
 <code>:width</code> and <code>:thickness</code> attributes.  For example:
 </p>
 
-<pre class="example" id="org28a9d69">
+<pre class="example" id="org59911bd">
 #+ATTR_LATEX: :width .6\textwidth :thickness 0.8pt
 -----
 </pre>
@@ -14673,7 +14673,7 @@ value is that of <code>org-latex-default-quote-environment</code>: <code>"quote"
 included as an alternative to <code>quote</code> in standard LaTeX classes:
 </p>
 
-<pre class="example" id="orgb86910d">
+<pre class="example" id="orgd67b450">
 #+ATTR_LATEX: :environment quotation
 #+BEGIN_QUOTE
 some text...
@@ -14685,7 +14685,7 @@ To choose the <code>foreigndisplayquote</code> environment, included in the LaTe
 package <code>csquotes</code>, with the <code>german</code> option, use this syntax:
 </p>
 
-<pre class="example" id="org9805812">
+<pre class="example" id="org02325d2">
 #+LATEX_HEADER:\usepackage[autostyle=true]{csquotes}
 #+ATTR_LATEX: :environment foreigndisplayquote :options {german}
 #+BEGIN_QUOTE
@@ -14697,7 +14697,7 @@ some text in German...
 which is exported to LaTeX as
 </p>
 
-<pre class="example" id="orgcce1cff">
+<pre class="example" id="org1b63c61">
 \begin{foreigndisplayquote}{german}
 some text in German...
 \end{foreigndisplayquote}
@@ -14715,7 +14715,7 @@ to appear in the table of contents, use the property <code>UNNUMBERED</code> and
 set it to <code>toc</code>:
 </p>
 
-<pre class="example" id="org1e4762c">
+<pre class="example" id="org3861b06">
 :PROPERTIES:
 :UNNUMBERED: toc
 :END:
@@ -14727,7 +14727,7 @@ customise the variable <code>org-latex-toc-include-unnumbered</code> and
 set it to <code>t</code>:
 </p>
 
-<pre class="example" id="orgeee86f1">
+<pre class="example" id="org98dde27">
 (setq org-latex-toc-include-unnumbered t)
 </pre>
 
@@ -14740,7 +14740,7 @@ In this case, unnumbered sections will be included in the table of
 contents, unless you set the <code>UNNUMBERED</code> property to <code>notoc</code>:
 </p>
 
-<pre class="example" id="org91f6813">
+<pre class="example" id="org2ceb487">
 :PROPERTIES:
 :UNNUMBERED: notoc
 :END:
@@ -15044,7 +15044,7 @@ Specifying <code>:rel-width</code> property on an <code>ATTR_ODT</code> line con
 width of the table.  For example:
 </p>
 
-<pre class="example" id="orgb80b3ca">
+<pre class="example" id="org5583562">
 #+ATTR_ODT: :rel-width 50
 | Area/Month    |   Jan |   Feb |   Mar |   Sum |
 |---------------+-------+-------+-------+-------|
@@ -15137,7 +15137,7 @@ image scaling operations:
 To embed <code>img.png</code> as a 10 cm x 10 cm image, do the following:
 </p>
 
-<pre class="example" id="orga8c8c8a">
+<pre class="example" id="orgc54a85d">
 #+ATTR_ODT: :width 10 :height 10
 [[./img.png]]
 </pre></dd>
@@ -15146,7 +15146,7 @@ To embed <code>img.png</code> as a 10 cm x 10 cm image, do the following:
 To embed <code>img.png</code> at half its size, do the following:
 </p>
 
-<pre class="example" id="orgc9d8bbb">
+<pre class="example" id="orgaa620d6">
 #+ATTR_ODT: :scale 0.5
 [[./img.png]]
 </pre></dd>
@@ -15156,7 +15156,7 @@ To embed <code>img.png</code> with a width of 10 cm while retaining the
 original height:width ratio, do the following:
 </p>
 
-<pre class="example" id="org1a6fff9">
+<pre class="example" id="orga532cd7">
 #+ATTR_ODT: :width 10
 [[./img.png]]
 </pre></dd>
@@ -15166,7 +15166,7 @@ To embed <code>img.png</code> with a height of 10 cm while retaining the
 original height:width ratio, do the following:
 </p>
 
-<pre class="example" id="org5700cee">
+<pre class="example" id="orgddf11fc">
 #+ATTR_ODT: :height 10
 [[./img.png]]
 </pre></dd>
@@ -15186,7 +15186,7 @@ the <code>ATTR_ODT</code> line.
 To create an image that is anchored to a page:
 </p>
 
-<pre class="example" id="org4f02313">
+<pre class="example" id="orge377611">
 #+ATTR_ODT: :anchor page
 [[./img.png]]
 </pre>
@@ -15336,7 +15336,7 @@ file.  Each category has its own sequence.  A caption is just a label
 applied to these objects.
 </p>
 
-<pre class="example" id="org9ca3136">
+<pre class="example" id="orgb433bb9">
 #+CAPTION: Bell curve
 #+NAME:   fig:SED-HR4049
 [[./img/a.png]]
@@ -15524,7 +15524,7 @@ Enclose OpenDocument syntax in <code>@@odt:...@@</code> for inline markup.  For
 example, to highlight a region of text do the following:
 </p>
 
-<pre class="example" id="orge02faf5">
+<pre class="example" id="orge128831">
 @@odt:&lt;text:span text:style-name="Highlight"&gt;This is highlighted
 text&lt;/text:span&gt;@@.  But this is regular text.
 </pre>
@@ -15535,7 +15535,7 @@ text&lt;/text:span&gt;@@.  But this is regular text.
 below:
 </p>
 
-<pre class="example" id="org92d4dc3">
+<pre class="example" id="org3b91e10">
 &lt;style:style style:name="Highlight" style:family="text"&gt;
   &lt;style:text-properties fo:background-color="#ff0000"/&gt;
 &lt;/style:style&gt;
@@ -15546,7 +15546,7 @@ The ODT export backend can read one-liner options with <code>#+ODT:</code> in
 the Org file.  For example, to force a page break:
 </p>
 
-<pre class="example" id="orge516859">
+<pre class="example" id="orgb6e0f96">
 #+ODT: &lt;text:p text:style-name="PageBreak"/&gt;
 </pre>
 
@@ -15556,7 +15556,7 @@ the Org file.  For example, to force a page break:
 style as shown below.
 </p>
 
-<pre class="example" id="orga572ae7">
+<pre class="example" id="org4c4f0e5">
 &lt;style:style style:name="PageBreak" style:family="paragraph"
              style:parent-style-name="Text_20_body"&gt;
   &lt;style:paragraph-properties fo:break-before="page"/&gt;
@@ -15574,7 +15574,7 @@ For example, to create a one-off paragraph that uses bold text, do
 the following:
 </p>
 
-<pre class="example" id="org714d10f">
+<pre class="example" id="orga34251b">
 #+BEGIN_EXPORT odt
   &lt;text:p text:style-name="Text_20_body_20_bold"&gt;
   This paragraph is specially formatted and uses bold text.
@@ -15615,7 +15615,7 @@ table that follows:
 </code></pre>
 </div>
 
-<pre class="example" id="org8175670">
+<pre class="example" id="org498c80b">
 #+ATTR_ODT: :style TableWithHeaderRowAndColumn
 | Name  | Phone | Age |
 | Peter |  1234 |  17 |
@@ -15793,7 +15793,7 @@ To do this, specify the table style created in step (2) as part of
 the <code>ATTR_ODT</code> line as shown below.
 </p>
 
-<pre class="example" id="orgde81c7c">
+<pre class="example" id="org22757e5">
 #+ATTR_ODT: :style TableWithHeaderRowAndColumn
 | Name  | Phone | Age |
 | Peter |  1234 |  17 |
@@ -15952,7 +15952,7 @@ If one <code>AUTHOR</code> line is not sufficient, add multiple <code>SUBAUTHOR<
 keywords.  They have to be set in raw Texinfo code.
 </p>
 
-<pre class="example" id="orgda30d1a">
+<pre class="example" id="orgfb58501">
 #+AUTHOR: Jane Smith
 #+SUBAUTHOR: John Doe
 #+TEXINFO_PRINTED_TITLE: This Long Title@@inlinefmt{tex,@*} Is Broken in @TeX{}
@@ -15969,7 +15969,7 @@ itself does not appear in the structure of the document.
 Copyright information is printed on the back of the title page.
 </p>
 
-<pre class="example" id="org51f7b98">
+<pre class="example" id="org1d92a3a">
 * Legalese
   :PROPERTIES:
   :COPYING: t
@@ -15996,7 +15996,7 @@ hierarchy the file fits.
 Here is an example that writes to the Info directory file:
 </p>
 
-<pre class="example" id="org3453072">
+<pre class="example" id="orge30980a">
 #+TEXINFO_DIR_CATEGORY: Emacs
 #+TEXINFO_DIR_NAME: Org Mode
 #+TEXINFO_DIR_DESC: Outline-based notes management and organizer
@@ -16039,7 +16039,7 @@ a shorter menu entry, use the <code>ALT_TITLE</code> property (see <a href="#tab
 the default menu entry:
 </p>
 
-<pre class="example" id="org41dc9e4">
+<pre class="example" id="org4a54d0d">
 * Controlling Screen Display
   :PROPERTIES:
   :ALT_TITLE: Display
@@ -16079,7 +16079,7 @@ exports the headline as an unnumbered chapter or section command, and
 then inserts the index after its contents.
 </p>
 
-<pre class="example" id="orgcfb7e64">
+<pre class="example" id="orgdf75a64">
 * Concept Index
   :PROPERTIES:
   :INDEX: cp
@@ -16095,7 +16095,7 @@ Use any of the following three methods to insert or escape raw Texinfo
 code:
 </p>
 
-<pre class="example" id="org84e4f8d">
+<pre class="example" id="org8238c25">
 Richard @@texinfo:@sc{@@Stallman@@texinfo:}@@ commence' GNU.
 
 #+TEXINFO: @need800
@@ -16123,7 +16123,7 @@ the list.  The <code>:enum</code> attribute also let you start the list at a
 specific number, or switch to a lettered list, as illustrated here:
 </p>
 
-<pre class="example" id="org8fee056">
+<pre class="example" id="org851404f">
 #+ATTR_TEXINFO: :enum A
 1. Alpha
 2. Bravo
@@ -16156,7 +16156,7 @@ entry in the first column of the table.
 The following example illustrates all the attributes above:
 </p>
 
-<pre class="example" id="orgc1e54ce">
+<pre class="example" id="org7dc97b1">
 #+ATTR_TEXINFO: :table-type vtable :sep , :indic asis
 - foo, bar :: This is the common text for variables foo and bar.
 </pre>
@@ -16165,7 +16165,7 @@ The following example illustrates all the attributes above:
 becomes
 </p>
 
-<pre class="example" id="org554f0cc">
+<pre class="example" id="orgd8ee152">
 @vtable @asis
 @item foo
 @itemx bar
@@ -16181,7 +16181,7 @@ followed by another item, then the second item is transcoded to
 <code>@itemx</code>.  This example is transcoded to the same output as above.
 </p>
 
-<pre class="example" id="orga87a40e">
+<pre class="example" id="org68b7177">
 #+ATTR_TEXINFO: :table-type vtable :indic asis :compact t
 - foo ::
 - bar ::
@@ -16210,7 +16210,7 @@ using multiple tables (such as <code>@vtable</code>) and definition commands
 (such as <code>@defun</code>).
 </p>
 
-<pre class="example" id="orgeef4de8">
+<pre class="example" id="orgc9a9e15">
 - Function: org-texinfo-drawer drawer contents info ::
   Transcode a DRAWER element from Org to Texinfo.
 </pre>
@@ -16219,7 +16219,7 @@ using multiple tables (such as <code>@vtable</code>) and definition commands
 becomes
 </p>
 
-<pre class="example" id="org37423ec">
+<pre class="example" id="org359b93a">
 @defun org-texinfo-drawer drawer contents info ::
   Transcode a DRAWER element from Org to Texinfo.
 @end defun
@@ -16242,7 +16242,7 @@ supported because it provides a convenient shorthand, as illustrated
 here:
 </p>
 
-<pre class="example" id="org845227d">
+<pre class="example" id="orgc01ab4c">
 - Key: C-c C-c (do-something) ::
   This command does something.
 
@@ -16254,7 +16254,7 @@ here:
 becomes
 </p>
 
-<pre class="example" id="org096368a">
+<pre class="example" id="orgdd4a359">
 @table @asis
 @item @kbd{C-c C-c} (@code{do-something})
 @kindex C-c C-c
@@ -16282,7 +16282,7 @@ fractions of line length, use the <code>:columns</code> attribute.  See example
 below.
 </p>
 
-<pre class="example" id="org8bf6c67">
+<pre class="example" id="org29ff981">
 #+ATTR_TEXINFO: :columns .5 .5
 | a cell | another cell |
 </pre>
@@ -16299,7 +16299,7 @@ use <code>:width</code> and <code>:height</code> attributes.  For alternate text
 and specify the text using Texinfo code, as shown in the example:
 </p>
 
-<pre class="example" id="org49ca7d1">
+<pre class="example" id="orgf541e32">
 #+ATTR_TEXINFO: :width 1in :alt Alternate @i{text}
 [[ridt.pdf]]
 </pre>
@@ -16314,7 +16314,7 @@ You can write the text of a quotation within a quote block (see
 the quotation with the <code>:tag</code> attribute.
 </p>
 
-<pre class="example" id="orgb65ef8e">
+<pre class="example" id="orgc87697d">
 #+ATTR_TEXINFO: :tag Warning
 #+BEGIN_QUOTE
 Striking your thumb with a hammer may cause severe pain and discomfort.
@@ -16325,7 +16325,7 @@ Striking your thumb with a hammer may cause severe pain and discomfort.
 To specify the author of the quotation, use the <code>:author</code> attribute.
 </p>
 
-<pre class="example" id="org66c2d61">
+<pre class="example" id="orgf9b3878">
 #+ATTR_TEXINFO: :author King Arthur
 #+BEGIN_QUOTE
 The Lady of the Lake, her arm clad in the purest shimmering samite,
@@ -16352,7 +16352,7 @@ make that easier the function <code>org-texinfo-kbd-macro</code> is provided,
 which is intended to be used like this:
 </p>
 
-<pre class="example" id="org7d85efb">
+<pre class="example" id="orge2a0544">
 #+macro: kbd (eval (org-texinfo-kbd-macro $1))
 
 Type {{{kbd(C-c SPC)}}}.
@@ -16362,7 +16362,7 @@ Type {{{kbd(C-c SPC)}}}.
 which becomes
 </p>
 
-<pre class="example" id="orgf0ae8c8">
+<pre class="example" id="org1f2e064">
 Type @kbd{C-c @key{SPC}}.
 </pre>
 </div>
@@ -16383,7 +16383,7 @@ the same name.  It also adds any <code>:options</code> attributes to the end of
 the command, as shown in this example:
 </p>
 
-<pre class="example" id="orgc306631">
+<pre class="example" id="orgffc4bef">
 #+ATTR_TEXINFO: :options org-org-export-to-org ...
 #+BEGIN_defun
   A somewhat obsessive function name.
@@ -16394,7 +16394,7 @@ the command, as shown in this example:
 becomes
 </p>
 
-<pre class="example" id="org046cfd9">
+<pre class="example" id="orgecaa2e0">
 @defun org-org-export-to-org ...
   A somewhat obsessive function name.
 @end defun
@@ -16410,7 +16410,7 @@ Here is a more detailed example Org file.  See
 Texinfo code.
 </p>
 
-<pre class="example" id="org0caa26b">
+<pre class="example" id="org6d975db">
 #+TITLE: GNU Sample {{{version}}}
 #+SUBTITLE: for version {{{version}}}, {{{updated}}}
 #+AUTHOR: A.U. Thor
@@ -16867,7 +16867,7 @@ a code block in the same Org file, which is a handy location for
 debugging.
 </p>
 
-<pre class="example" id="orgf83a658">
+<pre class="example" id="orgde1d696">
 #+BIND: org-export-filter-timestamp-functions (tmp-f-timestamp)
 #+BIND: org-export-filter-strike-through-functions (tmp-f-strike-through)
 #+BEGIN_SRC emacs-lisp :exports results :results none
@@ -18537,7 +18537,7 @@ to HTML, the following links all point to a dedicated anchor in
 <code>foo.html</code>.
 </p>
 
-<pre class="example" id="orgfeb89ca">
+<pre class="example" id="org57bb3bb">
 [[file:foo.org::*heading]]
 [[file:foo.org::#custom-id]]
 [[file:foo.org::target]]
@@ -18623,7 +18623,7 @@ Index entries are specified with <code>INDEX</code> keyword.  An entry that
 contains an exclamation mark creates a sub item.
 </p>
 
-<pre class="example" id="org733b907">
+<pre class="example" id="org4ed51f6">
 *** Curriculum Vitae
 #+INDEX: CV
 #+INDEX: Application!CV
@@ -18885,7 +18885,7 @@ globally with <code>org-cite-global-bibliography</code>, or locally using one or
 more &ldquo;bibliography&rdquo; keywords.
 </p>
 
-<pre class="example" id="orgad9f360">
+<pre class="example" id="org2ac5b5e">
 #+bibliography: SomeFile.bib
 #+bibliography: /some/other/file.json
 #+bibliography: "/some/file/with spaces/in its name.bib"
@@ -19205,7 +19205,7 @@ an Org comment or within a fixed width section.
 Here is an example source code block in the Emacs Lisp language:
 </p>
 
-<pre class="example" id="orgff454f0">
+<pre class="example" id="org4d45406">
 #+BEGIN_SRC emacs-lisp
   (defun org-xor (a b)
      "Exclusive or."
@@ -19302,7 +19302,7 @@ shown below.
 A source code block conforms to this structure:
 </p>
 
-<pre class="example" id="orgf6cd2fc">
+<pre class="example" id="orga2ddd52">
 #+NAME: &lt;name&gt;
 #+BEGIN_SRC &lt;language&gt; &lt;switches&gt; &lt;header arguments&gt;
   &lt;body&gt;
@@ -19405,7 +19405,7 @@ the <code>org-babel-default-header-args</code> variable, which defaults to the
 following values:
 </p>
 
-<pre class="example" id="org3970833">
+<pre class="example" id="org8fc7334">
 :session    =&gt; "none"
 :results    =&gt; "replace"
 :exports    =&gt; "code"
@@ -19421,7 +19421,7 @@ different default header arguments defined in
 <code>org-babel-default-inline-header-args</code>:
 </p>
 
-<pre class="example" id="orgf1e82fb">
+<pre class="example" id="org3a354b8">
 :session    =&gt; "none"
 :results    =&gt; "replace"
 :exports    =&gt; "results"
@@ -19477,7 +19477,7 @@ executions for all blocks, not just R code blocks; no results inserted
 for any block.
 </p>
 
-<pre class="example" id="orgbe32c43">
+<pre class="example" id="org8196327">
 #+PROPERTY: header-args:R  :session *R*
 #+PROPERTY: header-args    :results silent
 </pre>
@@ -19494,7 +19494,7 @@ In this example, <code>:cache</code> defaults to <code>yes</code> for all code b
 subtree.
 </p>
 
-<pre class="example" id="org09984a1">
+<pre class="example" id="org42efaea">
 * sample header
   :PROPERTIES:
   :header-args:    :cache yes
@@ -19513,7 +19513,7 @@ Language-specific header arguments are also read from properties
 identifier.  For example,
 </p>
 
-<pre class="example" id="org4685125">
+<pre class="example" id="org3e93135">
 * Heading
   :PROPERTIES:
   :header-args:clojure:    :session *clojure-1*
@@ -19548,7 +19548,7 @@ ignore results of the code execution.  Setting <code>:exports</code> to <code>co
 exports only the body of the code block to HTML or LaTeX.
 </p>
 
-<pre class="example" id="org4d63e90">
+<pre class="example" id="org8c85e69">
 #+NAME: factorial
 #+BEGIN_SRC haskell :results silent :exports code :var n=0
   fac 0 = 1
@@ -19575,7 +19575,7 @@ be removed at some point.
 Multi-line header arguments on an unnamed code block:
 </p>
 
-<pre class="example" id="orge9e35e9">
+<pre class="example" id="org8c029d4">
 #+HEADER: :var data1=1
 #+BEGIN_SRC emacs-lisp :var data2=2
    (message "data1:%S, data2:%S" data1 data2)
@@ -19589,7 +19589,7 @@ Multi-line header arguments on an unnamed code block:
 Multi-line header arguments on a named code block:
 </p>
 
-<pre class="example" id="org9342f74">
+<pre class="example" id="orgfd06bcd">
 #+NAME: named-block
 #+HEADER: :var data=2
 #+BEGIN_SRC emacs-lisp
@@ -19684,7 +19684,7 @@ Here are examples of passing values by reference:
 A table named with a <code>NAME</code> keyword.
 </p>
 
-<pre class="example" id="org209d5bb">
+<pre class="example" id="orgfc54b45">
 #+NAME: example-table
 | 1 |
 | 2 |
@@ -19717,7 +19717,7 @@ table does not contain any horizontal rule.  When set to <code>no</code>, Org
 does not pre-process column names at all.
 </p>
 
-<pre class="example" id="org8e5ad8b">
+<pre class="example" id="orgecfcec8">
 #+NAME: less-cols
 | a |
 |---|
@@ -19745,7 +19745,7 @@ ignore <code>rownames</code> header argument because of the ease of
 table-handling in Emacs.
 </p>
 
-<pre class="example" id="org972c3cf">
+<pre class="example" id="orgc0793bf">
 #+NAME: with-rownames
 | one | 1 | 2 | 3 | 4 |  5 |
 | two | 6 | 7 | 8 | 9 | 10 |
@@ -19770,7 +19770,7 @@ a colon, for example: <code>:var table=other-file.org:example-table</code>.
 A simple named list.
 </p>
 
-<pre class="example" id="org00993f1">
+<pre class="example" id="org512cde6">
 #+NAME: example-list
 - simple
   - not
@@ -19795,7 +19795,7 @@ A code block name, as assigned by <code>NAME</code> keyword from the example
 above, optionally followed by parentheses.
 </p>
 
-<pre class="example" id="org5d1bc28">
+<pre class="example" id="orgff93d4e">
 #+BEGIN_SRC emacs-lisp :var length=table-length()
   (* 2 length)
 #+END_SRC
@@ -19810,7 +19810,7 @@ parentheses and optional arguments passed within the parentheses.
 The block is evaluated with point at its location.
 </p>
 
-<pre class="example" id="org45bc3ef">
+<pre class="example" id="orgf9410b0">
 #+NAME: double
 #+BEGIN_SRC emacs-lisp :var input=8
   (* 2 input)
@@ -19833,7 +19833,7 @@ A code block or literal example block named with a <code>NAME</code> keyword,
 followed by brackets (optional for example blocks).
 </p>
 
-<pre class="example" id="org6dddbd2">
+<pre class="example" id="org0784e14">
 #+NAME: literal-example
 #+BEGIN_EXAMPLE
   A literal example
@@ -19862,7 +19862,7 @@ the last cell of the first row the table <code>example-table</code> to the
 variable <code>data</code>:
 </p>
 
-<pre class="example" id="orgaee2585">
+<pre class="example" id="orgc489d2d">
 #+NAME: example-table
 | 1 | a |
 | 2 | b |
@@ -19884,7 +19884,7 @@ example the following assigns the middle three rows of <code>example-table</code
 to <code>data</code>.
 </p>
 
-<pre class="example" id="org77b3712">
+<pre class="example" id="org8a2976f">
 #+NAME: example-table
 | 1 | a |
 | 2 | b |
@@ -19908,7 +19908,7 @@ To pick the entire range, use an empty index, or the single character
 reference the first column only.
 </p>
 
-<pre class="example" id="org6fe9aee">
+<pre class="example" id="orga8cb2a7">
 #+NAME: example-table
 | 1 | a |
 | 2 | b |
@@ -19929,7 +19929,7 @@ referencing can handle any number of dimensions.  Commas delimit
 multiple dimensions, as shown below.
 </p>
 
-<pre class="example" id="org8996a38">
+<pre class="example" id="orge653b34">
 #+NAME: 3D
 #+BEGIN_SRC emacs-lisp
   '(((1  2  3)  (4  5  6)  (7  8  9))
@@ -19962,7 +19962,7 @@ reliability here because the file&rsquo;s name could change once the code in
 the block starts executing.
 </p>
 
-<pre class="example" id="orga31e4ac">
+<pre class="example" id="org8277c7f">
 #+BEGIN_SRC sh :var filename=(buffer-file-name) :exports both
   wc -w $filename
 #+END_SRC
@@ -19973,7 +19973,7 @@ Note that values read from tables and lists are not mistakenly
 evaluated as Emacs Lisp code, as illustrated in the following example.
 </p>
 
-<pre class="example" id="org9abd771">
+<pre class="example" id="orgc8b1cb3">
 #+NAME: table
 | (a b c) |
 
@@ -20051,7 +20051,7 @@ For example, to save the plot file in the <code>Work/</code> folder of the home
 directory&mdash;notice tilde is expanded:
 </p>
 
-<pre class="example" id="orgc416206">
+<pre class="example" id="orgf6fbfad">
 #+BEGIN_SRC R :file myplot.png :dir ~/Work
   matplot(matrix(rnorm(100), 10), type="l")
 #+END_SRC
@@ -20062,7 +20062,7 @@ To evaluate the code block on a remote machine, supply a remote
 directory name using Tramp syntax.  For example:
 </p>
 
-<pre class="example" id="orgd326693">
+<pre class="example" id="org34be813">
 #+BEGIN_SRC R :file plot.png :dir /scp:dand@yakuba.princeton.edu:
   plot(1:10, main=system("hostname", intern=TRUE))
 #+END_SRC
@@ -20175,7 +20175,7 @@ buffer or from the &ldquo;Library of Babel&rdquo; (see <a href="#library-of-babe
 The syntax for <code>CALL</code> keyword is:
 </p>
 
-<pre class="example" id="org5de842a">
+<pre class="example" id="orgdbb783c">
 #+CALL: &lt;name&gt;(&lt;arguments&gt;)
 #+CALL: &lt;name&gt;[&lt;inside header arguments&gt;](&lt;arguments&gt;) &lt;end header arguments&gt;
 </pre>
@@ -20184,7 +20184,7 @@ The syntax for <code>CALL</code> keyword is:
 The syntax for inline named code blocks is:
 </p>
 
-<pre class="example" id="org146dc81">
+<pre class="example" id="orge79fe56">
 ... call_&lt;name&gt;(&lt;arguments&gt;) ...
 ... call_&lt;name&gt;[&lt;inside header arguments&gt;](&lt;arguments&gt;)[&lt;end header arguments&gt;] ...
 </pre>
@@ -20324,7 +20324,7 @@ In this example, both functions are cached.  But <code>caller</code> runs only i
 the result from <code>random</code> has changed since the last run.
 </p>
 
-<pre class="example" id="orgffdc5f2">
+<pre class="example" id="orgbe510c6">
 #+NAME: random
 #+BEGIN_SRC R :cache yes
   runif(+1)
@@ -20437,7 +20437,7 @@ those <code>hline</code> symbols raise unbound variable errors.  A <code>yes</co
 accepts such lines, as demonstrated in the following example.
 </p>
 
-<pre class="example" id="org6f06302">
+<pre class="example" id="org33f1c10">
 #+NAME: many-cols
 | a | b | c |
 |---+---+---|
@@ -20487,7 +20487,7 @@ Org first tries to generate the filename from the value of the
 Org assumes it is the current directory.
 </p>
 
-<pre class="example" id="orgdc097ec">
+<pre class="example" id="org3e40552">
 #+BEGIN_SRC asymptote :results value file :file circle.pdf :output-dir img/
   size(2cm);
   draw(unitcircle);
@@ -20506,7 +20506,7 @@ Result can also be interpreted as path to file.  See <code>:results
   link</code>.
 </p>
 
-<pre class="example" id="org0086e4a">
+<pre class="example" id="org6ac9e40">
 #+name: circle
 #+BEGIN_SRC asymptote :results value file :file-ext pdf
   size(2cm);
@@ -20533,7 +20533,7 @@ The <code>file-mode</code> header argument defines the file permissions.  To
 make it executable, use <code>:file-mode (identity #o755)</code>.
 </p>
 
-<pre class="example" id="orga865869">
+<pre class="example" id="org2622380">
 #+BEGIN_SRC shell :results file :file script.sh :file-mode (identity #o755)
   echo "#!/bin/bash"
   echo "echo Hello World"
@@ -20577,7 +20577,7 @@ expected to generate the file by its side effects only, as in the
 following example:
 </p>
 
-<pre class="example" id="org7b1a10d">
+<pre class="example" id="org454d6f0">
 #+begin_src shell :results file link :file "org-mode-unicorn.svg"
   wget -c "https://orgmode.org/resources/img/org-mode-unicorn.svg"
 #+end_src
@@ -20609,7 +20609,7 @@ appending strings to <code>#+BEGIN_</code> and <code>#+END_</code>, except if th
 the <code>results</code> value listed above.  E.g.,
 </p>
 
-<pre class="example" id="org7e5a9a6">
+<pre class="example" id="orgc0502e9">
 #+BEGIN_SRC emacs-lisp :results html :wrap EXPORT markdown
 "&lt;blink&gt;Welcome back to the 90's&lt;/blink&gt;"
 #+END_SRC
@@ -20675,7 +20675,7 @@ action.  The first one shows how to attach an <code>ATTR_LATEX</code> keyword
 using <code>post</code>.
 </p>
 
-<pre class="example" id="org08dddf1">
+<pre class="example" id="org4a82943">
 #+NAME: attr_wrap
 #+BEGIN_SRC sh :var data="" :var width="\\textwidth" :results output
   echo "#+ATTR_LATEX: :width $width"
@@ -20703,7 +20703,7 @@ The second example shows use of <code>colnames</code> header argument in <code>p
 to pass data between code blocks.
 </p>
 
-<pre class="example" id="orgd9a45bd">
+<pre class="example" id="orgac23cd4">
 #+NAME: round-tbl
 #+BEGIN_SRC emacs-lisp :var tbl="" fmt="%.3f"
   (mapcar (lambda (row)
@@ -21207,7 +21207,7 @@ In the most simple case, the contents of a single source block is
 inserted within other blocks.  Thus, in following example,
 </p>
 
-<pre class="example" id="org607ad95">
+<pre class="example" id="orgf89ea5f">
 #+NAME: initialization
 #+BEGIN_SRC emacs-lisp
   (setq sentence "Never a foot too far, even.")
@@ -21223,7 +21223,7 @@ inserted within other blocks.  Thus, in following example,
 the second code block is expanded as
 </p>
 
-<pre class="example" id="orgfaa8057">
+<pre class="example" id="orgaa5c77e">
 #+BEGIN_SRC emacs-lisp :noweb yes
   (setq sentence "Never a foot too far, even.")
   (reverse sentence)
@@ -21243,7 +21243,7 @@ the source code in each block is extracted for concatenation to a pure
 code file when tangled.
 </p>
 
-<pre class="example" id="orgc64d714">
+<pre class="example" id="orgec49dde">
 #+BEGIN_SRC sh :tangle yes :noweb yes :shebang #!/bin/sh
   &lt;&lt;fullest-disk&gt;&gt;
 #+END_SRC
@@ -21295,7 +21295,7 @@ when noweb style references are used with parentheses versus without.
 Given:
 </p>
 
-<pre class="example" id="org873f07c">
+<pre class="example" id="org42215f1">
 #+NAME: some-code
 #+BEGIN_SRC python :var num=0 :results output :exports none
 print(num*10)
@@ -21306,7 +21306,7 @@ print(num*10)
 this code block:
 </p>
 
-<pre class="example" id="orga3200bf">
+<pre class="example" id="org4401e50">
 #+BEGIN_SRC text :noweb yes
   &lt;&lt;some-code&gt;&gt;
 #+END_SRC
@@ -21325,7 +21325,7 @@ Below, a similar noweb style reference is used, but with parentheses,
 while setting a variable <code>num</code> to 10:
 </p>
 
-<pre class="example" id="orgb840ee1">
+<pre class="example" id="org771e685">
 #+BEGIN_SRC text :noweb yes
   &lt;&lt;some-code(num=10)&gt;&gt;
 #+END_SRC
@@ -21348,7 +21348,7 @@ SQL comment syntax, each line of the expanded noweb reference is
 commented.  With:
 </p>
 
-<pre class="example" id="org4bf7464">
+<pre class="example" id="org2800de0">
 #+NAME: example
 #+BEGIN_SRC text
   this is the
@@ -21360,7 +21360,7 @@ commented.  With:
 this code block:
 </p>
 
-<pre class="example" id="org00e76cd">
+<pre class="example" id="org528daca">
 #+BEGIN_SRC sql :noweb yes
  ---&lt;&lt;example&gt;&gt;
 #+END_SRC
@@ -21370,7 +21370,7 @@ this code block:
 expands to:
 </p>
 
-<pre class="example" id="orgfa6626d">
+<pre class="example" id="org026d50a">
 #+BEGIN_SRC sql :noweb yes
  ---this is the
  ---multi-line body of example
@@ -21387,7 +21387,7 @@ This feature can also be used for management of indentation in
 exported code snippets.  With:
 </p>
 
-<pre class="example" id="org31c8782">
+<pre class="example" id="org8a747ef">
 #+NAME: if-true
 #+BEGIN_SRC python :exports none
 print('do things when true')
@@ -21403,7 +21403,7 @@ print('do things when false')
 this code block:
 </p>
 
-<pre class="example" id="org1920a01">
+<pre class="example" id="orgd6bb0db">
 #+begin_src python :noweb yes :results output
 if true:
     &lt;&lt;if-true&gt;&gt;
@@ -21416,7 +21416,7 @@ else:
 expands to:
 </p>
 
-<pre class="example" id="org8845eb8">
+<pre class="example" id="orgff5842b">
 if true:
     print('do things when true')
 else:
@@ -21428,7 +21428,7 @@ This prefix behavior can be turned off in a block by setting the
 <code>noweb-prefix</code> header argument to <code>no</code>, as in:
 </p>
 
-<pre class="example" id="org384c54e">
+<pre class="example" id="org1361208">
 #+BEGIN_SRC elisp :noweb-prefix no
   (setq example-data "&lt;&lt;example&gt;&gt;")
 #+END_SRC
@@ -21438,7 +21438,7 @@ This prefix behavior can be turned off in a block by setting the
 which expands to:
 </p>
 
-<pre class="example" id="org01e240c">
+<pre class="example" id="org4b5e897">
 (setq example-data "this is the
 multi-line body of example")
 </pre>
@@ -21674,7 +21674,7 @@ The sample script shows batch processing of multiple files using
 <code>org-babel-tangle</code>.
 </p>
 
-<pre class="example" id="orgd118086">
+<pre class="example" id="org13c4c42">
 #!/bin/sh
 # Tangle files with Org mode
 #
@@ -21906,7 +21906,7 @@ scheme, as shown on the right in the following table.  It displays
 only one star and indents text to line up with the heading:
 </p>
 
-<pre class="example" id="org63d3c93">
+<pre class="example" id="orga1eb3a4">
 * Top level headline             |    * Top level headline
 ** Second level                  |      * Second level
 *** Third level                  |        * Third level
@@ -21987,7 +21987,7 @@ face <code>org-hide</code> to them.  For per-file preference, use these file
 <code>STARTUP</code> options:
 </p>
 
-<pre class="example" id="org1904396">
+<pre class="example" id="orgc12aae0">
 #+STARTUP: hidestars
 #+STARTUP: showstars
 </pre></dd>
@@ -21998,7 +21998,7 @@ the outline to create more indentation.  On a per-file level,
 control this with:
 </p>
 
-<pre class="example" id="org5ecafbf">
+<pre class="example" id="org19e253d">
 #+STARTUP: odd
 #+STARTUP: oddeven
 </pre>
@@ -22929,7 +22929,7 @@ from trusted sources.  Be wary of customizing variables that remove
 or alter default security measures.
 </p>
 
-<div class="defopt" id="org87a5573">
+<div class="defopt" id="org2a4aee0">
 <p>
 When <code>t</code>, Org prompts the user for confirmation before executing
 each code block.  When <code>nil</code>, Org executes code blocks without
@@ -22962,14 +22962,14 @@ have a potential risk.  Org therefore prompts the user when it
 encounters such links.  The customization variables are:
 </p>
 
-<div class="defopt" id="org8655fb7">
+<div class="defopt" id="orgf7819b7">
 <p>
 Function that prompts the user before executing a shell link.
 </p>
 
 </div>
 
-<div class="defopt" id="orgcd7baf7">
+<div class="defopt" id="orgeeb580d">
 <p>
 Function that prompts the user before executing an Emacs Lisp link.
 </p>
@@ -23238,7 +23238,7 @@ To use this feature from a browser, add a bookmark with an arbitrary
 name, e.g., <code>Org: store-link</code> and enter this as <i>Location</i>:
 </p>
 
-<pre class="example" id="orgd55c0a4">
+<pre class="example" id="org4faab5f">
 javascript:location.href='org-protocol://store-link?' +
       new URLSearchParams({url:location.href, title:document.title});void(0);
 </pre>
@@ -23247,7 +23247,7 @@ javascript:location.href='org-protocol://store-link?' +
 Title is an optional parameter.  Another expression was recommended earlier:
 </p>
 
-<pre class="example" id="org3be56c0">
+<pre class="example" id="org9a4f016">
 javascript:location.href='org-protocol://store-link?url='+
       encodeURIComponent(location.href);void(0);
 </pre>
@@ -23274,7 +23274,7 @@ To use this feature, add a bookmark with an arbitrary name, e.g.,
 <code>Org: capture</code>, and enter this as <code>Location</code>:
 </p>
 
-<pre class="example" id="orge37f026">
+<pre class="example" id="org203d05f">
 javascript:location.href='org-protocol://capture?' +
       new URLSearchParams({
             template: 'x', url: window.location.href,
@@ -23286,7 +23286,7 @@ javascript:location.href='org-protocol://capture?' +
 You might have seen another expression:
 </p>
 
-<pre class="example" id="org970d3fd">
+<pre class="example" id="org2d4732d">
 javascript:location.href='org-protocol://capture?template=x'+
       '&amp;url='+encodeURIComponent(window.location.href)+
       '&amp;title='+encodeURIComponent(document.title)+
@@ -23306,7 +23306,7 @@ The capture template to be used can be specified in the bookmark (like
 placeholders are available:
 </p>
 
-<pre class="example" id="orga585074">
+<pre class="example" id="org164e90a">
 %:link          The URL
 %:description   The webpage title
 %:annotation    Equivalent to [[%:link][%:description]]
@@ -23323,7 +23323,7 @@ sources when reading a document.  To that effect, you can use
 a bookmark with the following location:
 </p>
 
-<pre class="example" id="orgfbaa161">
+<pre class="example" id="orga87585c">
 javascript:location.href='org-protocol://open-source?url='+
       encodeURIComponent(location.href);void(0)
 </pre>
@@ -23463,7 +23463,7 @@ It&rsquo;s possible to use different keys for different headings by
 specifying the respective key as property <code>CRYPTKEY</code>, e.g.:
 </p>
 
-<pre class="example" id="org7d9f431">
+<pre class="example" id="org01332db">
 * Totally secret :crypt:
   :PROPERTIES:
   :CRYPTKEY: 0x0123456789012345678901234567890123456789
@@ -24123,7 +24123,7 @@ RECEIVE ORGTBL</code>.  They have to appear as comments in the current mode.
 If the mode is C, then:
 </p>
 
-<pre class="example" id="org78b1e95">
+<pre class="example" id="org0564ccb">
 /* BEGIN RECEIVE ORGTBL table_name */
 /* END RECEIVE ORGTBL table_name */
 </pre>
@@ -24189,7 +24189,7 @@ name.  For example, if <code>salesfigures</code> is the name, the template
 inserts:
 </p>
 
-<pre class="example" id="orgb83f45f">
+<pre class="example" id="orgcd794e9">
 % BEGIN RECEIVE ORGTBL salesfigures
 % END RECEIVE ORGTBL salesfigures
 \begin{comment}
@@ -24206,7 +24206,7 @@ the table is ready for data entry.  It can even use spreadsheet
 features<sup><a id="fnr.171" class="footref" href="#fn.171" role="doc-backlink">171</a></sup>:
 </p>
 
-<pre class="example" id="org24ecad5">
+<pre class="example" id="orgde2a590">
 % BEGIN RECEIVE ORGTBL salesfigures
 % END RECEIVE ORGTBL salesfigures
 \begin{comment}
@@ -24232,7 +24232,7 @@ the first two lines of the source table.  Also, the command has to
 <i>splice</i> out the target table without the header and footer.
 </p>
 
-<pre class="example" id="orgf1d3c91">
+<pre class="example" id="org1ed5e8d">
 \begin{tabular}{lrrr}
 Month &amp; \multicolumn{1}{c}{Days} &amp; Nr.\ sold &amp; per day\\
 % BEGIN RECEIVE ORGTBL salesfigures
@@ -24258,7 +24258,7 @@ control output, see <a href="#translator-functions">Translator functions</a>:
 </p>
 
 <dl class="org-dl">
-<dt><code>:splice BOOLEAN</code></dt><dd>When {{{var(BOOLEAN}}} is non-<code>nil</code>, return only table body lines;
+<dt><code>:splice BOOLEAN</code></dt><dd>When <code>BOOLEAN</code> is non-<code>nil</code>, return only table body lines;
 i.e., not wrapped in <code>tabular</code> environment.  Default is <code>nil</code>.</dd>
 
 <dt><code>:fmt FMT</code></dt><dd>Format string to warp each field.  It should contain <code>%s</code> for the
@@ -24361,7 +24361,7 @@ Dynamic blocks can have names and function parameters.  The syntax is
 similar to source code block specifications:
 </p>
 
-<pre class="example" id="org6b801c2">
+<pre class="example" id="org362c341">
 #+BEGIN: myblock :parameter1 value1 :parameter2 value2 ...
   ...
 #+END:
@@ -24395,7 +24395,7 @@ The following is an example of a dynamic block and a block writer function
 that updates the time when the function was last run:
 </p>
 
-<pre class="example" id="org77fe7f4">
+<pre class="example" id="orgce70dfc">
 #+BEGIN: block-update-time :format "on %m/%d/%Y at %H:%M"
   ...
 #+END:
@@ -24624,7 +24624,7 @@ line prints items tagged with <code>shop</code>, but excludes items tagged with
 <code>NewYork</code>:
 </p>
 
-<pre class="example" id="orgb247fb1">
+<pre class="example" id="orgf0e4215">
 emacs -batch -l ~/.emacs                                      \
       -eval '(org-batch-agenda "+shop-NewYork")' | lpr
 </pre>
@@ -24633,7 +24633,7 @@ emacs -batch -l ~/.emacs                                      \
 An example showing on-the-fly parameter modifications:
 </p>
 
-<pre class="example" id="orgcabdfd6">
+<pre class="example" id="orgb3e1e67">
 emacs -batch -l ~/.emacs                                      \
    -eval '(org-batch-agenda "a"                               \
            org-agenda-span (quote month)                      \
@@ -24774,7 +24774,7 @@ Here is a description of the functions that can be used to work with
 properties.
 </p>
 
-<div class="defun" id="orga53081e">
+<div class="defun" id="org5bb659f">
 <p>
 Get all properties of the entry at point-or-marker POM.
 This includes the TODO keyword, the tags, time strings for deadline,
@@ -24788,7 +24788,7 @@ WHICH is <code>special</code> or <code>standard</code>, only get that subclass.
 
 </div>
 
-<div class="defun" id="orgae7461c">
+<div class="defun" id="orgf9e6eed">
 <p>
 Get value of PROPERTY for entry at point-or-marker
 POM.  By default, this only looks at properties defined
@@ -24802,7 +24802,7 @@ inheritance.
 
 </div>
 
-<div class="defun" id="orgef7eedd">
+<div class="defun" id="orgfbcc391">
 <p>
 Delete the property PROPERTY from entry at point-or-marker
 POM.
@@ -24810,7 +24810,7 @@ POM.
 
 </div>
 
-<div class="defun" id="org22922ca">
+<div class="defun" id="orgb1b9aeb">
 <p>
 Set PROPERTY to VALUES for entry at
 point-or-marker POM.
@@ -24818,21 +24818,21 @@ point-or-marker POM.
 
 </div>
 
-<div class="defun" id="org23fcb09">
+<div class="defun" id="org46bf731">
 <p>
 Get all property keys in the current buffer.
 </p>
 
 </div>
 
-<div class="defun" id="org740b8a4">
+<div class="defun" id="orgd19cd61">
 <p>
 Insert a property drawer for the current entry.
 </p>
 
 </div>
 
-<div class="defun" id="orgc988e7c">
+<div class="defun" id="org1b0d9d0">
 <p>
 Set PROPERTY at point-or-marker POM to
 VALUES.  VALUES should be a list of strings.
@@ -24841,7 +24841,7 @@ They are concatenated, with spaces as separators.
 
 </div>
 
-<div class="defun" id="org9750cfb">
+<div class="defun" id="org4b0f3f7">
 <p>
 Treat the value of the property PROPERTY as
 a whitespace-separated list of values and return the values as a list
@@ -24850,7 +24850,7 @@ of strings.
 
 </div>
 
-<div class="defun" id="org11a3e7c">
+<div class="defun" id="orgb5abe51">
 <p>
 Treat the value of the property PROPERTY as
 a whitespace-separated list of values and make sure that
@@ -24859,7 +24859,7 @@ VALUE is in this list.
 
 </div>
 
-<div class="defun" id="org361f8bc">
+<div class="defun" id="orgf5565ca">
 <p>
 Treat the value of the property PROPERTY as
 a whitespace-separated list of values and make sure that
@@ -24868,7 +24868,7 @@ VALUE is <i>not</i> in this list.
 
 </div>
 
-<div class="defun" id="orgb91fe81">
+<div class="defun" id="org05de028">
 <p>
 Treat the value of the property PROPERTY as
 a whitespace-separated list of values and check if VALUE is
@@ -24877,7 +24877,7 @@ in this list.
 
 </div>
 
-<div class="defopt" id="org319b18a">
+<div class="defopt" id="org33e0007">
 <p>
 Hook for functions supplying allowed values for a specific property.
 The functions must take a single argument, the name of the property,
@@ -24901,7 +24901,7 @@ execute arbitrary functions for each or selected entries.  The main
 entry point for this API is:
 </p>
 
-<div class="defun" id="org8499c92">
+<div class="defun" id="orgc33acb1">
 <p>
 Call FUNC at each headline selected by MATCH in
 SCOPE.
@@ -24976,7 +24976,7 @@ The mapping routine can call any arbitrary function, even functions
 that change metadata or query the property API (see <a href="#using-the-property-api">Using the Property API</a>).  Here are some handy functions:
 </p>
 
-<div class="defun" id="org862953c">
+<div class="defun" id="org4d4db37">
 <p>
 Change the TODO state of the entry.  See the docstring of the
 functions for the many possible values for the argument
@@ -24985,7 +24985,7 @@ ARG.
 
 </div>
 
-<div class="defun" id="org71124c9">
+<div class="defun" id="orgf0e801b">
 <p>
 Change the priority of the entry.  See the docstring of this function
 for the possible values for ACTION.
@@ -24993,7 +24993,7 @@ for the possible values for ACTION.
 
 </div>
 
-<div class="defun" id="orged54fea">
+<div class="defun" id="orge69f664">
 <p>
 Toggle the tag TAG in the current entry.  Setting
 ONOFF to either <code>on</code> or <code>off</code> does not toggle tag, but
@@ -25002,14 +25002,14 @@ ensure that it is either on or off.
 
 </div>
 
-<div class="defun" id="org2f4bf30">
+<div class="defun" id="orge48df7f">
 <p>
 Promote the current entry.
 </p>
 
 </div>
 
-<div class="defun" id="orgfd45c2a">
+<div class="defun" id="org8641882">
 <p>
 Demote the current entry.
 </p>
@@ -28243,7 +28243,7 @@ level, months or ISO weeks as sublevels and then dates on the lowest
 level.
 </p>
 
-<pre class="example" id="org5b22022">
+<pre class="example" id="org041eef9">
 * 2022
 ** 2022-10 October
 *** 2022-10-07 Friday
@@ -28586,7 +28586,7 @@ defined in the first code block will not be defined in the second
 block.
 </p>
 
-<pre class="example" id="org2ba6a7e">
+<pre class="example" id="org89b17b6">
 #+NAME: get-prompt
 #+BEGIN_SRC emacs-lisp :var prompt="root&gt; " :var command="ls"
   (concat prompt command)
@@ -28605,7 +28605,7 @@ The previous block is expanded without setting <code>prompt</code> and <code>com
 values.
 </p>
 
-<pre class="example" id="orgf7ffd3f">
+<pre class="example" id="orgbb2cb30">
 #+BEGIN_SRC emacs-lisp
   (concat prompt command)
 #+END_SRC

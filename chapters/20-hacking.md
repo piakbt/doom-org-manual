@@ -357,7 +357,7 @@ Orgtbl mode and uses a `tabular` environment to typeset the table and
 marks horizontal lines with `\hline`.  For additional parameters to
 control output, see [Translator functions](#translator-functions):
 
--   **`:splice BOOLEAN`:** When {{{var(BOOLEAN}}} is non-`nil`, return only table body lines;
+-   **`:splice BOOLEAN`:** When `BOOLEAN` is non-`nil`, return only table body lines;
     i.e., not wrapped in `tabular` environment.  Default is `nil`.
 
 -   **`:fmt FMT`:** Format string to warp each field.  It should contain `%s` for the
@@ -771,7 +771,7 @@ foreach $line (split(/\n/,$agenda)) {
 Here is a description of the functions that can be used to work with
 properties.
 
-<div class="defun" id="orgbb3b82c">
+<div class="defun" id="org7b1fb78">
 <p>
 Get all properties of the entry at point-or-marker POM.
 This includes the TODO keyword, the tags, time strings for deadline,
@@ -785,7 +785,7 @@ WHICH is <code>special</code> or <code>standard</code>, only get that subclass.
 
 </div>
 
-<div class="defun" id="org55d901a">
+<div class="defun" id="orgc16d291">
 <p>
 Get value of PROPERTY for entry at point-or-marker
 POM.  By default, this only looks at properties defined
@@ -799,7 +799,7 @@ inheritance.
 
 </div>
 
-<div class="defun" id="org46515d1">
+<div class="defun" id="org4c3b28e">
 <p>
 Delete the property PROPERTY from entry at point-or-marker
 POM.
@@ -807,7 +807,7 @@ POM.
 
 </div>
 
-<div class="defun" id="org85babcd">
+<div class="defun" id="orge201da8">
 <p>
 Set PROPERTY to VALUES for entry at
 point-or-marker POM.
@@ -815,21 +815,21 @@ point-or-marker POM.
 
 </div>
 
-<div class="defun" id="orgb4a2353">
+<div class="defun" id="orgfcdef2b">
 <p>
 Get all property keys in the current buffer.
 </p>
 
 </div>
 
-<div class="defun" id="org281f39b">
+<div class="defun" id="orge2f5514">
 <p>
 Insert a property drawer for the current entry.
 </p>
 
 </div>
 
-<div class="defun" id="orgbca31ea">
+<div class="defun" id="org700b2f9">
 <p>
 Set PROPERTY at point-or-marker POM to
 VALUES.  VALUES should be a list of strings.
@@ -838,7 +838,7 @@ They are concatenated, with spaces as separators.
 
 </div>
 
-<div class="defun" id="org6de6a60">
+<div class="defun" id="org9963644">
 <p>
 Treat the value of the property PROPERTY as
 a whitespace-separated list of values and return the values as a list
@@ -847,7 +847,7 @@ of strings.
 
 </div>
 
-<div class="defun" id="orgab96c36">
+<div class="defun" id="orge8d7f1e">
 <p>
 Treat the value of the property PROPERTY as
 a whitespace-separated list of values and make sure that
@@ -856,7 +856,7 @@ VALUE is in this list.
 
 </div>
 
-<div class="defun" id="org9fb6762">
+<div class="defun" id="org20fd8d8">
 <p>
 Treat the value of the property PROPERTY as
 a whitespace-separated list of values and make sure that
@@ -865,7 +865,7 @@ VALUE is <i>not</i> in this list.
 
 </div>
 
-<div class="defun" id="org30602b2">
+<div class="defun" id="org9e1eb34">
 <p>
 Treat the value of the property PROPERTY as
 a whitespace-separated list of values and check if VALUE is
@@ -874,7 +874,7 @@ in this list.
 
 </div>
 
-<div class="defopt" id="orgf1b31f2">
+<div class="defopt" id="orgc1f7868">
 <p>
 Hook for functions supplying allowed values for a specific property.
 The functions must take a single argument, the name of the property,
@@ -897,7 +897,7 @@ to produce agenda views, but there is also an API that can be used to
 execute arbitrary functions for each or selected entries.  The main
 entry point for this API is:
 
-<div class="defun" id="org268c3ec">
+<div class="defun" id="org55552ee">
 <p>
 Call FUNC at each headline selected by MATCH in
 SCOPE.
@@ -970,7 +970,7 @@ search continues from the point where the function leaves it.</dd>
 The mapping routine can call any arbitrary function, even functions
 that change metadata or query the property API (see [Using the Property API](#using-the-property-api)).  Here are some handy functions:
 
-<div class="defun" id="orgb0dd5ca">
+<div class="defun" id="orgc441d13">
 <p>
 Change the TODO state of the entry.  See the docstring of the
 functions for the many possible values for the argument
@@ -979,7 +979,7 @@ ARG.
 
 </div>
 
-<div class="defun" id="orgc83b04f">
+<div class="defun" id="org0f917a0">
 <p>
 Change the priority of the entry.  See the docstring of this function
 for the possible values for ACTION.
@@ -987,7 +987,7 @@ for the possible values for ACTION.
 
 </div>
 
-<div class="defun" id="orgdda9785">
+<div class="defun" id="org861d23d">
 <p>
 Toggle the tag TAG in the current entry.  Setting
 ONOFF to either <code>on</code> or <code>off</code> does not toggle tag, but
@@ -996,14 +996,14 @@ ensure that it is either on or off.
 
 </div>
 
-<div class="defun" id="orgd3636c8">
+<div class="defun" id="org890320d">
 <p>
 Promote the current entry.
 </p>
 
 </div>
 
-<div class="defun" id="org3cc2700">
+<div class="defun" id="orgb229e74">
 <p>
 Demote the current entry.
 </p>
