@@ -29,7 +29,8 @@ header lines.  A table might look like this:
 | Name  | Phone | Age |
 |-------+-------+-----|
 | Peter |  1234 |  17 |
-| Anna  |  4321 |  25 |```
+| Anna  |  4321 |  25 |
+```
 
 A table is re-aligned automatically each time you press
 <kbd class="i" title="Insert state">TAB</kbd><sup>i</sup>, <kbd class="i" title="Insert state">RET</kbd><sup>i</sup>, or <kbd>C-c C-c</kbd> inside the table.
@@ -42,7 +43,8 @@ table, you would only type
 
 ```
 |Name|Phone|Age|
-|-```
+|-
+```
 
 and then press <kbd class="i" title="Insert state">TAB</kbd><sup>i</sup> to align the table and start filling in
 fields.  Even faster would be to type `|Name|Phone|Age` followed by
@@ -259,7 +261,8 @@ a per-file basis with:
 
 ```
 #+STARTUP: align
-#+STARTUP: noalign```
+#+STARTUP: noalign
+```
 
 Sometimes a single field or a few fields need to carry more text,
 leading to inconveniently wide columns.  Maybe you want to hide away
@@ -272,7 +275,8 @@ content, as shown in the following example.
 | 1 | one                 | some   |   ----\   | 1 | one   …|…|
 | 2 | two                 | boring |   ----/   | 2 | two   …|…|
 | 3 | This is a long text | column |           | 3 | This i…|…|
-|---+---------------------+--------|           |---+-------…+…|```
+|---+---------------------+--------|           |---+-------…+…|
+```
 
 To set the width of a column, one field anywhere in the column may
 contain just the string `<N>` where N specifies the width
@@ -335,7 +339,8 @@ groups are marked with vertical lines.  Here is an example:
 | 2 |  4  |  8  | 16  |  1.4142 |     1.1892 |
 | 3 |  9  | 27  | 81  |  1.7321 |     1.3161 |
 |---+-----+-----+-----+---------+------------|
-#+TBLFM: $2=$1^2::$3=$1^3::$4=$1^4::$5=sqrt($1)::$6=sqrt(sqrt(($1)))```
+#+TBLFM: $2=$1^2::$3=$1^3::$4=$1^4::$5=sqrt($1)::$6=sqrt(sqrt(($1)))
+```
 
 It is also sufficient to just insert the column group starters after
 every vertical line you would like to have:
@@ -343,7 +348,8 @@ every vertical line you would like to have:
 ```
 | N | N^2 | N^3 | N^4 | sqrt(n) | sqrt[4](N) |
 |---+-----+-----+-----+---------+------------|
-| / | <   |     |     | <       |            |```
+| / | <   |     |     | <       |            |
+```
 
 
 <a id="the-orgtbl-minor-mode"></a>
@@ -842,7 +848,8 @@ either in Calc formulas or Elisp formulas:
 |    2:12 |     1:47 | 03:59:00 |
 |    2:12 |     1:47 |    03:59 |
 | 3:02:20 | -2:07:00 |     0.92 |
-#+TBLFM: @2$3=$1+$2;T::@3$3=$1+$2;U::@4$3=$1+$2;t```
+#+TBLFM: @2$3=$1+$2;T::@3$3=$1+$2;U::@4$3=$1+$2;t
+```
 
 Input duration values must be of the form `HH:MM[:SS]`, where seconds
 are optional.  With the `T` flag, computed durations are displayed as
@@ -1081,7 +1088,8 @@ the formula to apply.  Here is an example:
 | 1 |   |
 | 2 |   |
 #+TBLFM: $2=$1*1
-#+TBLFM: $2=$1*2```
+#+TBLFM: $2=$1*2
+```
 
 Pressing <kbd>C-c C-c</kbd> in the line of `#+TBLFM: $2=$1*2` yields:
 
@@ -1091,7 +1099,8 @@ Pressing <kbd>C-c C-c</kbd> in the line of `#+TBLFM: $2=$1*2` yields:
 | 1 | 2 |
 | 2 | 4 |
 #+TBLFM: $2=$1*1
-#+TBLFM: $2=$1*2```
+#+TBLFM: $2=$1*2
+```
 
 If you recalculate this table, with <kbd>SPC u SPC m b r</kbd>, for example,
 you get the following result from applying only the first `TBLFM`
@@ -1103,7 +1112,8 @@ keyword.
 | 1 | 1 |
 | 2 | 2 |
 #+TBLFM: $2=$1*1
-#+TBLFM: $2=$1*2```
+#+TBLFM: $2=$1*2
+```
 
 
 <a id="debugging-formulas"></a>
@@ -1177,7 +1187,8 @@ and makes use of these features:
 | ^ |         |        |        |        |    at |      |
 | $ | max=50  |        |        |        |       |      |
 |---+---------+--------+--------+--------+-------+------|
-#+TBLFM: $6=vsum($P1..$P3)::$7=10*$Tot/$max;%.1f::$at=vmean(@-II..@-I);%.1f```
+#+TBLFM: $6=vsum($P1..$P3)::$7=10*$Tot/$max;%.1f::$at=vmean(@-II..@-I);%.1f
+```
 
 > Please note that for these special tables, recalculating the table
 > with <kbd>SPC u SPC m b r</kbd> only affects rows that are marked `#` or
@@ -1229,7 +1240,8 @@ series of degree n at location x for a couple of functions.
 | # | x^2+sqrt(x) | 2 | x=1 | 2 + 2.5 x - 2.5 + 0.875 (x - 1)^2    |
 | * | tan(x)      | 3 | x   | 0.0175 x + 1.77e-6 x^3               |
 |---+-------------+---+-----+--------------------------------------|
-#+TBLFM: $5=taylor($2,$4,$3);n3```
+#+TBLFM: $5=taylor($2,$4,$3);n3
+```
 
 
 <a id="org-plot"></a>
@@ -1258,7 +1270,8 @@ following table.
 | Leeds     |    165.77 |   19.68 |
 | Sao Paolo |     71.00 |   11.50 |
 | Stockholm |    134.19 |   14.33 |
-| Morelia   |    257.56 |   17.67 |```
+| Morelia   |    257.56 |   17.67 |
+```
 
 Org Plot supports a range of plot types, and provides the ability to add more.
 For example, a radar plot can be generated like so:
@@ -1271,7 +1284,8 @@ For example, a radar plot can be generated like so:
 | LaTeX             |                    4 |              1 |                 1 |              3 |            2 |                   4 |           3 |
 | Org Mode          |                    4 |              2 |               3.5 |              1 |            4 |                   4 |           4 |
 | Markdown          |                    1 |              3 |                 3 |              4 |            3 |                   3 |           1 |
-| Markdown + Pandoc |                  2.5 |            2.5 |               2.5 |              3 |            3 |                   3 |           2 |```
+| Markdown + Pandoc |                  2.5 |            2.5 |               2.5 |              3 |            3 |                   3 |           2 |
+```
 
 Notice that Org Plot is smart enough to apply the table&rsquo;s headers as
 labels.  Further control over the labels, type, content, and
@@ -1363,11 +1377,12 @@ the table, for example typing <kbd>SPC u SPC m b r</kbd>.
 | Stockholm     |    134.19 | WWWWWW:      |
 | Morelia       |    257.56 | WWWWWWWWWWWH |
 | Rochefourchat |      0.00 |              |
-#+TBLFM: $3='(orgtbl-ascii-draw $2 0.0 257.72 12)```
+#+TBLFM: $3='(orgtbl-ascii-draw $2 0.0 257.72 12)
+```
 
 The formula is an Elisp call.
 
-<div class="defun" id="org5c4c6f8">
+<div class="defun" id="org7e81248">
 <p>
 Draw an ASCII bar in a table.
 </p>

@@ -351,7 +351,8 @@ level.
 * 2022
 ** 2022-10 October
 *** 2022-10-07 Friday
-*** 2022-10-08 Saturday```
+*** 2022-10-08 Saturday
+```
 
 TODO state, priority, tags, statistics cookies, and COMMENT keywords
 are allowed in the tree structure.
@@ -660,7 +661,8 @@ block.
 
 #+BEGIN_SRC emacs-lisp :noweb yes
   <<get-prompt>>
-#+END_SRC```
+#+END_SRC
+```
 
 The previous block is expanded without setting `prompt` and `command`
 values.
@@ -668,7 +670,8 @@ values.
 ```
 #+BEGIN_SRC emacs-lisp
   (concat prompt command)
-#+END_SRC```
+#+END_SRC
+```
 
 <sup><a id="fn.156" href="18-working-with-source-code.md#fnr.156">156</a></sup> The reference is evaluated with
 point at the referenced block, using its header arguments (including

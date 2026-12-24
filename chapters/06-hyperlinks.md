@@ -85,7 +85,8 @@ it refers to, as in the following example
 #+NAME: My Target
 | a  | table      |
 |----+------------|
-| of | four cells |```
+| of | four cells |
+```
 
 Ultimately, if none of the above succeeds, Org searches for a headline
 that is exactly the link text but may also include a TODO keyword and
@@ -104,7 +105,8 @@ assigned to the marked object<sup><a id="fnr.23" class="footref" href="25-footno
 ```
 1. one item
 2. <<target>>another item
-Here we refer to item [[target]].```
+Here we refer to item [[target]].
+```
 
 The last sentence will appear as `Here we refer to item 2` when
 exported.
@@ -679,7 +681,8 @@ can define them in the file with
 ```
 #+LINK: bugzilla  https://10.1.2.9/bugzilla/show_bug.cgi?id=
 #+LINK: duckduckgo https://duckduckgo.com/?q=%s
-#+LINK: "Nu Html Checker" https://validator.w3.org/nu/?doc=%h```
+#+LINK: "Nu Html Checker" https://validator.w3.org/nu/?doc=%h
+```
 
 The abbreviations containing spaces must be quoted.
 
@@ -719,7 +722,8 @@ link, together with explanations for each:
 [[file:~/xx.org::*My Target]]
 [[file:~/xx.org::#my-custom-id]]
 [[file:~/xx.org::/regexp/]]
-[[attachment:main.c::255]]```
+[[attachment:main.c::255]]
+```
 
 -   **`255`:** Jump to line 255.
 

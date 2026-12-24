@@ -27,7 +27,8 @@ a space.  For example:
     some text
 *** Third level
     more text
-* Another first (top) level headline```
+* Another first (top) level headline
+```
 
 The name defined in `org-footnote-section` is reserved.  Do not use it
 as a title for your own headings.
@@ -75,7 +76,8 @@ Org uses just two commands, bound to <kbd>TAB</kbd> and
     
     ```
     ,-> FOLDED -> CHILDREN -> SUBTREE --.
-    '-----------------------------------'```
+    '-----------------------------------'
+    ```
     
     Point must be on a headline for this to work<sup><a id="fnr.2" class="footref" href="25-footnotes.md#fn.2" role="doc-backlink">2</a></sup>.
 
@@ -83,7 +85,8 @@ Org uses just two commands, bound to <kbd>TAB</kbd> and
     
     ```
     ,-> OVERVIEW -> CONTENTS -> SHOW ALL --.
-    '--------------------------------------'```
+    '--------------------------------------'
+    ```
     
     When <kbd>S-TAB</kbd> is called with a numeric prefix argument
     N, view contents only up to headlines of level
@@ -139,7 +142,8 @@ the following lines anywhere in the buffer:
 #+STARTUP: show3levels
 #+STARTUP: show4levels
 #+STARTUP: show5levels
-#+STARTUP: showeverything```
+#+STARTUP: showeverything
+```
 
 Furthermore, any entries with a `VISIBILITY` property (see [Properties and Columns](09-properties-and-columns.md#properties-and-columns)) get their visibility adapted accordingly.  Allowed values
 for this property are `folded`, `children`, `content`, and `all`.
@@ -417,7 +421,8 @@ But in the end, no individual scenes matter but the film as a whole.
 Important actors in this film are:
 - Elijah Wood :: He plays Frodo
 - Sean Astin :: He plays Sam, Frodo's friend.  I still remember him
-     very well from his role as Mikey Walsh in /The Goonies/.```
+     very well from his role as Mikey Walsh in /The Goonies/.
+```
 
 Org supports these lists by tuning filling and wrapping commands to
 deal with them correctly, and by exporting them properly (see
@@ -521,7 +526,8 @@ Still outside the drawer
 :DRAWERNAME:
 This is inside the drawer.
 :END:
-After the drawer.```
+After the drawer.
+```
 
 You can interactively insert a drawer at point by calling
 `org-insert-drawer`, which is bound to <kbd>C-c C-x d</kbd>.  With an
@@ -560,7 +566,8 @@ the variable `org-hide-block-startup` or on a per-file basis by using
 
 ```
 #+STARTUP: hideblocks
-#+STARTUP: nohideblocks```
+#+STARTUP: nohideblocks
+```
 
 ---
 

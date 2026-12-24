@@ -324,7 +324,8 @@ keyword:
 
 ```
 #+OPTIONS: toc:2          (only include two levels in TOC)
-#+OPTIONS: toc:nil        (no default TOC at all)```
+#+OPTIONS: toc:nil        (no default TOC at all)
+```
 
 Org includes both numbered and unnumbered headlines in the table of
 contents<sup><a id="fnr.127" class="footref" href="25-footnotes.md#fn.127" role="doc-backlink">127</a></sup>.  If you need to exclude an unnumbered headline,
@@ -335,7 +336,8 @@ value.
 * Subtree not numbered, not in table of contents either
   :PROPERTIES:
   :UNNUMBERED: notoc
-  :END:```
+  :END:
+```
 
 Org normally inserts the table of contents in front of the exported
 document.  To move the table of contents to a different location,
@@ -346,7 +348,8 @@ location(s).
 ```
 #+OPTIONS: toc:nil
 ...
-#+TOC: headlines 2```
+#+TOC: headlines 2
+```
 
 To adjust the table of contents depth for a specific section of the
 Org document, append an additional `local` parameter.  This parameter
@@ -355,7 +358,8 @@ inserts a local table of contents, with direct children only.
 
 ```
 * Section
-#+TOC: headlines 1 local```
+#+TOC: headlines 1 local
+```
 
 Note that for this feature to work properly in LaTeX export, the Org
 file requires the inclusion of the titletoc package.  Because of
@@ -373,7 +377,8 @@ children of the specified target.
 ** Heading A
 ** Heading B
 * Another section
-#+TOC: headlines 1 :target #TargetSection```
+#+TOC: headlines 1 :target #TargetSection
+```
 
 The `:target` attribute is supported in HTML, Markdown, ODT, and ASCII export.
 
@@ -382,7 +387,8 @@ listings&mdash;with captions.
 
 ```
 #+TOC: listings
-#+TOC: tables```
+#+TOC: tables
+```
 
 Normally Org uses the headline for its entry in the table of contents.
 But with `ALT_TITLE` property, a different entry can be specified for
@@ -489,7 +495,8 @@ example
 
 ```
 #+MACRO: poem Rose is $1, violet's $2. Life's ordered: Org assists you.
-{{{poem(red,blue)}}}```
+{{{poem(red,blue)}}}
+```
 
 becomes
 
@@ -641,7 +648,8 @@ Inline text @@ascii:and additional text@@ within a paragraph.
 
 #+BEGIN_EXPORT ascii
 Org exports text in this block only when using ASCII backend.
-#+END_EXPORT```
+#+END_EXPORT
+```
 
 
 <a id="ascii-specific-attributes"></a>
@@ -654,7 +662,8 @@ keyword and syntax for specifying widths is:
 
 ```
 #+ATTR_ASCII: :width 10
------```
+-----
+```
 
 
 <a id="ascii-special-blocks"></a>
@@ -671,7 +680,8 @@ It's just a jump to the left...
 
 #+BEGIN_JUSTIFYRIGHT
 ...and then a step to the right.
-#+END_JUSTIFYRIGHT```
+#+END_JUSTIFYRIGHT
+```
 
 
 <a id="beamer-export"></a>
@@ -830,7 +840,8 @@ Insert Beamer-specific code using the following constructs:
   Only Beamer export backend exports this.
 #+END_EXPORT
 
-Text @@beamer:some code@@ within a paragraph.```
+Text @@beamer:some code@@ within a paragraph.
+```
 
 Inline constructs, such as the last one above, are useful for adding
 overlay specifications to objects with `bold`, `item`, `link`,
@@ -850,17 +861,20 @@ arguments.
 #+ATTR_BEAMER: :environment nonindentlist
 - item 1, not indented
 - item 2, not indented
-- item 3, not indented```
+- item 3, not indented
+```
 
 ```
 #+ATTR_BEAMER: :overlay <+->
 - item 1
-- item 2```
+- item 2
+```
 
 ```
 #+ATTR_BEAMER: :options [Lagrange]
 Let $G$ be a finite group, and let $H$ be
-a subgroup of $G$.  Then the order of $H$ divides the order of $G$.```
+a subgroup of $G$.  Then the order of $H$ divides the order of $G$.
+```
 
 
 <a id="editing-support"></a>
@@ -914,7 +928,8 @@ Here is an example of an Org document ready for Beamer export.
      :END:
 ** Frame 2 (where we will not use columns)
 *** Request
-    Please test this stuff!```
+    Please test this stuff!
+```
 
 
 <a id="html-export"></a>
@@ -1017,7 +1032,8 @@ For example:
 ```
 #+BEGIN_aside
   Lorem ipsum
-#+END_aside```
+#+END_aside
+```
 
 exports to:
 
@@ -1035,7 +1051,8 @@ while this:
 #+HTML: <source src="movie.mp4" type="video/mp4">
 #+HTML: <source src="movie.ogg" type="video/ogg">
 Your browser does not support the video tag.
-#+END_video```
+#+END_video
+```
 
 exports to:
 
@@ -1115,7 +1132,8 @@ For larger raw HTML code blocks, use these HTML export code blocks:
 
 #+BEGIN_EXPORT html
   All lines between these markers are exported literally
-#+END_EXPORT```
+#+END_EXPORT
+```
 
 
 <a id="headlines-in-html-export"></a>
@@ -1165,7 +1183,8 @@ changing the link&rsquo;s title and style:
 
 ```
 #+ATTR_HTML: :title The Org mode website :style color:red;
-[[https://orgmode.org]]```
+[[https://orgmode.org]]
+```
 
 
 <a id="tables-in-html-export"></a>
@@ -1179,7 +1198,8 @@ following lines before the table in the Org file:
 
 ```
 #+CAPTION: This is a table with lines around and between cells
-#+ATTR_HTML: :border 2 :rules all :frame border```
+#+ATTR_HTML: :border 2 :rules all :frame border
+```
 
 Note that table attributes are deprecated in HTML5 in favor of CSS.
 When the doctype is set to HTML5 (see [HTML doctypes](#html-doctypes)), Org ignores
@@ -1237,7 +1257,8 @@ accessibility standards.
 ```
 #+CAPTION: A black cat stalking a spider
 #+ATTR_HTML: :alt cat/spider image :title Action! :align right
-[[./img/a.jpg]]```
+[[./img/a.jpg]]
+```
 
 The HTML export backend copies the `http` links from the Org file
 as-is.
@@ -1255,7 +1276,8 @@ configured via `org-html-mathjax-options`, or in the buffer.  For
 example, with the following settings,
 
 ```
-#+HTML_MATHJAX: align: left indent: 5em tagside: left```
+#+HTML_MATHJAX: align: left indent: 5em tagside: left
+```
 
 equation labels are displayed on the left margin and equations are
 five ems from the left margin.
@@ -1263,7 +1285,8 @@ five ems from the left margin.
 To use a local copy of MathJax, use `path` option:
 
 ```
-#+HTML_MATHJAX: path:the/path/to/mathjax.js```
+#+HTML_MATHJAX: path:the/path/to/mathjax.js
+```
 
 See the docstring of `org-html-mathjax-options` for all supported
 variables.  The MathJax template can be configured via
@@ -1310,7 +1333,8 @@ line.
   (defun org-xor (a b)
      "Exclusive or."
      (if a (not b) b))
-#+END_EXAMPLE```
+#+END_EXAMPLE
+```
 
 
 <a id="css-support"></a>
@@ -1495,7 +1519,8 @@ defaults the HTML exporter uses.
 
 ```
 #+HTML_HEAD: <link rel="stylesheet" type="text/css" href="style1.css" />
-#+HTML_HEAD_EXTRA: <link rel="alternate stylesheet" type="text/css" href="style2.css" />```
+#+HTML_HEAD_EXTRA: <link rel="alternate stylesheet" type="text/css" href="style2.css" />
+```
 
 To just turn off the default style, customize
 `org-html-head-include-default-style` variable, or use this option
@@ -1779,7 +1804,8 @@ A sample Org file with the above headers:
 * Headline 1
   some text
 * Headline 2
-  some more text```
+  some more text
+```
 
 The LaTeX export backend prepends values from `LATEX_CLASS_PRE`
 keywords before the LaTeX preamble. Use this option when you want to
@@ -1787,7 +1813,8 @@ set the values passed to packages included in the document class. For
 example, to use extended names for the `xcolor` package, use
 
 ```
-#+LATEX_CLASS_PRE: \PassOptionsToPackage{dvipsnames}{xcolor}```
+#+LATEX_CLASS_PRE: \PassOptionsToPackage{dvipsnames}{xcolor}
+```
 
 LaTeX packages `babel` or `polyglossia` can also be loaded in a
 document.  The &ldquo;AUTO&rdquo; string will be replaced in both cases by the
@@ -1805,14 +1832,16 @@ cannot be declared using the classic syntax, but only using the
 Valid usage examples could be:
 
 ```
-#+LATEX_HEADER: \usepackage[french,italian,AUTO]{babel}```
+#+LATEX_HEADER: \usepackage[french,italian,AUTO]{babel}
+```
 
 where &ldquo;AUTO&rdquo; is the main language.  But it can also be loaded using
 the `\babelprovide` command:
 
 ```
 #+LATEX_HEADER: \usepackage[french,italian]{babel}
-#+LATEX_HEADER: \babelprovide[import, main]{AUTO}```
+#+LATEX_HEADER: \babelprovide[import, main]{AUTO}
+```
 
 `Polyglossia`, for this procedure to be effective, must be loaded
 using the same `babel` classic syntax (but note that *this is not*
@@ -1822,14 +1851,16 @@ secondary language.  In this case, it would be expressed as:
 
 ```
 #+LANGUAGE: el-polyton
-#+LATEX_HEADER: \usepackage[french,AUTO]{polyglossia}```
+#+LATEX_HEADER: \usepackage[french,AUTO]{polyglossia}
+```
 
 This would produce in LaTeX (with the actual `polyglossia` syntax):
 
 ```
 \usepackage{polyglossia}
 \setmainlanguage[variant=polytonic]{greek}
-\setotherlanguage{french}```
+\setotherlanguage{french}
+```
 
 The LaTeX backend normally exports using the Roman font family
 specified in the document class or by the user in the
@@ -1838,7 +1869,8 @@ force the LaTeX compiler to use the Sans font as default. You can also
 include it in the document options with:
 
 ```
-#+OPTIONS: latex-use-sans:t```
+#+OPTIONS: latex-use-sans:t
+```
 
 
 <a id="quoting-latex-code"></a>
@@ -1864,7 +1896,8 @@ exports any code between begin and end markers:
 ```
 #+BEGIN_EXPORT latex
   any arbitrary LaTeX code
-#+END_EXPORT```
+#+END_EXPORT
+```
 
 
 <a id="tables-in-latex-export"></a>
@@ -1958,7 +1991,8 @@ situations, such as matrix product or spanning multiple pages:
 | c | d |
 #+ATTR_LATEX: :mode math :environment bmatrix
 | 1 | 2 |
-| 3 | 4 |```
+| 3 | 4 |
+```
 
 Set the caption with the LaTeX command
 `\bicaption{HeadingA}{HeadingB}`:
@@ -1966,7 +2000,8 @@ Set the caption with the LaTeX command
 ```
 #+ATTR_LATEX: :caption \bicaption{HeadingA}{HeadingB}
 | ... | ... |
-| ... | ... |```
+| ... | ... |
+```
 
 If your table has numbers in scientific notation, you can control how
 they are shown with the variable
@@ -2002,7 +2037,8 @@ use this syntax:
 
 ```
 #+ATTR_LATEX: :width 5cm :options angle=90
-[[./img/sed-hr4049.pdf]]```
+[[./img/sed-hr4049.pdf]]
+```
 
 A `:scale` attribute overrides both `:width` and `:height` attributes.
 
@@ -2011,7 +2047,8 @@ overrides the default `#+CAPTION` value:
 
 ```
 #+ATTR_LATEX: :caption \bicaption{HeadingA}{HeadingB}
-[[./img/sed-hr4049.pdf]]```
+[[./img/sed-hr4049.pdf]]
+```
 
 When captions follow the method as described in [Captions](14-markup-for-rich-contents.md#captions), the LaTeX
 export backend wraps the picture in a floating `figure` environment.
@@ -2039,7 +2076,8 @@ placement.
 
 ```
 #+ATTR_LATEX: :float wrap :width 0.38\textwidth :placement {r}{0.4\textwidth}
-[[./img/hst.png]]```
+[[./img/hst.png]]
+```
 
 The LaTeX export backend centers all images by default.  Setting
 `:center` to `nil` disables centering.  To disable centering globally,
@@ -2064,7 +2102,8 @@ Some ways to say "Hello":
 #+ATTR_LATEX: :options [label={}, itemjoin={,}, itemjoin*={, and}]
 - Hola
 - Bonjour
-- Guten Tag.```
+- Guten Tag.
+```
 
 Since LaTeX supports only four levels of nesting for lists, use an
 external package, such as `enumitem` in LaTeX, for levels deeper than
@@ -2078,7 +2117,8 @@ four:
   - Two
     - Three
       - Four
-        - Five```
+        - Five
+```
 
 
 <a id="source-blocks-in-latex-export"></a>
@@ -2108,7 +2148,8 @@ objects through the attributes `:float` and `:options`.  For `:float`:
 #+ATTR_LATEX: :float nil
 #+BEGIN_SRC emacs-lisp
   Lisp code that may not fit in a single page.
-#+END_SRC```
+#+END_SRC
+```
 
 The LaTeX export backend passes string values in `:options` to LaTeX
 packages for customization of that specific source block.  In the
@@ -2123,7 +2164,8 @@ the same options.
 #+BEGIN_SRC emacs-lisp
   (defun Fib (n) ; $n_i = n_{i-2} + n_{i-1}$
     (if (< n 2) n (+ (Fib (- n 1)) (Fib (- n 2)))))
-#+END_SRC```
+#+END_SRC
+```
 
 To apply similar configuration options for all source blocks in a
 file, use the `org-latex-listings-options`,
@@ -2146,7 +2188,8 @@ to specify a custom environment.
 #+ATTR_LATEX: :environment myverbatim
 #+BEGIN_EXAMPLE
   This sentence is false.
-#+END_EXAMPLE```
+#+END_EXAMPLE
+```
 
 
 <a id="special-blocks-in-latex-export"></a>
@@ -2167,7 +2210,8 @@ string.  For example:
 #+BEGIN_proof
   ...
   Therefore, any even number greater than 2 is the sum of two primes.
-#+END_proof```
+#+END_proof
+```
 
 exports to
 
@@ -2179,7 +2223,8 @@ exports to
 \begin{proof}[Proof of important theorem]
   ...
   Therefore, any even number greater than 2 is the sum of two primes.
-\end{proof}```
+\end{proof}
+```
 
 If you need to insert a specific caption command, use `:caption`
 attribute.  It overrides standard `CAPTION` value, if any.  For
@@ -2189,7 +2234,8 @@ example:
 #+ATTR_LATEX: :caption \MyCaption{HeadingA}
 #+BEGIN_proof
   ...
-#+END_proof```
+#+END_proof
+```
 
 
 <a id="horizontal-rules-in-latex-export"></a>
@@ -2201,7 +2247,8 @@ The LaTeX export backend converts horizontal rules by the specified
 
 ```
 #+ATTR_LATEX: :width .6\textwidth :thickness 0.8pt
------```
+-----
+```
 
 
 <a id="verse-blocks-in-latex-export"></a>
@@ -2272,7 +2319,8 @@ included as an alternative to `quote` in standard LaTeX classes:
 #+ATTR_LATEX: :environment quotation
 #+BEGIN_QUOTE
 some text...
-#+END_QUOTE```
+#+END_QUOTE
+```
 
 To choose the `foreigndisplayquote` environment, included in the LaTeX
 package `csquotes`, with the `german` option, use this syntax:
@@ -2282,14 +2330,16 @@ package `csquotes`, with the `german` option, use this syntax:
 #+ATTR_LATEX: :environment foreigndisplayquote :options {german}
 #+BEGIN_QUOTE
 some text in German...
-#+END_QUOTE```
+#+END_QUOTE
+```
 
 which is exported to LaTeX as
 
 ```
 \begin{foreigndisplayquote}{german}
 some text in German...
-\end{foreigndisplayquote}```
+\end{foreigndisplayquote}
+```
 
 
 <a id="controlling-the-way-the-table-of-contents-is-generated"></a>
@@ -2305,14 +2355,16 @@ set it to `toc`:
 ```
 :PROPERTIES:
 :UNNUMBERED: toc
-:END:```
+:END:
+```
 
 If you want the LaTeX exporter to behave like other exporters,
 customise the variable `org-latex-toc-include-unnumbered` and
 set it to `t`:
 
 ```
-(setq org-latex-toc-include-unnumbered t)```
+(setq org-latex-toc-include-unnumbered t)
+```
 
 or add this setting in the local variables.
 
@@ -2322,7 +2374,8 @@ contents, unless you set the `UNNUMBERED` property to `notoc`:
 ```
 :PROPERTIES:
 :UNNUMBERED: notoc
-:END:```
+:END:
+```
 
 
 <a id="markdown-export"></a>
@@ -2570,7 +2623,8 @@ width of the table.  For example:
 | Middle East   |     6 |    75 |   844 |   925 |
 | Asia Pacific  |     9 |    27 |   790 |   826 |
 |---------------+-------+-------+-------+-------|
-| Sum           |    16 |   123 |  2560 |  2699 |```
+| Sum           |    16 |   123 |  2560 |  2699 |
+```
 
 On export, the above table takes 50% of text width area.  The exporter
 sizes the columns in the ratio: 13:5:5:5:6.  The first column is
@@ -2637,27 +2691,31 @@ image scaling operations:
     
     ```
     #+ATTR_ODT: :width 10 :height 10
-    [[./img.png]]```
+    [[./img.png]]
+    ```
 
 -   **Scale the image:** To embed `img.png` at half its size, do the following:
     
     ```
     #+ATTR_ODT: :scale 0.5
-    [[./img.png]]```
+    [[./img.png]]
+    ```
 
 -   **Scale the image to a specific width:** To embed `img.png` with a width of 10 cm while retaining the
     original height:width ratio, do the following:
     
     ```
     #+ATTR_ODT: :width 10
-    [[./img.png]]```
+    [[./img.png]]
+    ```
 
 -   **Scale the image to a specific height:** To embed `img.png` with a height of 10 cm while retaining the
     original height:width ratio, do the following:
     
     ```
     #+ATTR_ODT: :height 10
-    [[./img.png]]```
+    [[./img.png]]
+    ```
 
 
 <a id="anchoring-of-images"></a>
@@ -2672,7 +2730,8 @@ To create an image that is anchored to a page:
 
 ```
 #+ATTR_ODT: :anchor page
-[[./img.png]]```
+[[./img.png]]
+```
 
 
 <a id="math-formatting-in-odt-export"></a>
@@ -2779,7 +2838,8 @@ applied to these objects.
 ```
 #+CAPTION: Bell curve
 #+NAME:   fig:SED-HR4049
-[[./img/a.png]]```
+[[./img/a.png]]
+```
 
 When rendered, it may show as follows in the exported document:
 
@@ -2917,7 +2977,8 @@ the Org file.  Such direct formatting is useful for one-off instances.
     
     ```
     @@odt:<text:span text:style-name="Highlight">This is highlighted
-    text</text:span>@@.  But this is regular text.```
+    text</text:span>@@.  But this is regular text.
+    ```
     
     **Hint:** To see the above example in action, edit the `styles.xml`
     (see Factory styles) and add a custom *Highlight* style as shown
@@ -2926,13 +2987,15 @@ the Org file.  Such direct formatting is useful for one-off instances.
     ```
     <style:style style:name="Highlight" style:family="text">
       <style:text-properties fo:background-color="#ff0000"/>
-    </style:style>```
+    </style:style>
+    ```
 
 -   **Embedding a one-line OpenDocument XML:** The ODT export backend can read one-liner options with `#+ODT:` in
     the Org file.  For example, to force a page break:
     
     ```
-    #+ODT: <text:p text:style-name="PageBreak"/>```
+    #+ODT: <text:p text:style-name="PageBreak"/>
+    ```
     
     **Hint:** To see the above example in action, edit your
     `styles.xml` (see Factory styles) and add a custom `PageBreak`
@@ -2942,7 +3005,8 @@ the Org file.  Such direct formatting is useful for one-off instances.
     <style:style style:name="PageBreak" style:family="paragraph"
                  style:parent-style-name="Text_20_body">
       <style:paragraph-properties fo:break-before="page"/>
-    </style:style>```
+    </style:style>
+    ```
 
 -   **Embedding a block of OpenDocument XML:** The ODT export backend can also read ODT export blocks for
     OpenDocument XML.  Such blocks use the `#+BEGIN_EXPORT odt`
@@ -2956,7 +3020,8 @@ the Org file.  Such direct formatting is useful for one-off instances.
       <text:p text:style-name="Text_20_body_20_bold">
       This paragraph is specially formatted and uses bold text.
       </text:p>
-    #+END_EXPORT```
+    #+END_EXPORT
+    ```
 
 
 <a id="customizing-tables-in-odt-export"></a>
@@ -2988,7 +3053,8 @@ table that follows:
 #+ATTR_ODT: :style TableWithHeaderRowAndColumn
 | Name  | Phone | Age |
 | Peter |  1234 |  17 |
-| Anna  |  4321 |  25 |```
+| Anna  |  4321 |  25 |
+```
 
 The example above used `Custom` template and installed two table
 styles `TableWithHeaderRowAndColumn` and
@@ -3135,7 +3201,8 @@ To use this feature proceed as follows:
     #+ATTR_ODT: :style TableWithHeaderRowAndColumn
     | Name  | Phone | Age |
     | Peter |  1234 |  17 |
-    | Anna  |  4321 |  25 |```
+    | Anna  |  4321 |  25 |
+    ```
 
 
 <a id="validating-opendocument-xml"></a>
@@ -3267,7 +3334,8 @@ keywords.  They have to be set in raw Texinfo code.
 ```
 #+AUTHOR: Jane Smith
 #+SUBAUTHOR: John Doe
-#+TEXINFO_PRINTED_TITLE: This Long Title@@inlinefmt{tex,@*} Is Broken in @TeX{}```
+#+TEXINFO_PRINTED_TITLE: This Long Title@@inlinefmt{tex,@*} Is Broken in @TeX{}
+```
 
 Copying material is defined in a dedicated headline with a non-`nil`
 `COPYING` property.  The backend inserts the contents within
@@ -3284,7 +3352,8 @@ Copyright information is printed on the back of the title page.
 
   This is a short example of a complete Texinfo file, version 1.0.
 
-  Copyright \copy 2016 Free Software Foundation, Inc.```
+  Copyright \copy 2016 Free Software Foundation, Inc.
+```
 
 
 <a id="info-directory-file"></a>
@@ -3302,7 +3371,8 @@ Here is an example that writes to the Info directory file:
 ```
 #+TEXINFO_DIR_CATEGORY: Emacs
 #+TEXINFO_DIR_NAME: Org Mode
-#+TEXINFO_DIR_DESC: Outline-based notes management and organizer```
+#+TEXINFO_DIR_DESC: Outline-based notes management and organizer
+```
 
 
 <a id="headings-and-sectioning-structure"></a>
@@ -3339,7 +3409,8 @@ the default menu entry:
   :PROPERTIES:
   :ALT_TITLE: Display
   :DESCRIPTION: Controlling Screen Display
-  :END:```
+  :END:
+```
 
 The text before the first headline belongs to the *Top* node, i.e.,
 the node in which a reader enters an Info manual.  As such, it is
@@ -3370,7 +3441,8 @@ then inserts the index after its contents.
 * Concept Index
   :PROPERTIES:
   :INDEX: cp
-  :END:```
+  :END:
+```
 
 
 <a id="quoting-texinfo-code"></a>
@@ -3389,7 +3461,8 @@ This paragraph is preceded by...
 #+BEGIN_EXPORT texinfo
   @auindex Johnson, Mark
   @auindex Lakoff, George
-#+END_EXPORT```
+#+END_EXPORT
+```
 
 
 <a id="plain-lists-in-texinfo-export"></a>
@@ -3408,7 +3481,8 @@ specific number, or switch to a lettered list, as illustrated here:
 #+ATTR_TEXINFO: :enum A
 1. Alpha
 2. Bravo
-3. Charlie```
+3. Charlie
+```
 
 The Texinfo export backend by default converts description lists in
 the Org file using the default command `@table`, which results in
@@ -3430,7 +3504,8 @@ The following example illustrates all the attributes above:
 
 ```
 #+ATTR_TEXINFO: :table-type vtable :sep , :indic asis
-- foo, bar :: This is the common text for variables foo and bar.```
+- foo, bar :: This is the common text for variables foo and bar.
+```
 
 becomes
 
@@ -3439,7 +3514,8 @@ becomes
 @item foo
 @itemx bar
 This is the common text for variables foo and bar.
-@end table```
+@end table
+```
 
 The `:compact` attribute is an alternative to the `:sep` attribute,
 which allows writing each entry on its own line.  If this attribute is
@@ -3451,7 +3527,8 @@ followed by another item, then the second item is transcoded to
 #+ATTR_TEXINFO: :table-type vtable :indic asis :compact t
 - foo ::
 - bar ::
-  This is the common text for variables foo and bar.```
+  This is the common text for variables foo and bar.
+```
 
 Support for this compact syntax can also be enabled for all lists in
 a file using the `compact-itemx` export option, or globally using the
@@ -3471,14 +3548,16 @@ using multiple tables (such as `@vtable`) and definition commands
 
 ```
 - Function: org-texinfo-drawer drawer contents info ::
-  Transcode a DRAWER element from Org to Texinfo.```
+  Transcode a DRAWER element from Org to Texinfo.
+```
 
 becomes
 
 ```
 @defun org-texinfo-drawer drawer contents info ::
   Transcode a DRAWER element from Org to Texinfo.
-@end defun```
+@end defun
+```
 
 The recognized prefixes are `Command:`, `Function:`, `Macro:`,
 `Special Form:`, `Variable:` and `User Option:`.  These are the same
@@ -3498,7 +3577,8 @@ here:
   This command does something.
 
 - User Option: do-something-somehow ::
-  This option controls how exactly ~do-something~ does its thing.```
+  This option controls how exactly ~do-something~ does its thing.
+```
 
 becomes
 
@@ -3512,7 +3592,8 @@ This command does something.
 
 @defopt do-something-somehow
 This option controls how exactly @code{do-something} does its thing.
-@end defopt```
+@end defopt
+```
 
 Command in parentheses, as done above, is optional.
 
@@ -3528,7 +3609,8 @@ below.
 
 ```
 #+ATTR_TEXINFO: :columns .5 .5
-| a cell | another cell |```
+| a cell | another cell |
+```
 
 
 <a id="images-in-texinfo-export"></a>
@@ -3543,7 +3625,8 @@ and specify the text using Texinfo code, as shown in the example:
 
 ```
 #+ATTR_TEXINFO: :width 1in :alt Alternate @i{text}
-[[ridt.pdf]]```
+[[ridt.pdf]]
+```
 
 
 <a id="quotations-in-texinfo-export"></a>
@@ -3558,7 +3641,8 @@ the quotation with the `:tag` attribute.
 #+ATTR_TEXINFO: :tag Warning
 #+BEGIN_QUOTE
 Striking your thumb with a hammer may cause severe pain and discomfort.
-#+END_QUOTE```
+#+END_QUOTE
+```
 
 To specify the author of the quotation, use the `:author` attribute.
 
@@ -3569,7 +3653,8 @@ The Lady of the Lake, her arm clad in the purest shimmering samite,
 held aloft Excalibur from the bosom of the water, signifying by divine
 providence that I, Arthur, was to carry Excalibur.  That is why I am
 your king.
-#+END_QUOTE```
+#+END_QUOTE
+```
 
 
 <a id="key-bindings-in-texinfo-export"></a>
@@ -3588,12 +3673,14 @@ which is intended to be used like this:
 ```
 #+macro: kbd (eval (org-texinfo-kbd-macro $1))
 
-Type {{{kbd(C-c SPC)}}}.```
+Type {{{kbd(C-c SPC)}}}.
+```
 
 which becomes
 
 ```
-Type @kbd{C-c @key{SPC}}.```
+Type @kbd{C-c @key{SPC}}.
+```
 
 
 <a id="special-blocks-in-texinfo-export"></a>
@@ -3612,14 +3699,16 @@ the command, as shown in this example:
 #+ATTR_TEXINFO: :options org-org-export-to-org ...
 #+BEGIN_defun
   A somewhat obsessive function name.
-#+END_defun```
+#+END_defun
+```
 
 becomes
 
 ```
 @defun org-org-export-to-org ...
   A somewhat obsessive function name.
-@end defun```
+@end defun
+```
 
 
 <a id="a-texinfo-example"></a>
@@ -3692,7 +3781,8 @@ This manual is for GNU Sample (version {{{version}}},
 * Index
   :PROPERTIES:
   :INDEX:    cp
-  :END:```
+  :END:
+```
 
 
 <a id="icalendar-export"></a>
@@ -4038,7 +4128,8 @@ debugging.
   (defun tmp-f-timestamp (s backend info)
     (replace-regexp-in-string "&[lg]t;\\|[][]" "" s))
   (defun tmp-f-strike-through (s backend info) "")
-#+END_SRC```
+#+END_SRC
+```
 
 
 <a id="summary-of-the-export-process"></a>

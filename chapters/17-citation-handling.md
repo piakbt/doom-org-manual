@@ -73,7 +73,8 @@ more &ldquo;bibliography&rdquo; keywords.
 ```
 #+bibliography: SomeFile.bib
 #+bibliography: /some/other/file.json
-#+bibliography: "/some/file/with spaces/in its name.bib"```
+#+bibliography: "/some/file/with spaces/in its name.bib"
+```
 
 Org mode uses all the local and global bibliographies combined to
 search for citation keys.

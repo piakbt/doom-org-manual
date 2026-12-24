@@ -17,10 +17,14 @@
       (concat (when (= 1 (org-export-get-relative-level h info))
                 (format "\n\x01%s\n" (org-element-property :raw-value h)))
               (format "\n<a id=\"%s\"></a>\n\n" id) (string-trim-left md)))))
+;; The text of an example block may lack the final newline, which would glue the
+;; closing fence to the last line and break the page on GitHub.
+(defun b-example-block (block _contents _info)
+  (format "```\n%s\n```\n" (string-trim-right (car (org-export-unravel-code block)) "\n+")))
 (org-export-define-derived-backend 'guide-md 'md
   :translate-alist '((headline . b-headline)
                      (src-block . b-src-block)
-                     (example-block . (lambda (b _c i) (format "```\n%s```\n" (car (org-export-unravel-code b)))))))
+                     (example-block . b-example-block)))
 (defun b-export (backend file plist)
   (with-temp-buffer
     (insert-file-contents (expand-file-name "doom-org-manual.org" b-dir))

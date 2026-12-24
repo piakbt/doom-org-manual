@@ -42,7 +42,8 @@ value after it.  Keys are case-insensitive.  Here is an example:
     :Artist:    Glenn Gould
     :Publisher: Deutsche Grammophon
     :NDisks:    1
-    :END:```
+    :END:
+```
 
 Depending on the value of `org-use-property-inheritance`, a property
 set this way is associated either with a single entry, or with the
@@ -61,7 +62,8 @@ disks in a box like this:
   :PROPERTIES:
   :NDisks_ALL:  1 2 3 4
   :Publisher_ALL: "Deutsche Grammophon" Philips EMI
-  :END:```
+  :END:
+```
 
 Properties can be inserted at the buffer level.  That means they apply
 before the first headline and can be inherited by all entries in a
@@ -78,7 +80,8 @@ having the values `foo` and `bar`.
 
 ```
 #+PROPERTY: var  foo
-#+PROPERTY: var+ bar```
+#+PROPERTY: var+ bar
+```
 
 Using the appended `+`, it is also possible to add to the values of
 inherited properties.  The following results in the `Genres` property
@@ -100,7 +103,8 @@ having the values `Classic`, `Baroque`, and `Keyboard music` under the
     :NDisks:    1
     :Genres+:   Baroque
     :Genres+:   Keyboard music
-    :END:```
+    :END:
+```
 
 Note that a property can only have multiple entries per drawer when
 used with the appended `+`.  When a property has multiple entries
@@ -354,7 +358,8 @@ a `COLUMNS` property to the top node of that tree, for example:
 ** Top node for columns view
    :PROPERTIES:
    :COLUMNS: %25ITEM %TAGS %PRIORITY %TODO
-   :END:```
+   :END:
+```
 
 A `COLUMNS` property within a property drawer before first headline
 will apply to the entire file.  As an addition to property drawers,
@@ -530,7 +535,8 @@ allowed values<sup><a id="fnr.54" class="footref" href="25-footnotes.md#fn.54" r
                    %10Time_Estimate{:}
 :Owner_ALL:    Tammy Mark Karl Lisa Don
 :Status_ALL:   "In progress" "Not started yet" "Finished" ""
-:Approved_ALL: "[ ]" "[X]"```
+:Approved_ALL: "[ ]" "[X]"
+```
 
 The first column, `%25ITEM`, means the first 25 characters of the item
 itself, i.e., of the headline.  You probably always should start the
@@ -593,7 +599,8 @@ is an example:
 ** Intermediate 2
 :PROPERTIES:
 :EFFORT: 5h
-:END:```
+:END:
+```
 
 
 <a id="using-column-view"></a>
@@ -688,7 +695,8 @@ this block looks like this:
 * The column view
 #+BEGIN: columnview :hlines 1 :id "label"
 
-#+END:```
+#+END:
+```
 
 This dynamic block has the following parameters:
 

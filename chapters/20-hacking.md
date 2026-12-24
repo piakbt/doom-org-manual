@@ -246,7 +246,8 @@ If the mode is C, then:
 
 ```
 /* BEGIN RECEIVE ORGTBL table_name */
-/* END RECEIVE ORGTBL table_name */```
+/* END RECEIVE ORGTBL table_name */
+```
 
 At the location of source, Org needs a special line to direct Orgtbl
 to translate and to find the target for inserting the translated
@@ -302,7 +303,8 @@ inserts:
 \begin{comment}
 #+ORGTBL: SEND salesfigures orgtbl-to-latex
 | | |
-\end{comment}```
+\end{comment}
+```
 
 The line `#+ORGTBL: SEND` tells Orgtbl mode to use the function
 `orgtbl-to-latex` to convert the table to LaTeX format, then insert
@@ -322,7 +324,8 @@ features<sup><a id="fnr.171" class="footref" href="25-footnotes.md#fn.171" role=
 | March |   22 |     278 |    12.6 |
 #+TBLFM: $4=$3/$2;%.1f
 % $ (optional extra dollar to keep Font Lock happy, see footnote)
-\end{comment}```
+\end{comment}
+```
 
 After editing, <kbd>C-c C-c</kbd> inserts the translated table at the
 target location, between the two marker lines.
@@ -346,7 +349,8 @@ Month & \multicolumn{1}{c}{Days} & Nr.\ sold & per day\\
 | Feb   |   21 |      16 |     0.8 |
 | March |   22 |     278 |    12.6 |
 #+TBLFM: $4=$3/$2;%.1f
-\end{comment}```
+\end{comment}
+```
 
 The LaTeX translator function `orgtbl-to-latex` is already part of
 Orgtbl mode and uses a `tabular` environment to typeset the table and
@@ -440,7 +444,8 @@ similar to source code block specifications:
 ```
 #+BEGIN: myblock :parameter1 value1 :parameter2 value2 ...
   ...
-#+END:```
+#+END:
+```
 
 These commands update dynamic blocks:
 
@@ -463,7 +468,8 @@ that updates the time when the function was last run:
 ```
 #+BEGIN: block-update-time :format "on %m/%d/%Y at %H:%M"
   ...
-#+END:```
+#+END:
+```
 
 The dynamic block&rsquo;s writer function:
 
@@ -635,7 +641,8 @@ line prints items tagged with `shop`, but excludes items tagged with
 
 ```
 emacs -batch -l ~/.emacs                                      \
-      -eval '(org-batch-agenda "+shop-NewYork")' | lpr```
+      -eval '(org-batch-agenda "+shop-NewYork")' | lpr
+```
 
 An example showing on-the-fly parameter modifications:
 
@@ -645,7 +652,8 @@ emacs -batch -l ~/.emacs                                      \
            org-agenda-span (quote month)                      \
            org-agenda-include-diary nil                       \
            org-agenda-files (quote ("~/org/project.org")))'   \
-   | lpr```
+   | lpr
+```
 
 which produces an agenda for the next 30 days from just the
 `~/org/projects.org` file.
@@ -763,7 +771,7 @@ foreach $line (split(/\n/,$agenda)) {
 Here is a description of the functions that can be used to work with
 properties.
 
-<div class="defun" id="orgff4dc76">
+<div class="defun" id="orgbb3b82c">
 <p>
 Get all properties of the entry at point-or-marker POM.
 This includes the TODO keyword, the tags, time strings for deadline,
@@ -777,7 +785,7 @@ WHICH is <code>special</code> or <code>standard</code>, only get that subclass.
 
 </div>
 
-<div class="defun" id="orgcc52ffc">
+<div class="defun" id="org55d901a">
 <p>
 Get value of PROPERTY for entry at point-or-marker
 POM.  By default, this only looks at properties defined
@@ -791,7 +799,7 @@ inheritance.
 
 </div>
 
-<div class="defun" id="org31ce142">
+<div class="defun" id="org46515d1">
 <p>
 Delete the property PROPERTY from entry at point-or-marker
 POM.
@@ -799,7 +807,7 @@ POM.
 
 </div>
 
-<div class="defun" id="org96622cc">
+<div class="defun" id="org85babcd">
 <p>
 Set PROPERTY to VALUES for entry at
 point-or-marker POM.
@@ -807,21 +815,21 @@ point-or-marker POM.
 
 </div>
 
-<div class="defun" id="org863cd73">
+<div class="defun" id="orgb4a2353">
 <p>
 Get all property keys in the current buffer.
 </p>
 
 </div>
 
-<div class="defun" id="org865d280">
+<div class="defun" id="org281f39b">
 <p>
 Insert a property drawer for the current entry.
 </p>
 
 </div>
 
-<div class="defun" id="org67663f0">
+<div class="defun" id="orgbca31ea">
 <p>
 Set PROPERTY at point-or-marker POM to
 VALUES.  VALUES should be a list of strings.
@@ -830,7 +838,7 @@ They are concatenated, with spaces as separators.
 
 </div>
 
-<div class="defun" id="org3e1ccda">
+<div class="defun" id="org6de6a60">
 <p>
 Treat the value of the property PROPERTY as
 a whitespace-separated list of values and return the values as a list
@@ -839,7 +847,7 @@ of strings.
 
 </div>
 
-<div class="defun" id="orgfd0d8d3">
+<div class="defun" id="orgab96c36">
 <p>
 Treat the value of the property PROPERTY as
 a whitespace-separated list of values and make sure that
@@ -848,7 +856,7 @@ VALUE is in this list.
 
 </div>
 
-<div class="defun" id="org7c5a1e4">
+<div class="defun" id="org9fb6762">
 <p>
 Treat the value of the property PROPERTY as
 a whitespace-separated list of values and make sure that
@@ -857,7 +865,7 @@ VALUE is <i>not</i> in this list.
 
 </div>
 
-<div class="defun" id="org8a659ed">
+<div class="defun" id="org30602b2">
 <p>
 Treat the value of the property PROPERTY as
 a whitespace-separated list of values and check if VALUE is
@@ -866,7 +874,7 @@ in this list.
 
 </div>
 
-<div class="defopt" id="orga4c37b5">
+<div class="defopt" id="orgf1b31f2">
 <p>
 Hook for functions supplying allowed values for a specific property.
 The functions must take a single argument, the name of the property,
@@ -889,7 +897,7 @@ to produce agenda views, but there is also an API that can be used to
 execute arbitrary functions for each or selected entries.  The main
 entry point for this API is:
 
-<div class="defun" id="orgbf0d53d">
+<div class="defun" id="org268c3ec">
 <p>
 Call FUNC at each headline selected by MATCH in
 SCOPE.
@@ -962,7 +970,7 @@ search continues from the point where the function leaves it.</dd>
 The mapping routine can call any arbitrary function, even functions
 that change metadata or query the property API (see [Using the Property API](#using-the-property-api)).  Here are some handy functions:
 
-<div class="defun" id="org7a412a1">
+<div class="defun" id="orgb0dd5ca">
 <p>
 Change the TODO state of the entry.  See the docstring of the
 functions for the many possible values for the argument
@@ -971,7 +979,7 @@ ARG.
 
 </div>
 
-<div class="defun" id="org177fae9">
+<div class="defun" id="orgc83b04f">
 <p>
 Change the priority of the entry.  See the docstring of this function
 for the possible values for ACTION.
@@ -979,7 +987,7 @@ for the possible values for ACTION.
 
 </div>
 
-<div class="defun" id="org02df810">
+<div class="defun" id="orgdda9785">
 <p>
 Toggle the tag TAG in the current entry.  Setting
 ONOFF to either <code>on</code> or <code>off</code> does not toggle tag, but
@@ -988,14 +996,14 @@ ensure that it is either on or off.
 
 </div>
 
-<div class="defun" id="orgf46ebb3">
+<div class="defun" id="orgd3636c8">
 <p>
 Promote the current entry.
 </p>
 
 </div>
 
-<div class="defun" id="orgfdaab6b">
+<div class="defun" id="org3cc2700">
 <p>
 Demote the current entry.
 </p>

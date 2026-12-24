@@ -39,7 +39,8 @@ the agenda (see [Weekly/daily agenda](13-agenda-views.md#weekly-daily-agenda)). 
       <2006-11-02 Thu 10:00-12:00>
     * My days off
       <2006-11-03 Fri>
-      <2006-11-06 Mon>```
+      <2006-11-06 Mon>
+    ```
 
 -   **Timestamp with repeater interval:** A timestamp may contain a *repeater interval*, indicating that it
     applies not only on the given date, but again and again after
@@ -48,7 +49,8 @@ the agenda (see [Weekly/daily agenda](13-agenda-views.md#weekly-daily-agenda)). 
     
     ```
     * Pick up Sam at school
-      <2007-05-16 Wed 12:30 +1w>```
+      <2007-05-16 Wed 12:30 +1w>
+    ```
 
 -   **Diary-style expression entries:** For more complex date specifications, Org mode supports using the
     special expression diary entries implemented in the
@@ -57,13 +59,15 @@ the agenda (see [Weekly/daily agenda](13-agenda-views.md#weekly-daily-agenda)). 
     
     ```
     * 22:00-23:00 The nerd meeting on every 2nd Thursday of the month
-      <%%(diary-float t 4 2) 22:00-23:00>```
+      <%%(diary-float t 4 2) 22:00-23:00>
+    ```
 
 -   **Time range:** Time range is a timestamp having two time units connected by `-`
     
     ```
     * Discussion on climate change
-       <2006-11-02 Thu 10:00-12:00>```
+       <2006-11-02 Thu 10:00-12:00>
+    ```
 
 -   **Time/Date range:** Two timestamps connected by `--` denote a range.  In the agenda, the
     headline is shown on the first and last day of the range, and on any
@@ -75,7 +79,8 @@ the agenda (see [Weekly/daily agenda](13-agenda-views.md#weekly-daily-agenda)). 
     ** Meeting in Amsterdam
        <2004-08-23 Mon>--<2004-08-26 Thu>
     ** This weeks committee meetings
-       <2004-08-23 Mon 10:00-11:00>--<2004-08-26 Thu 10:00-11:00>```
+       <2004-08-23 Mon 10:00-11:00>--<2004-08-26 Thu 10:00-11:00>
+    ```
 
 -   **Inactive timestamp:** Just like a plain timestamp, but with square brackets instead of
     angular ones.  These timestamps are inactive in the sense that they
@@ -83,7 +88,8 @@ the agenda (see [Weekly/daily agenda](13-agenda-views.md#weekly-daily-agenda)). 
     
     ```
     * Gillian comes late for the fifth time
-      [2006-11-01 Wed]```
+      [2006-11-01 Wed]
+    ```
 
 
 <a id="creating-timestamps"></a>
@@ -497,7 +503,8 @@ immediately after the task they refer to.
     ```
     *** TODO write article about the Earth for the Guide
         DEADLINE: <2004-02-29 Sun>
-        The editor in charge is [[bbdb:Ford Prefect]]```
+        The editor in charge is [[bbdb:Ford Prefect]]
+    ```
     
     You can specify a different lead time for warnings for a specific
     deadlines using the following syntax.  Here is an example with
@@ -515,7 +522,8 @@ immediately after the task they refer to.
     
     ```
     *** TODO Call Trillian for a date on New Years Eve.
-        SCHEDULED: <2004-12-25 Sat>```
+        SCHEDULED: <2004-12-25 Sat>
+    ```
     
     If you want to *delay* the display of this task in the agenda, use
     `SCHEDULED: <2004-12-25 Sat -2d>`: the task is still scheduled on
@@ -593,7 +601,8 @@ organize such tasks using a so-called repeater in a `DEADLINE`,
 
 ```
 ** TODO Pay the rent
-   DEADLINE: <2005-10-01 Sat +1m>```
+   DEADLINE: <2005-10-01 Sat +1m>
+```
 
 the `+1m` is a repeater; the intended interpretation is that the task
 has a deadline on `<2005-10-01>` and repeats itself every (one) month
@@ -619,7 +628,8 @@ state to `DONE` would actually switch the date like this:
 
 ```
 ** TODO Pay the rent
-   DEADLINE: <2005-11-01 Tue +1m>```
+   DEADLINE: <2005-11-01 Tue +1m>
+```
 
 When task contains multiple timestamps with repeater interval, all
 these timestamps are shifted.
@@ -666,7 +676,8 @@ special repeaters `++` and `.+`.  For example:
 
 ** TODO Wash my hands
    DEADLINE: <2019-04-05 08:00 Fri .+1h>
-   Marking this as DONE shifts the date to exactly one hour from now.```
+   Marking this as DONE shifts the date to exactly one hour from now.
+```
 
 You may have both scheduling and deadline information for a specific
 task.  If the repeater is set for the scheduling information only, you
@@ -830,7 +841,8 @@ into the buffer by `org-clock-report`:
 
 ```
 #+BEGIN: clocktable :maxlevel 2 :emphasize nil :scope file
-#+END:```
+#+END:
+```
 
 The `#+BEGIN` line contains options to define the scope, structure,
 and formatting of the report.  Defaults for all these options can be
@@ -1057,33 +1069,38 @@ day, you could write:
 
 ```
 #+BEGIN: clocktable :maxlevel 2 :block today :scope tree1 :link t
-#+END:```
+#+END:
+```
 
 To use a specific time range you could write<sup><a id="fnr.77" class="footref" href="25-footnotes.md#fn.77" role="doc-backlink">77</a></sup>
 
 ```
 #+BEGIN: clocktable :tstart "<2006-08-10 Thu 10:00>"
                     :tend "<2006-08-10 Thu 12:00>"
-#+END:```
+#+END:
+```
 
 A range starting a week ago and ending right now could be written as
 
 ```
 #+BEGIN: clocktable :tstart "<-1w>" :tend "<now>"
-#+END:```
+#+END:
+```
 
 A summary of the current subtree with % times would be
 
 ```
 #+BEGIN: clocktable :scope subtree :link t :formula %
-#+END:```
+#+END:
+```
 
 A horizontally compact representation of everything clocked during
 last week would be
 
 ```
 #+BEGIN: clocktable :scope agenda :block lastweek :compact t
-#+END:```
+#+END:
+```
 
 
 <a id="resolving-idle-time-and-continuous-clocking"></a>
@@ -1221,7 +1238,8 @@ time.  For a specific buffer you can use:
 
 ```
 #+PROPERTY: Effort_ALL 0 0:10 0:30 1:00 2:00 3:00 4:00 5:00 6:00 7:00
-#+COLUMNS: %40ITEM(Task) %17Effort(Estimated Effort){:} %CLOCKSUM```
+#+COLUMNS: %40ITEM(Task) %17Effort(Estimated Effort){:} %CLOCKSUM
+```
 
 or, even better, you can set up these values globally by customizing
 the variables `org-global-properties` and

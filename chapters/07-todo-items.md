@@ -33,7 +33,8 @@ The most important commands to work with TODO entries are:
     
     ```
     ,-> (unmarked) -> TODO -> DONE --.
-    '--------------------------------'```
+    '--------------------------------'
+    ```
     
     If TODO keywords have fast access keys (see [Fast access to TODO states](#fast-access-to-todo-states)), prompt for a TODO keyword through the fast selection
     interface; this is the default behavior when
@@ -239,7 +240,8 @@ A setup for using several sets in parallel would be:
 ```
 #+TODO: TODO(t) | DONE(d)
 #+TODO: REPORT(r) BUG(b) KNOWNCAUSE(k) | FIXED(f)
-#+TODO: | CANCELED(c)```
+#+TODO: | CANCELED(c)
+```
 
 To make sure you are using the correct keyword, type `#+` into the
 buffer and then use <kbd class="i" title="Insert state">C-SPC</kbd><sup>i</sup> to complete it (see [Completion](19-miscellaneous.md#completion)).
@@ -307,7 +309,8 @@ Here is an example:
 :END:
 ** TODO a
 ** TODO b, needs to wait for (a)
-** TODO c, needs to wait for (a) and (b)```
+** TODO c, needs to wait for (a) and (b)
+```
 
 You can ensure an entry is never blocked by using the `NOBLOCKING`
 property (see [Properties and Columns](09-properties-and-columns.md#properties-and-columns)):
@@ -316,7 +319,8 @@ property (see [Properties and Columns](09-properties-and-columns.md#properties-a
 * This entry is never blocked
 :PROPERTIES:
 :NOBLOCKING: t
-:END:```
+:END:
+```
 
 -   **<kbd>C-c C-x o</kbd> (`org-toggle-ordered-property`):** Toggle the `ORDERED` property of the current entry.  A property is
     used for this behavior because this should be local to the current
@@ -453,7 +457,8 @@ specific settings like `TODO(!)`.  For example:
 * TODO No logging at all
   :PROPERTIES:
   :LOGGING: nil
-  :END:```
+  :END:
+```
 
 
 <a id="tracking-your-habits"></a>
@@ -510,7 +515,8 @@ actual habit with some history:
    - State "DONE"       from "TODO"       [2009-09-25 Fri]
    - State "DONE"       from "TODO"       [2009-09-19 Sat]
    - State "DONE"       from "TODO"       [2009-09-16 Wed]
-   - State "DONE"       from "TODO"       [2009-09-12 Sat]```
+   - State "DONE"       from "TODO"       [2009-09-12 Sat]
+```
 
 What this habit says is: I want to shave, at most, every 2 days&mdash;given
 by the `SCHEDULED` date and repeat interval&mdash;and at least every
@@ -634,7 +640,8 @@ updated each time the TODO status of a child changes, or when pressing
 *** TODO Peter
 *** DONE Sarah
 ** TODO Buy food
-** DONE Talk to neighbor```
+** DONE Talk to neighbor
+```
 
 If a heading has both checkboxes and TODO children below it, the
 meaning of the statistics cookie becomes ambiguous.  Set the property
@@ -650,7 +657,8 @@ property.
 * Parent capturing statistics [2/20]
   :PROPERTIES:
   :COOKIE_DATA: todo recursive
-  :END:```
+  :END:
+```
 
 If you would like a TODO entry to automatically change to DONE when
 all children are done, you can use the following setup:
@@ -691,7 +699,8 @@ Here is an example of a checkbox list.
     - [ ] Sam
   - [X] order food
   - [ ] think about what music to play
-  - [X] talk to the neighbors```
+  - [X] talk to the neighbors
+```
 
 The `[2/4]` and `[1/3]` in the first and second line are cookies
 indicating how many of the checkboxes present in this entry have been checked
@@ -730,21 +739,24 @@ If all child checkboxes are not checked, the parent checkbox is also not checked
 ```
 - [ ] call people
   - [ ] Peter
-  - [ ] Sarah```
+  - [ ] Sarah
+```
 
 If some but not all child checkboxes are checked, the parent checkbox is partially checked.
 
 ```
 - [-] call people
   - [X] Peter
-  - [ ] Sarah```
+  - [ ] Sarah
+```
 
 If all child checkboxes are checked, the parent checkbox is also checked.
 
 ```
 - [X] call people
   - [X] Peter
-  - [X] Sarah```
+  - [X] Sarah
+```
 
 The following commands work with checkboxes:
 

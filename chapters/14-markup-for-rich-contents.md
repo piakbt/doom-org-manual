@@ -31,7 +31,8 @@ can also be used to format poetry.
  Snow covers Emacs
 
     ---AlexSchroeder
-#+END_VERSE```
+#+END_VERSE
+```
 
 When quoting a passage from another document, it is customary to
 format this as a paragraph that is indented on both the left and the
@@ -41,7 +42,8 @@ right margin.  You can include quotations in Org documents like this:
 #+BEGIN_QUOTE
 Everything should be made as simple as possible,
 but not any simpler ---Albert Einstein
-#+END_QUOTE```
+#+END_QUOTE
+```
 
 If you would like to center some text, do it like this:
 
@@ -49,7 +51,8 @@ If you would like to center some text, do it like this:
 #+BEGIN_CENTER
 Everything should be made as simple as possible, \\
 but not any simpler
-#+END_CENTER```
+#+END_CENTER
+```
 
 
 <a id="emphasis-and-monospace"></a>
@@ -81,7 +84,8 @@ the result may be unsettling.  For example,
 ```
 /One may expect this whole sentence to be italicized, but the
 following ~user/?variable~ contains =/= character, which effectively
-stops emphasis there./```
+stops emphasis there./
+```
 
 You can use zero width space to help Org sorting out the ambiguity.
 See [Escape Character](19-miscellaneous.md#escape-character) for more details.
@@ -98,7 +102,8 @@ example
 
 ```
 The radius of the sun is R_sun = 6.96 x 10^8 m.  On the other hand,
-the radius of Alpha Centauri is R_{Alpha Centauri} = 1.28 x R_{sun}.```
+the radius of Alpha Centauri is R_{Alpha Centauri} = 1.28 x R_{sun}.
+```
 
 If you write a text where the underscore is often used in a different
 context, Org&rsquo;s convention to always interpret these as subscripts can
@@ -136,7 +141,8 @@ with a pair of curly brackets.  For example
 
 ```
 Pro tip: Given a circle \Gamma of diameter d, the length of its
-circumference is \pi{}d.```
+circumference is \pi{}d.
+```
 
 A large number of entities is provided, with names taken from both
 HTML and LaTeX; you can comfortably browse the complete list from
@@ -214,7 +220,8 @@ x=\sqrt{b}                              % even tables, figures, etc
 \end{equation}
 
 If $a^2=b$ and \( b=2 \), then the solution must be
-either $$ a=+\sqrt{2} $$ or \[ a=-\sqrt{2} \].```
+either $$ a=+\sqrt{2} $$ or \[ a=-\sqrt{2} \].
+```
 
 LaTeX processing can be configured with the variable
 `org-export-with-latex`.  The default setting is `t` which means
@@ -350,7 +357,8 @@ suited for source code and similar examples.
 ```
 #+BEGIN_EXAMPLE
   Some example from a text file.
-#+END_EXAMPLE```
+#+END_EXAMPLE
+```
 
 There is one limitation, however.  You must insert a comma right
 before lines starting with either `*`, `,*`, `#+` or `,#+`, as those
@@ -361,7 +369,8 @@ the contents of the block.
 ```
 #+BEGIN_EXAMPLE
 ,* I am no real headline
-#+END_EXAMPLE```
+#+END_EXAMPLE
+```
 
 For simplicity when using small examples, you can also start the
 example lines with a colon followed by a space.  There may also be
@@ -369,7 +378,8 @@ additional whitespace before the colon:
 
 ```
 Here is an example
-   : Some example from a text file.```
+   : Some example from a text file.
+```
 
 If the example is source code from a programming language, or any
 other text that can be marked up by Font Lock in Emacs, you can ask
@@ -383,7 +393,8 @@ see [Structure Templates](19-miscellaneous.md#structure-templates) for shortcuts
   (defun org-xor (a b)
     "Exclusive or."
     (if a (not b) b))
-#+END_SRC```
+#+END_SRC
+```
 
 Both in `example` and in `src` snippets, you can add a `-n` switch to
 the `#+BEGIN` line<sup><a id="fnr.116" class="footref" href="25-footnotes.md#fn.116" role="doc-backlink">116</a></sup>, to get the lines of the example numbered.
@@ -403,7 +414,8 @@ the starting line number.
 #+BEGIN_SRC emacs-lisp +n 10
   ;; This is listed as line 31.
   (message "This is line 32")
-#+END_SRC```
+#+END_SRC
+```
 
 In literal examples, Org interprets strings like `(ref:name)` as
 labels, and use them as targets for special hyperlinks like
@@ -423,7 +435,8 @@ Here is an example:
      (goto-char (point-min))      (ref:jump)
 #+END_SRC
 In line [[(sc)]] we remember the current position. [[(jump)][Line (jump)]]
-jumps to point-min.```
+jumps to point-min.
+```
 
 Source code and examples may be *indented* in order to align nicely
 with the surrounding text, and in particular with plain list structure
@@ -535,7 +548,8 @@ make sure that the link is on a line by itself and precede it with
 ```
 #+CAPTION: This is the caption for the next figure link (or table)
 #+NAME:   fig:SED-HR4049
-[[./img/a.jpg]]```
+[[./img/a.jpg]]
+```
 
 When link previews are displayed as images, the image size and
 alignment can be further customized.
@@ -557,7 +571,8 @@ Their value can be the following:
     `#+ATTR.*` keyword if it matches a width specification like:
     
     ```
-    #+ATTR_HTML: :width 300px```
+    #+ATTR_HTML: :width 300px
+    ```
     
     and fall back on that number if none is found.
 -   When set to `nil`, try to get the width from an `#+ATTR.*` keyword
@@ -591,7 +606,8 @@ Inline image alignment can be specified for each link using the
 `#+ATTR.*` keyword if it matches an alignment specification like:
 
 ```
-#+ATTR_HTML: :align center```
+#+ATTR_HTML: :align center
+```
 
 Org will use the alignment specification from any `#+ATTR.*`
 keyword, such as `#+ATTR_HTML` or `#+ATTR_LATEX`, but `#+ATTR_ORG`
@@ -600,7 +616,8 @@ keyword, such as `#+ATTR_HTML` or `#+ATTR_LATEX`, but `#+ATTR_ORG`
 ```
 #+ATTR_HTML: :align right
 #+ATTR_ORG: :align center
-[[/path/to/image/file.png]]```
+[[/path/to/image/file.png]]
+```
 
 will be displayed centered in Emacs but exported right-aligned to
 HTML.
@@ -620,7 +637,8 @@ a `CAPTION` keyword immediately before it:
 ```
 #+CAPTION: This is the caption for the next table (or link)
 | ... | ... |
-|-----+-----|```
+|-----+-----|
+```
 
 Optionally, the caption can take the form:
 
@@ -655,7 +673,8 @@ text.  Markers always start with `fn:`.  For example:
 ```
 The Org website[fn:1] now looks a lot better than it used to.
 ...
-[fn:50] The link is: https://orgmode.org```
+[fn:50] The link is: https://orgmode.org
+```
 
 Org mode extends the number-based syntax to *named* footnotes and
 optional inline definition.  Here are the valid references:

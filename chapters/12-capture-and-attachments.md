@@ -123,7 +123,8 @@ the template for you like this:
 
 ```
 * TODO
-  [[file:LINK TO WHERE YOU INITIATED CAPTURE]]```
+  [[file:LINK TO WHERE YOU INITIATED CAPTURE]]
+```
 
 During expansion of the template, `%a` has been replaced by a link to
 the location from where you called the capture command.  This can be
@@ -645,7 +646,8 @@ mentioning.
     Some text
     
     #+NAME: Image 1
-    [[attachment:image 1.jpg]]```
+    [[attachment:image 1.jpg]]
+    ```
     
     Without inheritance one would not be able to resolve the link to
     `image 1.jpg`, since the link is inside a sub-heading to `Chapter
@@ -708,7 +710,8 @@ Especially if it was attached using the unique `ID` of the heading!
   :PROPERTIES:
   :ID:       95d50008-c12e-479f-a4f2-cc0238205319
   :END:
-See attached document for more information: [[attachment:info.org]]```
+See attached document for more information: [[attachment:info.org]]
+```
 
 See [External Links](06-hyperlinks.md#external-links) for more information about these links.
 

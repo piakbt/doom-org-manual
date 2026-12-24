@@ -188,7 +188,8 @@ only one star and indents text to line up with the heading:
 some text                        |          some text
 *** Third level                  |        * Third level
 more text                        |          more text
-* Another top level headline     |    * Another top level headline```
+* Another top level headline     |    * Another top level headline
+```
 
 Org can achieve this in two ways, (1) by just displaying the buffer in
 this way without changing it, or (2) by actually indenting every line
@@ -248,7 +249,8 @@ line up with the outline headers.  You would use these settings<sup><a id="fnr.1
     
     ```
     #+STARTUP: hidestars
-    #+STARTUP: showstars```
+    #+STARTUP: showstars
+    ```
 
 -   ***Odd levels* (`org-odd-levels-only`):** The third setting makes Org use only odd levels, 1, 3, 5, &hellip;, in
     the outline to create more indentation.  On a per-file level,
@@ -256,7 +258,8 @@ line up with the outline headers.  You would use these settings<sup><a id="fnr.1
     
     ```
     #+STARTUP: odd
-    #+STARTUP: oddeven```
+    #+STARTUP: oddeven
+    ```
     
     To convert a file between single and double stars layouts, use
     <kbd>M-x org-convert-to-odd-levels</kbd> and <kbd>M-x org-convert-to-oddeven-levels</kbd>.
@@ -1075,7 +1078,7 @@ Org evaluates code in the following circumstances:
     from trusted sources.  Be wary of customizing variables that remove
     or alter default security measures.
     
-    <div class="defopt" id="org6be630c">
+    <div class="defopt" id="orgc3a07b1">
     <p>
     When <code>t</code>, Org prompts the user for confirmation before executing
     each code block.  When <code>nil</code>, Org executes code blocks without
@@ -1103,14 +1106,14 @@ Org evaluates code in the following circumstances:
     have a potential risk.  Org therefore prompts the user when it
     encounters such links.  The customization variables are:
     
-    <div class="defopt" id="org7bdbfd3">
+    <div class="defopt" id="orga47b1e8">
     <p>
     Function that prompts the user before executing a shell link.
     </p>
     
     </div>
     
-    <div class="defopt" id="org9f046ff">
+    <div class="defopt" id="orgad71bfd">
     <p>
     Function that prompts the user before executing an Emacs Lisp link.
     </p>
@@ -1341,13 +1344,15 @@ name, e.g., `Org: store-link` and enter this as *Location*:
 
 ```
 javascript:location.href='org-protocol://store-link?' +
-      new URLSearchParams({url:location.href, title:document.title});void(0);```
+      new URLSearchParams({url:location.href, title:document.title});void(0);
+```
 
 Title is an optional parameter.  Another expression was recommended earlier:
 
 ```
 javascript:location.href='org-protocol://store-link?url='+
-      encodeURIComponent(location.href);void(0);```
+      encodeURIComponent(location.href);void(0);
+```
 
 The latter form is compatible with older Org versions from 9.0 to 9.4.
 
@@ -1369,7 +1374,8 @@ javascript:location.href='org-protocol://capture?' +
       new URLSearchParams({
             template: 'x', url: window.location.href,
             title: document.title, body: window.getSelection()});
-      void(0);```
+      void(0);
+```
 
 You might have seen another expression:
 
@@ -1377,7 +1383,8 @@ You might have seen another expression:
 javascript:location.href='org-protocol://capture?template=x'+
       '&url='+encodeURIComponent(window.location.href)+
       '&title='+encodeURIComponent(document.title)+
-      '&body='+encodeURIComponent(window.getSelection());void(0);```
+      '&body='+encodeURIComponent(window.getSelection());void(0);
+```
 
 It is a bit more cluttered than the former one, but it is compatible
 with previous Org versions 9.0-9.4.  In these versions encoding of
@@ -1392,7 +1399,8 @@ placeholders are available:
 %:link          The URL
 %:description   The webpage title
 %:annotation    Equivalent to [[%:link][%:description]]
-%i              The selected text```
+%i              The selected text
+```
 
 
 <a id="the-open-source-protocol"></a>
@@ -1405,7 +1413,8 @@ a bookmark with the following location:
 
 ```
 javascript:location.href='org-protocol://open-source?url='+
-      encodeURIComponent(location.href);void(0)```
+      encodeURIComponent(location.href);void(0)
+```
 
 The variable `org-protocol-project-alist` maps URLs to local file
 names, by stripping URL parameters from the end and replacing the
@@ -1515,7 +1524,8 @@ specifying the respective key as property `CRYPTKEY`, e.g.:
 * Totally secret :crypt:
   :PROPERTIES:
   :CRYPTKEY: 0x0123456789012345678901234567890123456789
-  :END:```
+  :END:
+```
 
 Note that the `CRYPTKEY` property is only effective when
 `org-crypt-key` is non-`nil`.  If `org-crypt-key` is `nil`, Org uses

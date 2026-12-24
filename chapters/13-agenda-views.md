@@ -260,7 +260,8 @@ them, as seen in the following segment of an Org file:<sup><a id="fnr.92" class=
   :CATEGORY: Ann
   :END:
 %%(org-anniversary 1956  5 14) Arthur Dent is %d years old
-%%(org-anniversary 1869 10  2) Mahatma Gandhi would be %d years old```
+%%(org-anniversary 1869 10  2) Mahatma Gandhi would be %d years old
+```
 
 
 <a id="anniversaries-from-bbdb"></a>
@@ -278,7 +279,8 @@ add the following to one of your agenda files:
   :PROPERTIES:
   :CATEGORY: Anniv
   :END:
-%%(org-bbdb-anniversaries)```
+%%(org-bbdb-anniversaries)
+```
 
 You can then go ahead and define anniversaries for a BBDB record.
 Basically, you need a field named `anniversary` for the BBDB record
@@ -292,7 +294,8 @@ followed by a space and the class of the anniversary (`birthday`,
 1973-06-22
 06-22
 1955-08-02 wedding
-2008-04-14 %s released version 6.01 of Org mode, %d years ago```
+2008-04-14 %s released version 6.01 of Org mode, %d years ago
+```
 
 After a change to BBDB, or for the first agenda display during an
 Emacs session, the agenda display suffers a short delay as Org updates
@@ -308,7 +311,8 @@ forewarning, you can use the following instead:
   :PROPERTIES:
   :CATEGORY: Anniv
   :END:
-%%(org-bbdb-anniversaries-future 3)```
+%%(org-bbdb-anniversaries-future 3)
+```
 
 That will give you three days&rsquo; warning: on the anniversary date itself
 and the two days prior.  The argument is optional: if omitted, it
@@ -456,7 +460,8 @@ to test the value of a property.  Here is a complex example:
 
 ```
 +work-boss+PRIORITY="A"+Coffee="unlimited"+Effort<*2
-         +With={Sarah\|Denny}+SCHEDULED>="<2008-10-11>"```
+         +With={Sarah\|Denny}+SCHEDULED>="<2008-10-11>"
+```
 
 The type of comparison depends on how the comparison value is written:
 
@@ -512,7 +517,8 @@ with value `C`, use search strings
 ```
 boss\-prio="C"
 boss\:prio="C"
-boss\\prio="C"```
+boss\\prio="C"
+```
 
 You can configure Org mode to use property inheritance during
 a search, but beware that this can slow down searches considerably.
@@ -701,7 +707,8 @@ the previous paragraphs would end up in the agenda like this:
  8:30-13:00 Arthur Dent lies in front of the bulldozer
 12:45...... Ford Prefect arrives and takes Arthur to the pub
 19:00...... The Vogon reads his poem
-20:30-22:15 Marvin escorts the Hitchhikers to the bridge```
+20:30-22:15 Marvin escorts the Hitchhikers to the bridge
+```
 
 If the agenda is in single-day mode, or for the display of today, the
 timed entries are embedded in a time grid, like
@@ -717,7 +724,8 @@ timed entries are embedded in a time grid, like
 18:00...... ------------------
 19:00...... The Vogon reads his poem
 20:00...... ------------------
-20:30-22:15 Marvin escorts the Hitchhikers to the bridge```
+20:30-22:15 Marvin escorts the Hitchhikers to the bridge
+```
 
 The time grid can be turned on and off with the variable
 `org-agenda-use-time-grid`, and can be configured with

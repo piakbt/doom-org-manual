@@ -27,7 +27,8 @@ For example, in the list
 ```
 * Meeting with the French group      :work:
 ** Summary by Frank                  :boss:notes:
-*** TODO Prepare slides for him      :action:```
+*** TODO Prepare slides for him      :action:
+```
 
 the final heading has the tags `work`, `boss`, `notes`, and `action`
 even though the final heading is not explicitly marked with those
@@ -78,7 +79,8 @@ file using the `TAGS` keyword, like
 
 ```
 #+TAGS: @work @home @tennisclub
-#+TAGS: laptop car pc sailboat```
+#+TAGS: laptop car pc sailboat
+```
 
 If you have globally defined your preferred set of tags using the
 variable `org-tag-alist`, but would like to use a dynamic tag list in
@@ -123,7 +125,8 @@ or write them in two lines:
 
 ```
 #+TAGS: @work(w)  @home(h)  @tennisclub(t)
-#+TAGS: laptop(l)  pc(p)```
+#+TAGS: laptop(l)  pc(p)
+```
 
 You can also group together tags that are mutually exclusive by using
 braces, as in:
@@ -236,7 +239,8 @@ tags creates a hierarchy of tags:
 
 ```
 #+TAGS: [ Control : Context Task ]
-#+TAGS: [ Persp : Vision Goal AOF Project ]```
+#+TAGS: [ Persp : Vision Goal AOF Project ]
+```
 
 That can conceptually be seen as a hierarchy of tags:
 
@@ -288,7 +292,8 @@ expanded example:
 #+TAGS: [ Vision : {V@.+} ]
 #+TAGS: [ Goal : {G@.+} ]
 #+TAGS: [ AOF : {AOF@.+} ]
-#+TAGS: [ Project : {P@.+} ]```
+#+TAGS: [ Project : {P@.+} ]
+```
 
 Searching for the tag `Project` now lists all tags also including
 regular expression matches for `P@.+`, and similarly for tag searches

@@ -1355,7 +1355,8 @@ to HTML, the following links all point to a dedicated anchor in
 ```
 [[file:foo.org::*heading]]
 [[file:foo.org::#custom-id]]
-[[file:foo.org::target]]```
+[[file:foo.org::target]]
+```
 
 
 <a id="generating-a-sitemap"></a>
@@ -1430,7 +1431,8 @@ contains an exclamation mark creates a sub item.
 ```
 *** Curriculum Vitae
 #+INDEX: CV
-#+INDEX: Application!CV```
+#+INDEX: Application!CV
+```
 
 
 <a id="uploading-files"></a>

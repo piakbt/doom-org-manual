@@ -19,7 +19,8 @@ Here is an example source code block in the Emacs Lisp language:
   (defun org-xor (a b)
      "Exclusive or."
      (if a (not b) b))
-#+END_SRC```
+#+END_SRC
+```
 
 Source code blocks are one of many Org block types, which also include
 &ldquo;center&rdquo;, &ldquo;comment&rdquo;, &ldquo;dynamic&rdquo;, &ldquo;example&rdquo;, &ldquo;export&rdquo;, &ldquo;quote&rdquo;,
@@ -95,7 +96,8 @@ A source code block conforms to this structure:
 #+NAME: <name>
 #+BEGIN_SRC <language> <switches> <header arguments>
   <body>
-#+END_SRC```
+#+END_SRC
+```
 
 Do not be put off by having to remember the source block syntax.  Org
 mode offers a command for wrapping existing text in a block (see
@@ -179,7 +181,8 @@ following values:
 :cache      => "no"
 :noweb      => "no"
 :hlines     => "no"
-:tangle     => "no"```
+:tangle     => "no"
+```
 
 Inline source blocks (see [Structure of Code Blocks](#structure-of-code-blocks)) use slightly
 different default header arguments defined in
@@ -189,7 +192,8 @@ different default header arguments defined in
 :session    => "none"
 :results    => "replace"
 :exports    => "results"
-:hlines     => "yes"```
+:hlines     => "yes"
+```
 
 The most notable difference between default header arguments for
 inline and normal source blocks is `:exports` argument.  For inline
@@ -230,7 +234,8 @@ for any block.
 
 ```
 #+PROPERTY: header-args:R  :session *R*
-#+PROPERTY: header-args    :results silent```
+#+PROPERTY: header-args    :results silent
+```
 
 Header arguments set through Org&rsquo;s property drawers (see [Property Syntax](09-properties-and-columns.md#property-syntax)) apply at the subtree level on down.  Since these property
 drawers can appear anywhere in the file hierarchy, Org uses outermost
@@ -244,7 +249,8 @@ subtree.
 * sample header
   :PROPERTIES:
   :header-args:    :cache yes
-  :END:```
+  :END:
+```
 
 Properties defined through `org-set-property` function, bound to
 <kbd>SPC m o</kbd>, apply to all active languages.  They override
@@ -263,7 +269,8 @@ identifier.  For example,
 ** Subheading
   :PROPERTIES:
   :header-args:clojure:    :session *clojure-2*
-  :END:```
+  :END:
+```
 
 would force separate sessions for Clojure blocks in `Heading` and
 `Subheading`, but use the same session for all R blocks.  Blocks in
@@ -288,7 +295,8 @@ exports only the body of the code block to HTML or LaTeX.
 #+BEGIN_SRC haskell :results silent :exports code :var n=0
   fac 0 = 1
   fac n = n * fac (n-1)
-#+END_SRC```
+#+END_SRC
+```
 
 The same header arguments in an inline code block:
 
@@ -308,7 +316,8 @@ Multi-line header arguments on an unnamed code block:
 #+END_SRC
 
 #+RESULTS:
-: data1:1, data2:2```
+: data1:1, data2:2
+```
 
 Multi-line header arguments on a named code block:
 
@@ -320,7 +329,8 @@ Multi-line header arguments on a named code block:
 #+END_SRC
 
 #+RESULTS: named-block
-  : data:2```
+  : data:2
+```
 
 
 <a id="header-arguments-in-function-calls"></a>
@@ -394,7 +404,8 @@ Here are examples of passing values by reference:
     #+END_SRC
     
     #+RESULTS: table-length
-    : 4```
+    : 4
+    ```
     
     When passing a table, you can treat specially the row, or the
     column, containing labels for the columns, or the rows, in the
@@ -424,7 +435,8 @@ Here are examples of passing values by reference:
     | a  |
     |----|
     | b* |
-    | c* |```
+    | c* |
+    ```
     
     Similarly, the `rownames` header argument can take two values: `yes`
     or `no`.  When set to `yes`, Org removes the first column, processes
@@ -445,7 +457,8 @@ Here are examples of passing values by reference:
     
     #+RESULTS:
     | one | 11 | 12 | 13 | 14 | 15 |
-    | two | 16 | 17 | 18 | 19 | 20 |```
+    | two | 16 | 17 | 18 | 19 | 20 |
+    ```
 
 To refer to a table in another file, join the filename and table name with
 a colon, for example: `:var table=other-file.org:example-table`.
@@ -464,7 +477,8 @@ a colon, for example: `:var table=other-file.org:example-table`.
     #+END_SRC
     
     #+RESULTS:
-    | simple | list |```
+    | simple | list |
+    ```
     
     Note that only the top level list items are passed along.  Nested
     list items are ignored.
@@ -478,7 +492,8 @@ a colon, for example: `:var table=other-file.org:example-table`.
     #+END_SRC
     
     #+RESULTS:
-    : 8```
+    : 8
+    ```
 
 -   **code block with arguments:** A code block name, as assigned by `NAME` keyword, followed by
     parentheses and optional arguments passed within the parentheses.
@@ -499,7 +514,8 @@ a colon, for example: `:var table=other-file.org:example-table`.
     #+END_SRC
     
     #+RESULTS: squared
-    : 4```
+    : 4
+    ```
 
 -   **literal example, or code block contents:** A code block or literal example block named with a `NAME` keyword,
     followed by brackets (optional for example blocks).
@@ -518,7 +534,8 @@ a colon, for example: `:var table=other-file.org:example-table`.
     
     #+RESULTS: read-literal-example
     : A literal example
-    : on two lines for you.```
+    : on two lines for you.
+    ```
 
 Indexing variable values enables referencing portions of a variable.
 Indexes are 0 based with negative values counting backwards from the
@@ -541,7 +558,8 @@ variable `data`:
 #+END_SRC
 
 #+RESULTS:
-: a```
+: a
+```
 
 Two integers separated by a colon reference a range of variable
 values.  In that case the entire inclusive range is referenced.  For
@@ -563,7 +581,8 @@ to `data`.
 #+RESULTS:
 | 2 | b |
 | 3 | c |
-| 4 | d |```
+| 4 | d |
+```
 
 To pick the entire range, use an empty index, or the single character
 `*`.  `0:-1` does the same thing.  Example below shows how to
@@ -581,7 +600,8 @@ reference the first column only.
 #+END_SRC
 
 #+RESULTS:
-| 1 | 2 | 3 | 4 |```
+| 1 | 2 | 3 | 4 |
+```
 
 Index referencing can be used for tables and code blocks.  Index
 referencing can handle any number of dimensions.  Commas delimit
@@ -600,7 +620,8 @@ multiple dimensions, as shown below.
 #+END_SRC
 
 #+RESULTS:
-| 11 | 14 | 17 |```
+| 11 | 14 | 17 |
+```
 
 Note that row names and column names are not removed prior to variable
 indexing.  You need to take them into account, even when `colnames` or
@@ -618,7 +639,8 @@ the block starts executing.
 ```
 #+BEGIN_SRC sh :var filename=(buffer-file-name) :exports both
   wc -w $filename
-#+END_SRC```
+#+END_SRC
+```
 
 Note that values read from tables and lists are not mistakenly
 evaluated as Emacs Lisp code, as illustrated in the following example.
@@ -633,7 +655,8 @@ evaluated as Emacs Lisp code, as illustrated in the following example.
 #+END_SRC
 
 #+RESULTS:
-: (a b c)```
+: (a b c)
+```
 
 
 <a id="using-sessions"></a>
@@ -693,7 +716,8 @@ directory&mdash;notice tilde is expanded:
 ```
 #+BEGIN_SRC R :file myplot.png :dir ~/Work
   matplot(matrix(rnorm(100), 10), type="l")
-#+END_SRC```
+#+END_SRC
+```
 
 To evaluate the code block on a remote machine, supply a remote
 directory name using Tramp syntax.  For example:
@@ -701,7 +725,8 @@ directory name using Tramp syntax.  For example:
 ```
 #+BEGIN_SRC R :file plot.png :dir /scp:dand@yakuba.princeton.edu:
   plot(1:10, main=system("hostname", intern=TRUE))
-#+END_SRC```
+#+END_SRC
+```
 
 Org first captures the text results as usual for insertion in the Org
 file.  Then Org also inserts a link to the remote file, thanks to
@@ -782,13 +807,15 @@ The syntax for `CALL` keyword is:
 
 ```
 #+CALL: <name>(<arguments>)
-#+CALL: <name>[<inside header arguments>](<arguments>) <end header arguments>```
+#+CALL: <name>[<inside header arguments>](<arguments>) <end header arguments>
+```
 
 The syntax for inline named code blocks is:
 
 ```
 ... call_<name>(<arguments>) ...
-... call_<name>[<inside header arguments>](<arguments>)[<end header arguments>] ...```
+... call_<name>[<inside header arguments>](<arguments>)[<end header arguments>] ...
+```
 
 When inline syntax is used, the result is wrapped based on the
 variable `org-babel-inline-result-wrap`, which by default is set to
@@ -908,7 +935,8 @@ the result from `random` has changed since the last run.
 #+END_SRC
 
 #+RESULTS[bec9c8724e397d5df3b696502df3ed7892fc4f5f]: caller
-0.254227238707244```
+0.254227238707244
+```
 
 
 <a id="results-of-evaluation"></a>
@@ -1011,7 +1039,8 @@ described in the documentation for individual languages.  See
     |---+---+---|
     | d | e | f |
     |---+---+---|
-    | g | h | i |```
+    | g | h | i |
+    ```
 
 -   **`list`:** Interpret the results as an Org list.  If the result is a single
     value, create a list of one element.
@@ -1032,7 +1061,8 @@ described in the documentation for individual languages.  See
     #+BEGIN_SRC asymptote :results value file :file circle.pdf :output-dir img/
       size(2cm);
       draw(unitcircle);
-    #+END_SRC```
+    #+END_SRC
+    ```
     
     If `file` header argument is missing, Org generates the base name of
     the output file from the name of the code block, and its extension
@@ -1047,7 +1077,8 @@ described in the documentation for individual languages.  See
     #+BEGIN_SRC asymptote :results value file :file-ext pdf
       size(2cm);
       draw(unitcircle);
-    #+END_SRC```
+    #+END_SRC
+    ```
     
     The `file-desc` header argument defines the description (see [Link Format](06-hyperlinks.md#link-format)) for the link.  If `file-desc` is present but has no value,
     the `file` value is used as the link description.  When this
@@ -1066,7 +1097,8 @@ described in the documentation for individual languages.  See
     #+BEGIN_SRC shell :results file :file script.sh :file-mode (identity #o755)
       echo "#!/bin/bash"
       echo "echo Hello World"
-    #+END_SRC```
+    #+END_SRC
+    ```
 
 
 <a id="format"></a>
@@ -1106,7 +1138,8 @@ follows from the type specified above.
     #+end_src
     
     #+RESULTS:
-    [[file:org-mode-unicorn.svg]]```
+    [[file:org-mode-unicorn.svg]]
+    ```
     
     If `:file` header argument is omitted, interpret source block result
     as the file path.
@@ -1133,7 +1166,8 @@ the `results` value listed above.  E.g.,
 #+RESULTS:
 #+BEGIN_EXPORT markdown
 <blink>Welcome back to the 90's</blink>
-#+END_EXPORT```
+#+END_EXPORT
+```
 
 
 <a id="handling"></a>
@@ -1204,7 +1238,8 @@ using `post`.
 :RESULTS:
 #+ATTR_LATEX :width 5cm
 [[file:/tmp/it.png]]
-:END:```
+:END:
+```
 
 The second example shows use of `colnames` header argument in `post`
 to pass data between code blocks.
@@ -1229,7 +1264,8 @@ to pass data between code blocks.
 #+RESULTS:
 |   foo |
 |-------|
-| 1.371 |```
+| 1.371 |
+```
 
 
 <a id="exporting-code-blocks"></a>
@@ -1620,7 +1656,8 @@ inserted within other blocks.  Thus, in following example,
 #+BEGIN_SRC emacs-lisp :noweb yes
   <<initialization>>
   (reverse sentence)
-#+END_SRC```
+#+END_SRC
+```
 
 the second code block is expanded as
 
@@ -1628,7 +1665,8 @@ the second code block is expanded as
 #+BEGIN_SRC emacs-lisp :noweb yes
   (setq sentence "Never a foot too far, even.")
   (reverse sentence)
-#+END_SRC```
+#+END_SRC
+```
 
 Note that noweb expansion does not automatically carry over `:var`
 header arguments<sup><a id="fnr.155" class="footref" href="25-footnotes.md#fn.155" role="doc-backlink">155</a></sup>.
@@ -1661,7 +1699,8 @@ code file when tangled.
 ** output mount point of fullest disk
 #+BEGIN_SRC sh
   |awk '{if (u < +$5) {u = +$5; m = $6}} END {print m}'
-#+END_SRC```
+#+END_SRC
+```
 
 By default a newline separates each noweb reference concatenation.  To
 use a different separator, edit the `noweb-sep` header argument.
@@ -1684,14 +1723,16 @@ Given:
 #+NAME: some-code
 #+BEGIN_SRC python :var num=0 :results output :exports none
 print(num*10)
-#+END_SRC```
+#+END_SRC
+```
 
 this code block:
 
 ```
 #+BEGIN_SRC text :noweb yes
   <<some-code>>
-#+END_SRC```
+#+END_SRC
+```
 
 expands to:
 
@@ -1703,7 +1744,8 @@ while setting a variable `num` to 10:
 ```
 #+BEGIN_SRC text :noweb yes
   <<some-code(num=10)>>
-#+END_SRC```
+#+END_SRC
+```
 
 Note that the expansion now contains the results of the code block
 `some-code`, not the code block itself:
@@ -1721,14 +1763,16 @@ commented.  With:
 #+BEGIN_SRC text
   this is the
   multi-line body of example
-#+END_SRC```
+#+END_SRC
+```
 
 this code block:
 
 ```
 #+BEGIN_SRC sql :noweb yes
  ---<<example>>
-#+END_SRC```
+#+END_SRC
+```
 
 expands to:
 
@@ -1736,7 +1780,8 @@ expands to:
 #+BEGIN_SRC sql :noweb yes
  ---this is the
  ---multi-line body of example
-#+END_SRC```
+#+END_SRC
+```
 
 Since this change does not affect noweb replacement text without
 newlines in them, inline noweb references are acceptable.
@@ -1753,7 +1798,8 @@ print('do things when true')
 #+name: if-false
 #+begin_src python :exports none
 print('do things when false')
-#+end_src```
+#+end_src
+```
 
 this code block:
 
@@ -1763,7 +1809,8 @@ if true:
     <<if-true>>
 else:
     <<if-false>>
-#+end_src```
+#+end_src
+```
 
 expands to:
 
@@ -1771,7 +1818,8 @@ expands to:
 if true:
     print('do things when true')
 else:
-    print('do things when false')```
+    print('do things when false')
+```
 
 This prefix behavior can be turned off in a block by setting the
 `noweb-prefix` header argument to `no`, as in:
@@ -1779,13 +1827,15 @@ This prefix behavior can be turned off in a block by setting the
 ```
 #+BEGIN_SRC elisp :noweb-prefix no
   (setq example-data "<<example>>")
-#+END_SRC```
+#+END_SRC
+```
 
 which expands to:
 
 ```
 (setq example-data "this is the
-multi-line body of example")```
+multi-line body of example")
+```
 
 When in doubt about the outcome of a source code block expansion, you
 can preview the results with the following command:
@@ -2009,7 +2059,8 @@ emacs -Q --batch --eval "
       (dolist (file command-line-args-left)
         (with-current-buffer (find-file-noselect file)
           (org-babel-tangle))))
-  " "$@"```
+  " "$@"
+```
 
 ---
 
