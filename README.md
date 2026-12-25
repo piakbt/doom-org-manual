@@ -5,8 +5,8 @@ that Doom installs), adapted to Doom Emacs with its default Evil (Vim)
 bindings. It is a reference. To learn Org from the beginning, start with the
 short companion, `doom-org-guide`.
 
-**[Read the manual](chapters/README.md)**, one file per chapter, or open
-`docs/index.html` in a browser for everything on one page.
+**[Read the manual](chapters/README.md)** here, one file per chapter, or
+**[as a website](https://piakbt.github.io/doom-org-manual/)**, with everything on one page.
 
 What differs from the original:
 
@@ -33,6 +33,12 @@ not covered by the test.
 To check the manual against your own setup:
 
     test/run.sh
+
+## Related guides
+
+- [doom-emacs-guide](https://github.com/piakbt/doom-emacs-guide): Doom Emacs itself: a tutorial and a reference
+- [doom-org-guide](https://github.com/piakbt/doom-org-guide): Org mode in brief
+- [doom-org-roam-manual](https://github.com/piakbt/doom-org-roam-manual): Org-roam, linked notes
 
 ## How this was made
 

@@ -1078,7 +1078,7 @@ Org evaluates code in the following circumstances:
     from trusted sources.  Be wary of customizing variables that remove
     or alter default security measures.
     
-    <div class="defopt" id="org3457aa2">
+    <div class="defopt" id="org1bad395">
     <p>
     When <code>t</code>, Org prompts the user for confirmation before executing
     each code block.  When <code>nil</code>, Org executes code blocks without
@@ -1106,14 +1106,14 @@ Org evaluates code in the following circumstances:
     have a potential risk.  Org therefore prompts the user when it
     encounters such links.  The customization variables are:
     
-    <div class="defopt" id="orgab172bf">
+    <div class="defopt" id="org125952c">
     <p>
     Function that prompts the user before executing a shell link.
     </p>
     
     </div>
     
-    <div class="defopt" id="org897665d">
+    <div class="defopt" id="org58b1829">
     <p>
     Function that prompts the user before executing an Emacs Lisp link.
     </p>

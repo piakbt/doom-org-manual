@@ -16,3 +16,7 @@ blockquote{margin:1.2rem 0;padding:.3rem 1rem;border:1px solid var(--line);borde
 table{border-collapse:collapse;margin:1rem 0;display:block;overflow-x:auto;border:0}th,td{padding:.4rem .8rem .4rem 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 #table-of-contents{margin:2rem 0}#table-of-contents h2{border:0;margin:0;padding:0;font-size:1.1rem}#table-of-contents ul{list-style:none;padding-left:1.1rem;margin:.2rem 0}#text-table-of-contents>ul{padding:0}#text-table-of-contents>ul>li{margin:.4rem 0}
 .footpara{display:inline}.footdef{margin:.5rem 0}
+nav.top{display:flex;gap:1rem;flex-wrap:wrap;font-size:.92rem;margin-bottom:1.5rem}
+@media(min-width:1180px){body.ref #content{max-width:none;margin:0 0 0 21rem;padding:2rem 3rem 5rem}body.ref #content>*{max-width:52rem}
+body.ref #table-of-contents{position:fixed;left:0;top:0;bottom:0;width:20rem;margin:0;padding:1.5rem 1rem 2rem 1.5rem;overflow-y:auto;border-right:1px solid var(--line);font-size:.88rem;line-height:1.4}
+body.ref #table-of-contents a{text-decoration:none}}

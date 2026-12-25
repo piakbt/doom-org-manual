@@ -89,7 +89,7 @@
 -   [Exporting](15-exporting.md#exporting)
     -   [The Export Dispatcher](15-exporting.md#the-export-dispatcher)
     -   [Export Settings](15-exporting.md#export-settings)
-    -   [Table of Contents](15-exporting.md#table-of-contents)
+    -   [Table of Contents](15-exporting.md#table-of-contents-2)
     -   [Include Files](15-exporting.md#include-files)
     -   [Macro Replacement](15-exporting.md#macro-replacement)
     -   [Comment Lines](15-exporting.md#comment-lines)

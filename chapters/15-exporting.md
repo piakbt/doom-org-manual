@@ -260,7 +260,7 @@ following arguments.
     above.  Set `UNNUMBERED` property to non-`nil` to disable numbering
     of heading and subheadings entirely.  Moreover, when the value is
     `notoc` the headline, and all its children, do not appear in the
-    table of contents either (see [Table of Contents](#table-of-contents)).
+    table of contents either (see [Table of Contents](#table-of-contents-2)).
 
 -   **`p`:** Toggle export of planning information (`org-export-with-planning`).
     &ldquo;Planning information&rdquo; comes from lines located right after the
@@ -311,7 +311,7 @@ syntax is `#+BIND: variable value`.  This is particularly useful for
 in-buffer settings that cannot be changed using keywords.
 
 
-<a id="table-of-contents"></a>
+<a id="table-of-contents-2"></a>
 
 ## Table of Contents
 
@@ -827,7 +827,7 @@ backend, it recognizes other LaTeX specific syntax&mdash;for example,
 
 Beamer export wraps the table of contents generated with `toc:t`
 `OPTION` keyword in a `frame` environment.  Beamer export does not
-wrap the table of contents generated with `TOC` keyword (see [Table of Contents](#table-of-contents)).  Use square brackets for specifying options.
+wrap the table of contents generated with `TOC` keyword (see [Table of Contents](#table-of-contents-2)).  Use square brackets for specifying options.
 
     #+TOC: headlines [currentsection]
 
@@ -2348,7 +2348,7 @@ some text in German...
 
 When exporting your document to LaTeX, only numbered sections will be
 included. This is closer to LaTeX and different to how other exporters
-work (see [Table of Contents](#table-of-contents)). If you need an unnumbered section
+work (see [Table of Contents](#table-of-contents-2)). If you need an unnumbered section
 to appear in the table of contents, use the property `UNNUMBERED` and
 set it to `toc`:
 
@@ -3400,7 +3400,7 @@ Org headline level or the `TEXINFO_CLASS` keyword.
 
 The Texinfo export backend creates a menu entry after the Org
 headline for each regular sectioning structure.  To override this with
-a shorter menu entry, use the `ALT_TITLE` property (see [Table of Contents](#table-of-contents)).  Texinfo menu entries also have an option for a longer
+a shorter menu entry, use the `ALT_TITLE` property (see [Table of Contents](#table-of-contents-2)).  Texinfo menu entries also have an option for a longer
 `DESCRIPTION` property.  Here&rsquo;s an example that uses both to override
 the default menu entry:
 

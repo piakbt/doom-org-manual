@@ -771,7 +771,7 @@ foreach $line (split(/\n/,$agenda)) {
 Here is a description of the functions that can be used to work with
 properties.
 
-<div class="defun" id="org7b1fb78">
+<div class="defun" id="org65721c0">
 <p>
 Get all properties of the entry at point-or-marker POM.
 This includes the TODO keyword, the tags, time strings for deadline,
@@ -785,7 +785,7 @@ WHICH is <code>special</code> or <code>standard</code>, only get that subclass.
 
 </div>
 
-<div class="defun" id="orgc16d291">
+<div class="defun" id="org0b00744">
 <p>
 Get value of PROPERTY for entry at point-or-marker
 POM.  By default, this only looks at properties defined
@@ -799,7 +799,7 @@ inheritance.
 
 </div>
 
-<div class="defun" id="org4c3b28e">
+<div class="defun" id="orgb019d34">
 <p>
 Delete the property PROPERTY from entry at point-or-marker
 POM.
@@ -807,7 +807,7 @@ POM.
 
 </div>
 
-<div class="defun" id="orge201da8">
+<div class="defun" id="orgaa0e0a0">
 <p>
 Set PROPERTY to VALUES for entry at
 point-or-marker POM.
@@ -815,21 +815,21 @@ point-or-marker POM.
 
 </div>
 
-<div class="defun" id="orgfcdef2b">
+<div class="defun" id="orge9d50db">
 <p>
 Get all property keys in the current buffer.
 </p>
 
 </div>
 
-<div class="defun" id="orge2f5514">
+<div class="defun" id="org334bfd8">
 <p>
 Insert a property drawer for the current entry.
 </p>
 
 </div>
 
-<div class="defun" id="org700b2f9">
+<div class="defun" id="org87a6177">
 <p>
 Set PROPERTY at point-or-marker POM to
 VALUES.  VALUES should be a list of strings.
@@ -838,7 +838,7 @@ They are concatenated, with spaces as separators.
 
 </div>
 
-<div class="defun" id="org9963644">
+<div class="defun" id="orgd68fca0">
 <p>
 Treat the value of the property PROPERTY as
 a whitespace-separated list of values and return the values as a list
@@ -847,7 +847,7 @@ of strings.
 
 </div>
 
-<div class="defun" id="orge8d7f1e">
+<div class="defun" id="org2fd36df">
 <p>
 Treat the value of the property PROPERTY as
 a whitespace-separated list of values and make sure that
@@ -856,7 +856,7 @@ VALUE is in this list.
 
 </div>
 
-<div class="defun" id="org20fd8d8">
+<div class="defun" id="org88df454">
 <p>
 Treat the value of the property PROPERTY as
 a whitespace-separated list of values and make sure that
@@ -865,7 +865,7 @@ VALUE is <i>not</i> in this list.
 
 </div>
 
-<div class="defun" id="org9e1eb34">
+<div class="defun" id="org2e0e09a">
 <p>
 Treat the value of the property PROPERTY as
 a whitespace-separated list of values and check if VALUE is
@@ -874,7 +874,7 @@ in this list.
 
 </div>
 
-<div class="defopt" id="orgc1f7868">
+<div class="defopt" id="org1349f80">
 <p>
 Hook for functions supplying allowed values for a specific property.
 The functions must take a single argument, the name of the property,
@@ -897,7 +897,7 @@ to produce agenda views, but there is also an API that can be used to
 execute arbitrary functions for each or selected entries.  The main
 entry point for this API is:
 
-<div class="defun" id="org55552ee">
+<div class="defun" id="org7c7edd4">
 <p>
 Call FUNC at each headline selected by MATCH in
 SCOPE.
@@ -970,7 +970,7 @@ search continues from the point where the function leaves it.</dd>
 The mapping routine can call any arbitrary function, even functions
 that change metadata or query the property API (see [Using the Property API](#using-the-property-api)).  Here are some handy functions:
 
-<div class="defun" id="orgc441d13">
+<div class="defun" id="orgc04654c">
 <p>
 Change the TODO state of the entry.  See the docstring of the
 functions for the many possible values for the argument
@@ -979,7 +979,7 @@ ARG.
 
 </div>
 
-<div class="defun" id="org0f917a0">
+<div class="defun" id="orgd6fbbe5">
 <p>
 Change the priority of the entry.  See the docstring of this function
 for the possible values for ACTION.
@@ -987,7 +987,7 @@ for the possible values for ACTION.
 
 </div>
 
-<div class="defun" id="org861d23d">
+<div class="defun" id="org6673d3d">
 <p>
 Toggle the tag TAG in the current entry.  Setting
 ONOFF to either <code>on</code> or <code>off</code> does not toggle tag, but
@@ -996,14 +996,14 @@ ensure that it is either on or off.
 
 </div>
 
-<div class="defun" id="org890320d">
+<div class="defun" id="orgaa86d4e">
 <p>
 Promote the current entry.
 </p>
 
 </div>
 
-<div class="defun" id="orgb229e74">
+<div class="defun" id="org92b6134">
 <p>
 Demote the current entry.
 </p>

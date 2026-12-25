@@ -25,6 +25,7 @@
   :translate-alist '((headline . b-headline)
                      (src-block . b-src-block)
                      (example-block . b-example-block)))
+(defconst b-nav "<nav class=\"top\"><a href=\"https://piakbt.github.io/doom-emacs-guide/doom-emacs-tutorial.html\">Doom tutorial</a> <a href=\"https://piakbt.github.io/doom-emacs-guide/doom-emacs-reference.html\">Doom reference</a> <a href=\"https://piakbt.github.io/doom-org-guide/\">Org guide</a> <strong>Org manual</strong> <a href=\"https://piakbt.github.io/doom-org-roam-manual/\">Org-roam manual</a></nav>")
 (defun b-export (backend file plist)
   (with-temp-buffer
     (insert-file-contents (expand-file-name "doom-org-manual.org" b-dir))
@@ -36,7 +37,7 @@
           (replace-match (string-replace ">" "&gt;" (string-replace "<" "&lt;" s)) t t nil 1))))
     (org-mode)
     ;; readable, stable anchors
-    (let (seen)
+    (let ((seen (list "table-of-contents" "content")))   ; ids that the page itself uses
       (org-map-entries
        (lambda ()
          (let* ((base (string-trim (replace-regexp-in-string "[^a-z0-9]+" "-" (downcase (org-get-heading t t t t))) "-" "-"))
@@ -45,6 +46,9 @@
            (push id seen)
            (org-entry-put nil "CUSTOM_ID" id)))))
     (let ((out (org-export-as backend nil nil nil plist)))
+      (when (eq backend 'html)          ; side contents and links to the other guides
+        (setq out (string-replace "<body>" "<body class=\"ref\">" out)
+              out (replace-regexp-in-string "<div id=\"content\"[^>]*>" (lambda (m) (concat m "\n" b-nav)) out t t)))
       (with-temp-file (expand-file-name file b-dir) 
         (insert (string-trim out) "\n")))))
 (b-export 'html "docs/index.html" (list :html-head (concat "<style>\n" b-css "</style>") :html-postamble nil))
